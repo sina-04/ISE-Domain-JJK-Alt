@@ -13,7 +13,7 @@ export const categories = [
     position: '60% 50%',
     mobilePosition: '65% 50%',
     audio: '/audio/gojo-domain-expansion.m4a',
-    color: '#a697ff',
+    color: 'var(--category-core)',
     number: '01',
   },
   {
@@ -27,7 +27,7 @@ export const categories = [
     position: '50% 30%',
     mobilePosition: '50% 25%',
     audio: '/audio/sukuna-domain-expansion.m4a',
-    color: '#ef9c9c',
+    color: 'var(--category-math)',
     number: '02',
   },
   {
@@ -41,7 +41,7 @@ export const categories = [
     position: '60% 40%',
     mobilePosition: '65% 50%',
     audio: '/audio/mahito-domain-expansion.m4a',
-    color: '#a4c8ac',
+    color: 'var(--category-programming)',
     number: '03',
   },
   {
@@ -55,7 +55,7 @@ export const categories = [
     position: '60% 40%',
     mobilePosition: '65% 45%',
     audio: null,
-    color: '#a8cbe5',
+    color: 'var(--category-management)',
     number: '04',
   },
   {
@@ -69,7 +69,7 @@ export const categories = [
     position: '60% 45%',
     mobilePosition: '64% 50%',
     audio: null,
-    color: '#d7bd81',
+    color: 'var(--category-finance)',
     number: '05',
   },
   {
@@ -83,7 +83,7 @@ export const categories = [
     position: '54% 45%',
     mobilePosition: '58% 46%',
     audio: '/audio/dagon-domain-expansion.m4a',
-    color: '#b6b9cf',
+    color: 'var(--category-other)',
     number: '06',
   },
   {
@@ -97,7 +97,7 @@ export const categories = [
     position: '50% 38%',
     mobilePosition: '58% 45%',
     audio: null,
-    color: '#d9a4d8',
+    color: 'var(--category-product)',
     number: '07',
   },
 ];

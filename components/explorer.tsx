@@ -735,12 +735,12 @@ export function Explorer({
                         style={
                           {
                             '--segment-color': [
-                              '#afa0ff',
-                              '#699ef2',
-                              '#ce9bd8',
-                              '#75bdb6',
-                              '#d6bb83',
-                              '#df879d',
+                              'var(--category-core)',
+                              'var(--category-management)',
+                              'var(--category-math)',
+                              'var(--category-programming)',
+                              'var(--category-finance)',
+                              'var(--category-product)',
                             ][i],
                             flex: g.credits,
                           } as CSSProperties
@@ -841,7 +841,7 @@ export function Explorer({
                   asset: '',
                   position: 'center',
                   mobilePosition: 'center',
-                  color: '#b6b9cf',
+                  color: 'var(--muted)',
                   number: '+',
                 },
               ]

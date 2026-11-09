@@ -1,0 +1,2668 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-09T19:44:13.286406+00:00",
+  "title": "Design System: ISE Domain — JJK field guide",
+  "extensions": {
+    "colorMeta": {
+      "graphite-dark-background": {
+        "role": "neutral",
+        "displayName": "Graphite Dark Background",
+        "tonalRamp": [
+          "oklch(15% 0.0026 248.19)",
+          "oklch(26% 0.0045 248.19)",
+          "oklch(37% 0.0060 248.19)",
+          "oklch(49% 0.0076 248.19)",
+          "oklch(61% 0.0076 248.19)",
+          "oklch(73% 0.0060 248.19)",
+          "oklch(85% 0.0038 248.19)",
+          "oklch(95% 0.0015 248.19)"
+        ]
+      },
+      "graphite-dark-surface": {
+        "role": "neutral",
+        "displayName": "Graphite Dark Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0045 243.35)",
+          "oklch(26% 0.0076 243.35)",
+          "oklch(37% 0.0102 243.35)",
+          "oklch(49% 0.0127 243.35)",
+          "oklch(61% 0.0127 243.35)",
+          "oklch(73% 0.0102 243.35)",
+          "oklch(85% 0.0064 243.35)",
+          "oklch(95% 0.0025 243.35)"
+        ]
+      },
+      "graphite-dark-surface-raised": {
+        "role": "neutral",
+        "displayName": "Graphite Dark Surface Raised",
+        "tonalRamp": [
+          "oklch(15% 0.0054 240.43)",
+          "oklch(26% 0.0092 240.43)",
+          "oklch(37% 0.0123 240.43)",
+          "oklch(49% 0.0153 240.43)",
+          "oklch(61% 0.0153 240.43)",
+          "oklch(73% 0.0123 240.43)",
+          "oklch(85% 0.0077 240.43)",
+          "oklch(95% 0.0031 240.43)"
+        ]
+      },
+      "graphite-dark-foreground": {
+        "role": "neutral",
+        "displayName": "Graphite Dark Foreground",
+        "tonalRamp": [
+          "oklch(15% 0.0033 93.57)",
+          "oklch(26% 0.0057 93.57)",
+          "oklch(37% 0.0076 93.57)",
+          "oklch(49% 0.0095 93.57)",
+          "oklch(61% 0.0095 93.57)",
+          "oklch(73% 0.0076 93.57)",
+          "oklch(85% 0.0048 93.57)",
+          "oklch(95% 0.0019 93.57)"
+        ]
+      },
+      "graphite-dark-muted": {
+        "role": "neutral",
+        "displayName": "Graphite Dark Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0038 219.61)",
+          "oklch(26% 0.0065 219.61)",
+          "oklch(37% 0.0087 219.61)",
+          "oklch(49% 0.0109 219.61)",
+          "oklch(61% 0.0109 219.61)",
+          "oklch(73% 0.0087 219.61)",
+          "oklch(85% 0.0054 219.61)",
+          "oklch(95% 0.0022 219.61)"
+        ]
+      },
+      "graphite-dark-line": {
+        "role": "neutral",
+        "displayName": "Graphite Dark Line",
+        "tonalRamp": [
+          "oklch(15% 0.0050 232.01)",
+          "oklch(26% 0.0086 232.01)",
+          "oklch(37% 0.0115 232.01)",
+          "oklch(49% 0.0144 232.01)",
+          "oklch(61% 0.0144 232.01)",
+          "oklch(73% 0.0115 232.01)",
+          "oklch(85% 0.0072 232.01)",
+          "oklch(95% 0.0029 232.01)"
+        ]
+      },
+      "graphite-dark-accent": {
+        "role": "primary",
+        "displayName": "Graphite Dark Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0483 74.80)",
+          "oklch(26% 0.0828 74.80)",
+          "oklch(37% 0.1104 74.80)",
+          "oklch(49% 0.1380 74.80)",
+          "oklch(61% 0.1380 74.80)",
+          "oklch(73% 0.1104 74.80)",
+          "oklch(85% 0.0690 74.80)",
+          "oklch(95% 0.0276 74.80)"
+        ]
+      },
+      "graphite-dark-accent-strong": {
+        "role": "primary",
+        "displayName": "Graphite Dark Accent Strong",
+        "tonalRamp": [
+          "oklch(15% 0.0427 78.41)",
+          "oklch(26% 0.0732 78.41)",
+          "oklch(37% 0.0976 78.41)",
+          "oklch(49% 0.1220 78.41)",
+          "oklch(61% 0.1220 78.41)",
+          "oklch(73% 0.0976 78.41)",
+          "oklch(85% 0.0610 78.41)",
+          "oklch(95% 0.0244 78.41)"
+        ]
+      },
+      "graphite-dark-button-ink": {
+        "role": "neutral",
+        "displayName": "Graphite Dark Button Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0026 248.19)",
+          "oklch(26% 0.0045 248.19)",
+          "oklch(37% 0.0060 248.19)",
+          "oklch(49% 0.0076 248.19)",
+          "oklch(61% 0.0076 248.19)",
+          "oklch(73% 0.0060 248.19)",
+          "oklch(85% 0.0038 248.19)",
+          "oklch(95% 0.0015 248.19)"
+        ]
+      },
+      "graphite-dark-editorial-accent": {
+        "role": "primary",
+        "displayName": "Graphite Dark Editorial Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0483 74.80)",
+          "oklch(26% 0.0828 74.80)",
+          "oklch(37% 0.1104 74.80)",
+          "oklch(49% 0.1380 74.80)",
+          "oklch(61% 0.1380 74.80)",
+          "oklch(73% 0.1104 74.80)",
+          "oklch(85% 0.0690 74.80)",
+          "oklch(95% 0.0276 74.80)"
+        ]
+      },
+      "graphite-dark-control-border": {
+        "role": "neutral",
+        "displayName": "Graphite Dark Control Border",
+        "tonalRamp": [
+          "oklch(15% 0.0060 166.49)",
+          "oklch(26% 0.0103 166.49)",
+          "oklch(37% 0.0137 166.49)",
+          "oklch(49% 0.0171 166.49)",
+          "oklch(61% 0.0171 166.49)",
+          "oklch(73% 0.0137 166.49)",
+          "oklch(85% 0.0086 166.49)",
+          "oklch(95% 0.0034 166.49)"
+        ]
+      },
+      "graphite-dark-success": {
+        "role": "secondary",
+        "displayName": "Graphite Dark Success",
+        "tonalRamp": [
+          "oklch(15% 0.0264 155.23)",
+          "oklch(26% 0.0452 155.23)",
+          "oklch(37% 0.0603 155.23)",
+          "oklch(49% 0.0754 155.23)",
+          "oklch(61% 0.0754 155.23)",
+          "oklch(73% 0.0603 155.23)",
+          "oklch(85% 0.0377 155.23)",
+          "oklch(95% 0.0151 155.23)"
+        ]
+      },
+      "graphite-dark-warning": {
+        "role": "secondary",
+        "displayName": "Graphite Dark Warning",
+        "tonalRamp": [
+          "oklch(15% 0.0334 84.25)",
+          "oklch(26% 0.0573 84.25)",
+          "oklch(37% 0.0764 84.25)",
+          "oklch(49% 0.0955 84.25)",
+          "oklch(61% 0.0955 84.25)",
+          "oklch(73% 0.0764 84.25)",
+          "oklch(85% 0.0477 84.25)",
+          "oklch(95% 0.0191 84.25)"
+        ]
+      },
+      "graphite-dark-destructive": {
+        "role": "secondary",
+        "displayName": "Graphite Dark Destructive",
+        "tonalRamp": [
+          "oklch(15% 0.0352 32.90)",
+          "oklch(26% 0.0603 32.90)",
+          "oklch(37% 0.0804 32.90)",
+          "oklch(49% 0.1005 32.90)",
+          "oklch(61% 0.1005 32.90)",
+          "oklch(73% 0.0804 32.90)",
+          "oklch(85% 0.0502 32.90)",
+          "oklch(95% 0.0201 32.90)"
+        ]
+      },
+      "graphite-dark-info": {
+        "role": "secondary",
+        "displayName": "Graphite Dark Info",
+        "tonalRamp": [
+          "oklch(15% 0.0207 234.37)",
+          "oklch(26% 0.0355 234.37)",
+          "oklch(37% 0.0473 234.37)",
+          "oklch(49% 0.0591 234.37)",
+          "oklch(61% 0.0591 234.37)",
+          "oklch(73% 0.0473 234.37)",
+          "oklch(85% 0.0296 234.37)",
+          "oklch(95% 0.0118 234.37)"
+        ]
+      },
+      "graphite-dark-shadow-color": {
+        "role": "neutral",
+        "displayName": "Graphite Dark Shadow Color",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.00)",
+          "oklch(26% 0.0000 0.00)",
+          "oklch(37% 0.0000 0.00)",
+          "oklch(49% 0.0000 0.00)",
+          "oklch(61% 0.0000 0.00)",
+          "oklch(73% 0.0000 0.00)",
+          "oklch(85% 0.0000 0.00)",
+          "oklch(95% 0.0000 0.00)"
+        ]
+      },
+      "graphite-dark-category-math": {
+        "role": "secondary",
+        "displayName": "Graphite Dark Category Math",
+        "tonalRamp": [
+          "oklch(15% 0.0259 31.31)",
+          "oklch(26% 0.0444 31.31)",
+          "oklch(37% 0.0591 31.31)",
+          "oklch(49% 0.0739 31.31)",
+          "oklch(61% 0.0739 31.31)",
+          "oklch(73% 0.0591 31.31)",
+          "oklch(85% 0.0370 31.31)",
+          "oklch(95% 0.0148 31.31)"
+        ]
+      },
+      "graphite-dark-category-programming": {
+        "role": "secondary",
+        "displayName": "Graphite Dark Category Programming",
+        "tonalRamp": [
+          "oklch(15% 0.0198 162.02)",
+          "oklch(26% 0.0340 162.02)",
+          "oklch(37% 0.0454 162.02)",
+          "oklch(49% 0.0567 162.02)",
+          "oklch(61% 0.0567 162.02)",
+          "oklch(73% 0.0454 162.02)",
+          "oklch(85% 0.0284 162.02)",
+          "oklch(95% 0.0113 162.02)"
+        ]
+      },
+      "graphite-dark-category-management": {
+        "role": "secondary",
+        "displayName": "Graphite Dark Category Management",
+        "tonalRamp": [
+          "oklch(15% 0.0209 237.69)",
+          "oklch(26% 0.0359 237.69)",
+          "oklch(37% 0.0479 237.69)",
+          "oklch(49% 0.0598 237.69)",
+          "oklch(61% 0.0598 237.69)",
+          "oklch(73% 0.0479 237.69)",
+          "oklch(85% 0.0299 237.69)",
+          "oklch(95% 0.0120 237.69)"
+        ]
+      },
+      "graphite-dark-category-finance": {
+        "role": "secondary",
+        "displayName": "Graphite Dark Category Finance",
+        "tonalRamp": [
+          "oklch(15% 0.0304 84.79)",
+          "oklch(26% 0.0520 84.79)",
+          "oklch(37% 0.0694 84.79)",
+          "oklch(49% 0.0867 84.79)",
+          "oklch(61% 0.0867 84.79)",
+          "oklch(73% 0.0694 84.79)",
+          "oklch(85% 0.0434 84.79)",
+          "oklch(95% 0.0173 84.79)"
+        ]
+      },
+      "graphite-dark-category-other": {
+        "role": "secondary",
+        "displayName": "Graphite Dark Category Other",
+        "tonalRamp": [
+          "oklch(15% 0.0058 233.07)",
+          "oklch(26% 0.0099 233.07)",
+          "oklch(37% 0.0132 233.07)",
+          "oklch(49% 0.0165 233.07)",
+          "oklch(61% 0.0165 233.07)",
+          "oklch(73% 0.0132 233.07)",
+          "oklch(85% 0.0082 233.07)",
+          "oklch(95% 0.0033 233.07)"
+        ]
+      },
+      "graphite-dark-category-product": {
+        "role": "secondary",
+        "displayName": "Graphite Dark Category Product",
+        "tonalRamp": [
+          "oklch(15% 0.0207 79.74)",
+          "oklch(26% 0.0354 79.74)",
+          "oklch(37% 0.0472 79.74)",
+          "oklch(49% 0.0591 79.74)",
+          "oklch(61% 0.0591 79.74)",
+          "oklch(73% 0.0472 79.74)",
+          "oklch(85% 0.0295 79.74)",
+          "oklch(95% 0.0118 79.74)"
+        ]
+      },
+      "graphite-light-background": {
+        "role": "neutral",
+        "displayName": "Graphite Light Background",
+        "tonalRamp": [
+          "oklch(15% 0.0029 91.48)",
+          "oklch(26% 0.0049 91.48)",
+          "oklch(37% 0.0066 91.48)",
+          "oklch(49% 0.0082 91.48)",
+          "oklch(61% 0.0082 91.48)",
+          "oklch(73% 0.0066 91.48)",
+          "oklch(85% 0.0041 91.48)",
+          "oklch(95% 0.0016 91.48)"
+        ]
+      },
+      "graphite-light-surface": {
+        "role": "neutral",
+        "displayName": "Graphite Light Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(26% 0.0000 89.88)",
+          "oklch(37% 0.0000 89.88)",
+          "oklch(49% 0.0000 89.88)",
+          "oklch(61% 0.0000 89.88)",
+          "oklch(73% 0.0000 89.88)",
+          "oklch(85% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "graphite-light-surface-raised": {
+        "role": "neutral",
+        "displayName": "Graphite Light Surface Raised",
+        "tonalRamp": [
+          "oklch(15% 0.0033 99.99)",
+          "oklch(26% 0.0056 99.99)",
+          "oklch(37% 0.0075 99.99)",
+          "oklch(49% 0.0094 99.99)",
+          "oklch(61% 0.0094 99.99)",
+          "oklch(73% 0.0075 99.99)",
+          "oklch(85% 0.0047 99.99)",
+          "oklch(95% 0.0019 99.99)"
+        ]
+      },
+      "graphite-light-foreground": {
+        "role": "neutral",
+        "displayName": "Graphite Light Foreground",
+        "tonalRamp": [
+          "oklch(15% 0.0045 243.35)",
+          "oklch(26% 0.0076 243.35)",
+          "oklch(37% 0.0102 243.35)",
+          "oklch(49% 0.0127 243.35)",
+          "oklch(61% 0.0127 243.35)",
+          "oklch(73% 0.0102 243.35)",
+          "oklch(85% 0.0064 243.35)",
+          "oklch(95% 0.0025 243.35)"
+        ]
+      },
+      "graphite-light-muted": {
+        "role": "neutral",
+        "displayName": "Graphite Light Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0059 231.53)",
+          "oklch(26% 0.0101 231.53)",
+          "oklch(37% 0.0134 231.53)",
+          "oklch(49% 0.0168 231.53)",
+          "oklch(61% 0.0168 231.53)",
+          "oklch(73% 0.0134 231.53)",
+          "oklch(85% 0.0084 231.53)",
+          "oklch(95% 0.0034 231.53)"
+        ]
+      },
+      "graphite-light-line": {
+        "role": "neutral",
+        "displayName": "Graphite Light Line",
+        "tonalRamp": [
+          "oklch(15% 0.0031 145.50)",
+          "oklch(26% 0.0052 145.50)",
+          "oklch(37% 0.0070 145.50)",
+          "oklch(49% 0.0087 145.50)",
+          "oklch(61% 0.0087 145.50)",
+          "oklch(73% 0.0070 145.50)",
+          "oklch(85% 0.0044 145.50)",
+          "oklch(95% 0.0017 145.50)"
+        ]
+      },
+      "graphite-light-accent": {
+        "role": "primary",
+        "displayName": "Graphite Light Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0367 68.78)",
+          "oklch(26% 0.0628 68.78)",
+          "oklch(37% 0.0838 68.78)",
+          "oklch(49% 0.1047 68.78)",
+          "oklch(61% 0.1047 68.78)",
+          "oklch(73% 0.0838 68.78)",
+          "oklch(85% 0.0524 68.78)",
+          "oklch(95% 0.0209 68.78)"
+        ]
+      },
+      "graphite-light-accent-strong": {
+        "role": "primary",
+        "displayName": "Graphite Light Accent Strong",
+        "tonalRamp": [
+          "oklch(15% 0.0315 68.99)",
+          "oklch(26% 0.0539 68.99)",
+          "oklch(37% 0.0719 68.99)",
+          "oklch(49% 0.0899 68.99)",
+          "oklch(61% 0.0899 68.99)",
+          "oklch(73% 0.0719 68.99)",
+          "oklch(85% 0.0449 68.99)",
+          "oklch(95% 0.0180 68.99)"
+        ]
+      },
+      "graphite-light-button-ink": {
+        "role": "neutral",
+        "displayName": "Graphite Light Button Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(26% 0.0000 89.88)",
+          "oklch(37% 0.0000 89.88)",
+          "oklch(49% 0.0000 89.88)",
+          "oklch(61% 0.0000 89.88)",
+          "oklch(73% 0.0000 89.88)",
+          "oklch(85% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "graphite-light-editorial-accent": {
+        "role": "primary",
+        "displayName": "Graphite Light Editorial Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0367 68.78)",
+          "oklch(26% 0.0628 68.78)",
+          "oklch(37% 0.0838 68.78)",
+          "oklch(49% 0.1047 68.78)",
+          "oklch(61% 0.1047 68.78)",
+          "oklch(73% 0.0838 68.78)",
+          "oklch(85% 0.0524 68.78)",
+          "oklch(95% 0.0209 68.78)"
+        ]
+      },
+      "graphite-light-control-border": {
+        "role": "neutral",
+        "displayName": "Graphite Light Control Border",
+        "tonalRamp": [
+          "oklch(15% 0.0068 158.76)",
+          "oklch(26% 0.0117 158.76)",
+          "oklch(37% 0.0156 158.76)",
+          "oklch(49% 0.0195 158.76)",
+          "oklch(61% 0.0195 158.76)",
+          "oklch(73% 0.0156 158.76)",
+          "oklch(85% 0.0098 158.76)",
+          "oklch(95% 0.0039 158.76)"
+        ]
+      },
+      "graphite-light-success": {
+        "role": "secondary",
+        "displayName": "Graphite Light Success",
+        "tonalRamp": [
+          "oklch(15% 0.0289 157.40)",
+          "oklch(26% 0.0496 157.40)",
+          "oklch(37% 0.0661 157.40)",
+          "oklch(49% 0.0826 157.40)",
+          "oklch(61% 0.0826 157.40)",
+          "oklch(73% 0.0661 157.40)",
+          "oklch(85% 0.0413 157.40)",
+          "oklch(95% 0.0165 157.40)"
+        ]
+      },
+      "graphite-light-warning": {
+        "role": "secondary",
+        "displayName": "Graphite Light Warning",
+        "tonalRamp": [
+          "oklch(15% 0.0352 70.61)",
+          "oklch(26% 0.0604 70.61)",
+          "oklch(37% 0.0805 70.61)",
+          "oklch(49% 0.1006 70.61)",
+          "oklch(61% 0.1006 70.61)",
+          "oklch(73% 0.0805 70.61)",
+          "oklch(85% 0.0503 70.61)",
+          "oklch(95% 0.0201 70.61)"
+        ]
+      },
+      "graphite-light-destructive": {
+        "role": "secondary",
+        "displayName": "Graphite Light Destructive",
+        "tonalRamp": [
+          "oklch(15% 0.0539 27.15)",
+          "oklch(26% 0.0924 27.15)",
+          "oklch(37% 0.1232 27.15)",
+          "oklch(49% 0.1540 27.15)",
+          "oklch(61% 0.1540 27.15)",
+          "oklch(73% 0.1232 27.15)",
+          "oklch(85% 0.0770 27.15)",
+          "oklch(95% 0.0308 27.15)"
+        ]
+      },
+      "graphite-light-info": {
+        "role": "secondary",
+        "displayName": "Graphite Light Info",
+        "tonalRamp": [
+          "oklch(15% 0.0262 236.30)",
+          "oklch(26% 0.0450 236.30)",
+          "oklch(37% 0.0600 236.30)",
+          "oklch(49% 0.0750 236.30)",
+          "oklch(61% 0.0750 236.30)",
+          "oklch(73% 0.0600 236.30)",
+          "oklch(85% 0.0375 236.30)",
+          "oklch(95% 0.0150 236.30)"
+        ]
+      },
+      "graphite-light-shadow-color": {
+        "role": "neutral",
+        "displayName": "Graphite Light Shadow Color",
+        "tonalRamp": [
+          "oklch(15% 0.0123 242.96)",
+          "oklch(26% 0.0212 242.96)",
+          "oklch(37% 0.0282 242.96)",
+          "oklch(49% 0.0353 242.96)",
+          "oklch(61% 0.0353 242.96)",
+          "oklch(73% 0.0282 242.96)",
+          "oklch(85% 0.0176 242.96)",
+          "oklch(95% 0.0071 242.96)"
+        ]
+      },
+      "graphite-light-category-math": {
+        "role": "secondary",
+        "displayName": "Graphite Light Category Math",
+        "tonalRamp": [
+          "oklch(15% 0.0406 36.55)",
+          "oklch(26% 0.0696 36.55)",
+          "oklch(37% 0.0928 36.55)",
+          "oklch(49% 0.1160 36.55)",
+          "oklch(61% 0.1160 36.55)",
+          "oklch(73% 0.0928 36.55)",
+          "oklch(85% 0.0580 36.55)",
+          "oklch(95% 0.0232 36.55)"
+        ]
+      },
+      "graphite-light-category-programming": {
+        "role": "secondary",
+        "displayName": "Graphite Light Category Programming",
+        "tonalRamp": [
+          "oklch(15% 0.0298 158.27)",
+          "oklch(26% 0.0511 158.27)",
+          "oklch(37% 0.0682 158.27)",
+          "oklch(49% 0.0852 158.27)",
+          "oklch(61% 0.0852 158.27)",
+          "oklch(73% 0.0682 158.27)",
+          "oklch(85% 0.0426 158.27)",
+          "oklch(95% 0.0170 158.27)"
+        ]
+      },
+      "graphite-light-category-management": {
+        "role": "secondary",
+        "displayName": "Graphite Light Category Management",
+        "tonalRamp": [
+          "oklch(15% 0.0248 231.76)",
+          "oklch(26% 0.0424 231.76)",
+          "oklch(37% 0.0566 231.76)",
+          "oklch(49% 0.0707 231.76)",
+          "oklch(61% 0.0707 231.76)",
+          "oklch(73% 0.0566 231.76)",
+          "oklch(85% 0.0354 231.76)",
+          "oklch(95% 0.0141 231.76)"
+        ]
+      },
+      "graphite-light-category-finance": {
+        "role": "secondary",
+        "displayName": "Graphite Light Category Finance",
+        "tonalRamp": [
+          "oklch(15% 0.0326 74.24)",
+          "oklch(26% 0.0559 74.24)",
+          "oklch(37% 0.0745 74.24)",
+          "oklch(49% 0.0932 74.24)",
+          "oklch(61% 0.0932 74.24)",
+          "oklch(73% 0.0745 74.24)",
+          "oklch(85% 0.0466 74.24)",
+          "oklch(95% 0.0186 74.24)"
+        ]
+      },
+      "graphite-light-category-other": {
+        "role": "secondary",
+        "displayName": "Graphite Light Category Other",
+        "tonalRamp": [
+          "oklch(15% 0.0078 231.12)",
+          "oklch(26% 0.0134 231.12)",
+          "oklch(37% 0.0179 231.12)",
+          "oklch(49% 0.0224 231.12)",
+          "oklch(61% 0.0224 231.12)",
+          "oklch(73% 0.0179 231.12)",
+          "oklch(85% 0.0112 231.12)",
+          "oklch(95% 0.0045 231.12)"
+        ]
+      },
+      "graphite-light-category-product": {
+        "role": "secondary",
+        "displayName": "Graphite Light Category Product",
+        "tonalRamp": [
+          "oklch(15% 0.0247 82.23)",
+          "oklch(26% 0.0424 82.23)",
+          "oklch(37% 0.0565 82.23)",
+          "oklch(49% 0.0706 82.23)",
+          "oklch(61% 0.0706 82.23)",
+          "oklch(73% 0.0565 82.23)",
+          "oklch(85% 0.0353 82.23)",
+          "oklch(95% 0.0141 82.23)"
+        ]
+      },
+      "forest-dark-background": {
+        "role": "neutral",
+        "displayName": "Forest Dark Background",
+        "tonalRamp": [
+          "oklch(15% 0.0057 160.52)",
+          "oklch(26% 0.0097 160.52)",
+          "oklch(37% 0.0129 160.52)",
+          "oklch(49% 0.0161 160.52)",
+          "oklch(61% 0.0161 160.52)",
+          "oklch(73% 0.0129 160.52)",
+          "oklch(85% 0.0081 160.52)",
+          "oklch(95% 0.0032 160.52)"
+        ]
+      },
+      "forest-dark-surface": {
+        "role": "neutral",
+        "displayName": "Forest Dark Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0080 157.55)",
+          "oklch(26% 0.0138 157.55)",
+          "oklch(37% 0.0184 157.55)",
+          "oklch(49% 0.0230 157.55)",
+          "oklch(61% 0.0230 157.55)",
+          "oklch(73% 0.0184 157.55)",
+          "oklch(85% 0.0115 157.55)",
+          "oklch(95% 0.0046 157.55)"
+        ]
+      },
+      "forest-dark-surface-raised": {
+        "role": "neutral",
+        "displayName": "Forest Dark Surface Raised",
+        "tonalRamp": [
+          "oklch(15% 0.0096 153.00)",
+          "oklch(26% 0.0165 153.00)",
+          "oklch(37% 0.0220 153.00)",
+          "oklch(49% 0.0274 153.00)",
+          "oklch(61% 0.0274 153.00)",
+          "oklch(73% 0.0220 153.00)",
+          "oklch(85% 0.0137 153.00)",
+          "oklch(95% 0.0055 153.00)"
+        ]
+      },
+      "forest-dark-foreground": {
+        "role": "neutral",
+        "displayName": "Forest Dark Foreground",
+        "tonalRamp": [
+          "oklch(15% 0.0047 115.83)",
+          "oklch(26% 0.0080 115.83)",
+          "oklch(37% 0.0107 115.83)",
+          "oklch(49% 0.0134 115.83)",
+          "oklch(61% 0.0134 115.83)",
+          "oklch(73% 0.0107 115.83)",
+          "oklch(85% 0.0067 115.83)",
+          "oklch(95% 0.0027 115.83)"
+        ]
+      },
+      "forest-dark-muted": {
+        "role": "neutral",
+        "displayName": "Forest Dark Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0098 148.75)",
+          "oklch(26% 0.0168 148.75)",
+          "oklch(37% 0.0224 148.75)",
+          "oklch(49% 0.0279 148.75)",
+          "oklch(61% 0.0279 148.75)",
+          "oklch(73% 0.0224 148.75)",
+          "oklch(85% 0.0140 148.75)",
+          "oklch(95% 0.0056 148.75)"
+        ]
+      },
+      "forest-dark-line": {
+        "role": "neutral",
+        "displayName": "Forest Dark Line",
+        "tonalRamp": [
+          "oklch(15% 0.0121 155.54)",
+          "oklch(26% 0.0207 155.54)",
+          "oklch(37% 0.0276 155.54)",
+          "oklch(49% 0.0345 155.54)",
+          "oklch(61% 0.0345 155.54)",
+          "oklch(73% 0.0276 155.54)",
+          "oklch(85% 0.0172 155.54)",
+          "oklch(95% 0.0069 155.54)"
+        ]
+      },
+      "forest-dark-accent": {
+        "role": "primary",
+        "displayName": "Forest Dark Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0272 155.96)",
+          "oklch(26% 0.0466 155.96)",
+          "oklch(37% 0.0621 155.96)",
+          "oklch(49% 0.0776 155.96)",
+          "oklch(61% 0.0776 155.96)",
+          "oklch(73% 0.0621 155.96)",
+          "oklch(85% 0.0388 155.96)",
+          "oklch(95% 0.0155 155.96)"
+        ]
+      },
+      "forest-dark-accent-strong": {
+        "role": "primary",
+        "displayName": "Forest Dark Accent Strong",
+        "tonalRamp": [
+          "oklch(15% 0.0234 154.18)",
+          "oklch(26% 0.0402 154.18)",
+          "oklch(37% 0.0536 154.18)",
+          "oklch(49% 0.0670 154.18)",
+          "oklch(61% 0.0670 154.18)",
+          "oklch(73% 0.0536 154.18)",
+          "oklch(85% 0.0335 154.18)",
+          "oklch(95% 0.0134 154.18)"
+        ]
+      },
+      "forest-dark-button-ink": {
+        "role": "neutral",
+        "displayName": "Forest Dark Button Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0091 155.66)",
+          "oklch(26% 0.0156 155.66)",
+          "oklch(37% 0.0208 155.66)",
+          "oklch(49% 0.0260 155.66)",
+          "oklch(61% 0.0260 155.66)",
+          "oklch(73% 0.0208 155.66)",
+          "oklch(85% 0.0130 155.66)",
+          "oklch(95% 0.0052 155.66)"
+        ]
+      },
+      "forest-dark-editorial-accent": {
+        "role": "primary",
+        "displayName": "Forest Dark Editorial Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0272 155.96)",
+          "oklch(26% 0.0466 155.96)",
+          "oklch(37% 0.0621 155.96)",
+          "oklch(49% 0.0776 155.96)",
+          "oklch(61% 0.0776 155.96)",
+          "oklch(73% 0.0621 155.96)",
+          "oklch(85% 0.0388 155.96)",
+          "oklch(95% 0.0155 155.96)"
+        ]
+      },
+      "forest-dark-control-border": {
+        "role": "neutral",
+        "displayName": "Forest Dark Control Border",
+        "tonalRamp": [
+          "oklch(15% 0.0060 166.49)",
+          "oklch(26% 0.0103 166.49)",
+          "oklch(37% 0.0137 166.49)",
+          "oklch(49% 0.0171 166.49)",
+          "oklch(61% 0.0171 166.49)",
+          "oklch(73% 0.0137 166.49)",
+          "oklch(85% 0.0086 166.49)",
+          "oklch(95% 0.0034 166.49)"
+        ]
+      },
+      "forest-dark-success": {
+        "role": "secondary",
+        "displayName": "Forest Dark Success",
+        "tonalRamp": [
+          "oklch(15% 0.0264 155.23)",
+          "oklch(26% 0.0452 155.23)",
+          "oklch(37% 0.0603 155.23)",
+          "oklch(49% 0.0754 155.23)",
+          "oklch(61% 0.0754 155.23)",
+          "oklch(73% 0.0603 155.23)",
+          "oklch(85% 0.0377 155.23)",
+          "oklch(95% 0.0151 155.23)"
+        ]
+      },
+      "forest-dark-warning": {
+        "role": "secondary",
+        "displayName": "Forest Dark Warning",
+        "tonalRamp": [
+          "oklch(15% 0.0334 84.25)",
+          "oklch(26% 0.0573 84.25)",
+          "oklch(37% 0.0764 84.25)",
+          "oklch(49% 0.0955 84.25)",
+          "oklch(61% 0.0955 84.25)",
+          "oklch(73% 0.0764 84.25)",
+          "oklch(85% 0.0477 84.25)",
+          "oklch(95% 0.0191 84.25)"
+        ]
+      },
+      "forest-dark-destructive": {
+        "role": "secondary",
+        "displayName": "Forest Dark Destructive",
+        "tonalRamp": [
+          "oklch(15% 0.0352 32.90)",
+          "oklch(26% 0.0603 32.90)",
+          "oklch(37% 0.0804 32.90)",
+          "oklch(49% 0.1005 32.90)",
+          "oklch(61% 0.1005 32.90)",
+          "oklch(73% 0.0804 32.90)",
+          "oklch(85% 0.0502 32.90)",
+          "oklch(95% 0.0201 32.90)"
+        ]
+      },
+      "forest-dark-info": {
+        "role": "secondary",
+        "displayName": "Forest Dark Info",
+        "tonalRamp": [
+          "oklch(15% 0.0207 234.37)",
+          "oklch(26% 0.0355 234.37)",
+          "oklch(37% 0.0473 234.37)",
+          "oklch(49% 0.0591 234.37)",
+          "oklch(61% 0.0591 234.37)",
+          "oklch(73% 0.0473 234.37)",
+          "oklch(85% 0.0296 234.37)",
+          "oklch(95% 0.0118 234.37)"
+        ]
+      },
+      "forest-dark-shadow-color": {
+        "role": "neutral",
+        "displayName": "Forest Dark Shadow Color",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.00)",
+          "oklch(26% 0.0000 0.00)",
+          "oklch(37% 0.0000 0.00)",
+          "oklch(49% 0.0000 0.00)",
+          "oklch(61% 0.0000 0.00)",
+          "oklch(73% 0.0000 0.00)",
+          "oklch(85% 0.0000 0.00)",
+          "oklch(95% 0.0000 0.00)"
+        ]
+      },
+      "forest-dark-category-math": {
+        "role": "secondary",
+        "displayName": "Forest Dark Category Math",
+        "tonalRamp": [
+          "oklch(15% 0.0259 31.31)",
+          "oklch(26% 0.0444 31.31)",
+          "oklch(37% 0.0591 31.31)",
+          "oklch(49% 0.0739 31.31)",
+          "oklch(61% 0.0739 31.31)",
+          "oklch(73% 0.0591 31.31)",
+          "oklch(85% 0.0370 31.31)",
+          "oklch(95% 0.0148 31.31)"
+        ]
+      },
+      "forest-dark-category-programming": {
+        "role": "secondary",
+        "displayName": "Forest Dark Category Programming",
+        "tonalRamp": [
+          "oklch(15% 0.0198 162.02)",
+          "oklch(26% 0.0340 162.02)",
+          "oklch(37% 0.0454 162.02)",
+          "oklch(49% 0.0567 162.02)",
+          "oklch(61% 0.0567 162.02)",
+          "oklch(73% 0.0454 162.02)",
+          "oklch(85% 0.0284 162.02)",
+          "oklch(95% 0.0113 162.02)"
+        ]
+      },
+      "forest-dark-category-management": {
+        "role": "secondary",
+        "displayName": "Forest Dark Category Management",
+        "tonalRamp": [
+          "oklch(15% 0.0209 237.69)",
+          "oklch(26% 0.0359 237.69)",
+          "oklch(37% 0.0479 237.69)",
+          "oklch(49% 0.0598 237.69)",
+          "oklch(61% 0.0598 237.69)",
+          "oklch(73% 0.0479 237.69)",
+          "oklch(85% 0.0299 237.69)",
+          "oklch(95% 0.0120 237.69)"
+        ]
+      },
+      "forest-dark-category-finance": {
+        "role": "secondary",
+        "displayName": "Forest Dark Category Finance",
+        "tonalRamp": [
+          "oklch(15% 0.0304 84.79)",
+          "oklch(26% 0.0520 84.79)",
+          "oklch(37% 0.0694 84.79)",
+          "oklch(49% 0.0867 84.79)",
+          "oklch(61% 0.0867 84.79)",
+          "oklch(73% 0.0694 84.79)",
+          "oklch(85% 0.0434 84.79)",
+          "oklch(95% 0.0173 84.79)"
+        ]
+      },
+      "forest-dark-category-other": {
+        "role": "secondary",
+        "displayName": "Forest Dark Category Other",
+        "tonalRamp": [
+          "oklch(15% 0.0058 233.07)",
+          "oklch(26% 0.0099 233.07)",
+          "oklch(37% 0.0132 233.07)",
+          "oklch(49% 0.0165 233.07)",
+          "oklch(61% 0.0165 233.07)",
+          "oklch(73% 0.0132 233.07)",
+          "oklch(85% 0.0082 233.07)",
+          "oklch(95% 0.0033 233.07)"
+        ]
+      },
+      "forest-dark-category-product": {
+        "role": "secondary",
+        "displayName": "Forest Dark Category Product",
+        "tonalRamp": [
+          "oklch(15% 0.0207 79.74)",
+          "oklch(26% 0.0354 79.74)",
+          "oklch(37% 0.0472 79.74)",
+          "oklch(49% 0.0591 79.74)",
+          "oklch(61% 0.0591 79.74)",
+          "oklch(73% 0.0472 79.74)",
+          "oklch(85% 0.0295 79.74)",
+          "oklch(95% 0.0118 79.74)"
+        ]
+      },
+      "forest-light-background": {
+        "role": "neutral",
+        "displayName": "Forest Light Background",
+        "tonalRamp": [
+          "oklch(15% 0.0032 106.57)",
+          "oklch(26% 0.0056 106.57)",
+          "oklch(37% 0.0074 106.57)",
+          "oklch(49% 0.0093 106.57)",
+          "oklch(61% 0.0093 106.57)",
+          "oklch(73% 0.0074 106.57)",
+          "oklch(85% 0.0046 106.57)",
+          "oklch(95% 0.0019 106.57)"
+        ]
+      },
+      "forest-light-surface": {
+        "role": "neutral",
+        "displayName": "Forest Light Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(26% 0.0000 89.88)",
+          "oklch(37% 0.0000 89.88)",
+          "oklch(49% 0.0000 89.88)",
+          "oklch(61% 0.0000 89.88)",
+          "oklch(73% 0.0000 89.88)",
+          "oklch(85% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "forest-light-surface-raised": {
+        "role": "neutral",
+        "displayName": "Forest Light Surface Raised",
+        "tonalRamp": [
+          "oklch(15% 0.0053 123.05)",
+          "oklch(26% 0.0092 123.05)",
+          "oklch(37% 0.0122 123.05)",
+          "oklch(49% 0.0153 123.05)",
+          "oklch(61% 0.0153 123.05)",
+          "oklch(73% 0.0122 123.05)",
+          "oklch(85% 0.0076 123.05)",
+          "oklch(95% 0.0031 123.05)"
+        ]
+      },
+      "forest-light-foreground": {
+        "role": "neutral",
+        "displayName": "Forest Light Foreground",
+        "tonalRamp": [
+          "oklch(15% 0.0062 158.64)",
+          "oklch(26% 0.0107 158.64)",
+          "oklch(37% 0.0142 158.64)",
+          "oklch(49% 0.0178 158.64)",
+          "oklch(61% 0.0178 158.64)",
+          "oklch(73% 0.0142 158.64)",
+          "oklch(85% 0.0089 158.64)",
+          "oklch(95% 0.0036 158.64)"
+        ]
+      },
+      "forest-light-muted": {
+        "role": "neutral",
+        "displayName": "Forest Light Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0108 146.77)",
+          "oklch(26% 0.0185 146.77)",
+          "oklch(37% 0.0246 146.77)",
+          "oklch(49% 0.0308 146.77)",
+          "oklch(61% 0.0308 146.77)",
+          "oklch(73% 0.0246 146.77)",
+          "oklch(85% 0.0154 146.77)",
+          "oklch(95% 0.0062 146.77)"
+        ]
+      },
+      "forest-light-line": {
+        "role": "neutral",
+        "displayName": "Forest Light Line",
+        "tonalRamp": [
+          "oklch(15% 0.0071 135.84)",
+          "oklch(26% 0.0121 135.84)",
+          "oklch(37% 0.0162 135.84)",
+          "oklch(49% 0.0202 135.84)",
+          "oklch(61% 0.0202 135.84)",
+          "oklch(73% 0.0162 135.84)",
+          "oklch(85% 0.0101 135.84)",
+          "oklch(95% 0.0040 135.84)"
+        ]
+      },
+      "forest-light-accent": {
+        "role": "primary",
+        "displayName": "Forest Light Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0257 161.91)",
+          "oklch(26% 0.0440 161.91)",
+          "oklch(37% 0.0587 161.91)",
+          "oklch(49% 0.0734 161.91)",
+          "oklch(61% 0.0734 161.91)",
+          "oklch(73% 0.0587 161.91)",
+          "oklch(85% 0.0367 161.91)",
+          "oklch(95% 0.0147 161.91)"
+        ]
+      },
+      "forest-light-accent-strong": {
+        "role": "primary",
+        "displayName": "Forest Light Accent Strong",
+        "tonalRamp": [
+          "oklch(15% 0.0217 160.46)",
+          "oklch(26% 0.0372 160.46)",
+          "oklch(37% 0.0496 160.46)",
+          "oklch(49% 0.0620 160.46)",
+          "oklch(61% 0.0620 160.46)",
+          "oklch(73% 0.0496 160.46)",
+          "oklch(85% 0.0310 160.46)",
+          "oklch(95% 0.0124 160.46)"
+        ]
+      },
+      "forest-light-button-ink": {
+        "role": "neutral",
+        "displayName": "Forest Light Button Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(26% 0.0000 89.88)",
+          "oklch(37% 0.0000 89.88)",
+          "oklch(49% 0.0000 89.88)",
+          "oklch(61% 0.0000 89.88)",
+          "oklch(73% 0.0000 89.88)",
+          "oklch(85% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "forest-light-editorial-accent": {
+        "role": "primary",
+        "displayName": "Forest Light Editorial Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0257 161.91)",
+          "oklch(26% 0.0440 161.91)",
+          "oklch(37% 0.0587 161.91)",
+          "oklch(49% 0.0734 161.91)",
+          "oklch(61% 0.0734 161.91)",
+          "oklch(73% 0.0587 161.91)",
+          "oklch(85% 0.0367 161.91)",
+          "oklch(95% 0.0147 161.91)"
+        ]
+      },
+      "forest-light-control-border": {
+        "role": "neutral",
+        "displayName": "Forest Light Control Border",
+        "tonalRamp": [
+          "oklch(15% 0.0068 158.76)",
+          "oklch(26% 0.0117 158.76)",
+          "oklch(37% 0.0156 158.76)",
+          "oklch(49% 0.0195 158.76)",
+          "oklch(61% 0.0195 158.76)",
+          "oklch(73% 0.0156 158.76)",
+          "oklch(85% 0.0098 158.76)",
+          "oklch(95% 0.0039 158.76)"
+        ]
+      },
+      "forest-light-success": {
+        "role": "secondary",
+        "displayName": "Forest Light Success",
+        "tonalRamp": [
+          "oklch(15% 0.0289 157.40)",
+          "oklch(26% 0.0496 157.40)",
+          "oklch(37% 0.0661 157.40)",
+          "oklch(49% 0.0826 157.40)",
+          "oklch(61% 0.0826 157.40)",
+          "oklch(73% 0.0661 157.40)",
+          "oklch(85% 0.0413 157.40)",
+          "oklch(95% 0.0165 157.40)"
+        ]
+      },
+      "forest-light-warning": {
+        "role": "secondary",
+        "displayName": "Forest Light Warning",
+        "tonalRamp": [
+          "oklch(15% 0.0352 70.61)",
+          "oklch(26% 0.0604 70.61)",
+          "oklch(37% 0.0805 70.61)",
+          "oklch(49% 0.1006 70.61)",
+          "oklch(61% 0.1006 70.61)",
+          "oklch(73% 0.0805 70.61)",
+          "oklch(85% 0.0503 70.61)",
+          "oklch(95% 0.0201 70.61)"
+        ]
+      },
+      "forest-light-destructive": {
+        "role": "secondary",
+        "displayName": "Forest Light Destructive",
+        "tonalRamp": [
+          "oklch(15% 0.0539 27.15)",
+          "oklch(26% 0.0924 27.15)",
+          "oklch(37% 0.1232 27.15)",
+          "oklch(49% 0.1540 27.15)",
+          "oklch(61% 0.1540 27.15)",
+          "oklch(73% 0.1232 27.15)",
+          "oklch(85% 0.0770 27.15)",
+          "oklch(95% 0.0308 27.15)"
+        ]
+      },
+      "forest-light-info": {
+        "role": "secondary",
+        "displayName": "Forest Light Info",
+        "tonalRamp": [
+          "oklch(15% 0.0262 236.30)",
+          "oklch(26% 0.0450 236.30)",
+          "oklch(37% 0.0600 236.30)",
+          "oklch(49% 0.0750 236.30)",
+          "oklch(61% 0.0750 236.30)",
+          "oklch(73% 0.0600 236.30)",
+          "oklch(85% 0.0375 236.30)",
+          "oklch(95% 0.0150 236.30)"
+        ]
+      },
+      "forest-light-shadow-color": {
+        "role": "neutral",
+        "displayName": "Forest Light Shadow Color",
+        "tonalRamp": [
+          "oklch(15% 0.0123 242.96)",
+          "oklch(26% 0.0212 242.96)",
+          "oklch(37% 0.0282 242.96)",
+          "oklch(49% 0.0353 242.96)",
+          "oklch(61% 0.0353 242.96)",
+          "oklch(73% 0.0282 242.96)",
+          "oklch(85% 0.0176 242.96)",
+          "oklch(95% 0.0071 242.96)"
+        ]
+      },
+      "forest-light-category-math": {
+        "role": "secondary",
+        "displayName": "Forest Light Category Math",
+        "tonalRamp": [
+          "oklch(15% 0.0406 36.55)",
+          "oklch(26% 0.0696 36.55)",
+          "oklch(37% 0.0928 36.55)",
+          "oklch(49% 0.1160 36.55)",
+          "oklch(61% 0.1160 36.55)",
+          "oklch(73% 0.0928 36.55)",
+          "oklch(85% 0.0580 36.55)",
+          "oklch(95% 0.0232 36.55)"
+        ]
+      },
+      "forest-light-category-programming": {
+        "role": "secondary",
+        "displayName": "Forest Light Category Programming",
+        "tonalRamp": [
+          "oklch(15% 0.0298 158.27)",
+          "oklch(26% 0.0511 158.27)",
+          "oklch(37% 0.0682 158.27)",
+          "oklch(49% 0.0852 158.27)",
+          "oklch(61% 0.0852 158.27)",
+          "oklch(73% 0.0682 158.27)",
+          "oklch(85% 0.0426 158.27)",
+          "oklch(95% 0.0170 158.27)"
+        ]
+      },
+      "forest-light-category-management": {
+        "role": "secondary",
+        "displayName": "Forest Light Category Management",
+        "tonalRamp": [
+          "oklch(15% 0.0248 231.76)",
+          "oklch(26% 0.0424 231.76)",
+          "oklch(37% 0.0566 231.76)",
+          "oklch(49% 0.0707 231.76)",
+          "oklch(61% 0.0707 231.76)",
+          "oklch(73% 0.0566 231.76)",
+          "oklch(85% 0.0354 231.76)",
+          "oklch(95% 0.0141 231.76)"
+        ]
+      },
+      "forest-light-category-finance": {
+        "role": "secondary",
+        "displayName": "Forest Light Category Finance",
+        "tonalRamp": [
+          "oklch(15% 0.0326 74.24)",
+          "oklch(26% 0.0559 74.24)",
+          "oklch(37% 0.0745 74.24)",
+          "oklch(49% 0.0932 74.24)",
+          "oklch(61% 0.0932 74.24)",
+          "oklch(73% 0.0745 74.24)",
+          "oklch(85% 0.0466 74.24)",
+          "oklch(95% 0.0186 74.24)"
+        ]
+      },
+      "forest-light-category-other": {
+        "role": "secondary",
+        "displayName": "Forest Light Category Other",
+        "tonalRamp": [
+          "oklch(15% 0.0078 231.12)",
+          "oklch(26% 0.0134 231.12)",
+          "oklch(37% 0.0179 231.12)",
+          "oklch(49% 0.0224 231.12)",
+          "oklch(61% 0.0224 231.12)",
+          "oklch(73% 0.0179 231.12)",
+          "oklch(85% 0.0112 231.12)",
+          "oklch(95% 0.0045 231.12)"
+        ]
+      },
+      "forest-light-category-product": {
+        "role": "secondary",
+        "displayName": "Forest Light Category Product",
+        "tonalRamp": [
+          "oklch(15% 0.0247 82.23)",
+          "oklch(26% 0.0424 82.23)",
+          "oklch(37% 0.0565 82.23)",
+          "oklch(49% 0.0706 82.23)",
+          "oklch(61% 0.0706 82.23)",
+          "oklch(73% 0.0565 82.23)",
+          "oklch(85% 0.0353 82.23)",
+          "oklch(95% 0.0141 82.23)"
+        ]
+      },
+      "blueprint-dark-background": {
+        "role": "neutral",
+        "displayName": "Blueprint Dark Background",
+        "tonalRamp": [
+          "oklch(15% 0.0093 242.26)",
+          "oklch(26% 0.0159 242.26)",
+          "oklch(37% 0.0212 242.26)",
+          "oklch(49% 0.0264 242.26)",
+          "oklch(61% 0.0264 242.26)",
+          "oklch(73% 0.0212 242.26)",
+          "oklch(85% 0.0132 242.26)",
+          "oklch(95% 0.0053 242.26)"
+        ]
+      },
+      "blueprint-dark-surface": {
+        "role": "neutral",
+        "displayName": "Blueprint Dark Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0115 242.16)",
+          "oklch(26% 0.0197 242.16)",
+          "oklch(37% 0.0262 242.16)",
+          "oklch(49% 0.0328 242.16)",
+          "oklch(61% 0.0328 242.16)",
+          "oklch(73% 0.0262 242.16)",
+          "oklch(85% 0.0164 242.16)",
+          "oklch(95% 0.0066 242.16)"
+        ]
+      },
+      "blueprint-dark-surface-raised": {
+        "role": "neutral",
+        "displayName": "Blueprint Dark Surface Raised",
+        "tonalRamp": [
+          "oklch(15% 0.0131 240.23)",
+          "oklch(26% 0.0224 240.23)",
+          "oklch(37% 0.0299 240.23)",
+          "oklch(49% 0.0373 240.23)",
+          "oklch(61% 0.0373 240.23)",
+          "oklch(73% 0.0299 240.23)",
+          "oklch(85% 0.0187 240.23)",
+          "oklch(95% 0.0075 240.23)"
+        ]
+      },
+      "blueprint-dark-foreground": {
+        "role": "neutral",
+        "displayName": "Blueprint Dark Foreground",
+        "tonalRamp": [
+          "oklch(15% 0.0018 228.82)",
+          "oklch(26% 0.0030 228.82)",
+          "oklch(37% 0.0040 228.82)",
+          "oklch(49% 0.0051 228.82)",
+          "oklch(61% 0.0051 228.82)",
+          "oklch(73% 0.0040 228.82)",
+          "oklch(85% 0.0025 228.82)",
+          "oklch(95% 0.0010 228.82)"
+        ]
+      },
+      "blueprint-dark-muted": {
+        "role": "neutral",
+        "displayName": "Blueprint Dark Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0085 240.16)",
+          "oklch(26% 0.0147 240.16)",
+          "oklch(37% 0.0195 240.16)",
+          "oklch(49% 0.0244 240.16)",
+          "oklch(61% 0.0244 240.16)",
+          "oklch(73% 0.0195 240.16)",
+          "oklch(85% 0.0122 240.16)",
+          "oklch(95% 0.0049 240.16)"
+        ]
+      },
+      "blueprint-dark-line": {
+        "role": "neutral",
+        "displayName": "Blueprint Dark Line",
+        "tonalRamp": [
+          "oklch(15% 0.0136 235.08)",
+          "oklch(26% 0.0233 235.08)",
+          "oklch(37% 0.0310 235.08)",
+          "oklch(49% 0.0388 235.08)",
+          "oklch(61% 0.0388 235.08)",
+          "oklch(73% 0.0310 235.08)",
+          "oklch(85% 0.0194 235.08)",
+          "oklch(95% 0.0078 235.08)"
+        ]
+      },
+      "blueprint-dark-accent": {
+        "role": "primary",
+        "displayName": "Blueprint Dark Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0230 236.75)",
+          "oklch(26% 0.0395 236.75)",
+          "oklch(37% 0.0526 236.75)",
+          "oklch(49% 0.0658 236.75)",
+          "oklch(61% 0.0658 236.75)",
+          "oklch(73% 0.0526 236.75)",
+          "oklch(85% 0.0329 236.75)",
+          "oklch(95% 0.0132 236.75)"
+        ]
+      },
+      "blueprint-dark-accent-strong": {
+        "role": "primary",
+        "displayName": "Blueprint Dark Accent Strong",
+        "tonalRamp": [
+          "oklch(15% 0.0163 235.21)",
+          "oklch(26% 0.0279 235.21)",
+          "oklch(37% 0.0372 235.21)",
+          "oklch(49% 0.0465 235.21)",
+          "oklch(61% 0.0465 235.21)",
+          "oklch(73% 0.0372 235.21)",
+          "oklch(85% 0.0233 235.21)",
+          "oklch(95% 0.0093 235.21)"
+        ]
+      },
+      "blueprint-dark-button-ink": {
+        "role": "neutral",
+        "displayName": "Blueprint Dark Button Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0093 242.26)",
+          "oklch(26% 0.0159 242.26)",
+          "oklch(37% 0.0212 242.26)",
+          "oklch(49% 0.0264 242.26)",
+          "oklch(61% 0.0264 242.26)",
+          "oklch(73% 0.0212 242.26)",
+          "oklch(85% 0.0132 242.26)",
+          "oklch(95% 0.0053 242.26)"
+        ]
+      },
+      "blueprint-dark-editorial-accent": {
+        "role": "primary",
+        "displayName": "Blueprint Dark Editorial Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0294 52.18)",
+          "oklch(26% 0.0504 52.18)",
+          "oklch(37% 0.0672 52.18)",
+          "oklch(49% 0.0840 52.18)",
+          "oklch(61% 0.0840 52.18)",
+          "oklch(73% 0.0672 52.18)",
+          "oklch(85% 0.0420 52.18)",
+          "oklch(95% 0.0168 52.18)"
+        ]
+      },
+      "blueprint-dark-control-border": {
+        "role": "neutral",
+        "displayName": "Blueprint Dark Control Border",
+        "tonalRamp": [
+          "oklch(15% 0.0060 166.49)",
+          "oklch(26% 0.0103 166.49)",
+          "oklch(37% 0.0137 166.49)",
+          "oklch(49% 0.0171 166.49)",
+          "oklch(61% 0.0171 166.49)",
+          "oklch(73% 0.0137 166.49)",
+          "oklch(85% 0.0086 166.49)",
+          "oklch(95% 0.0034 166.49)"
+        ]
+      },
+      "blueprint-dark-success": {
+        "role": "secondary",
+        "displayName": "Blueprint Dark Success",
+        "tonalRamp": [
+          "oklch(15% 0.0264 155.23)",
+          "oklch(26% 0.0452 155.23)",
+          "oklch(37% 0.0603 155.23)",
+          "oklch(49% 0.0754 155.23)",
+          "oklch(61% 0.0754 155.23)",
+          "oklch(73% 0.0603 155.23)",
+          "oklch(85% 0.0377 155.23)",
+          "oklch(95% 0.0151 155.23)"
+        ]
+      },
+      "blueprint-dark-warning": {
+        "role": "secondary",
+        "displayName": "Blueprint Dark Warning",
+        "tonalRamp": [
+          "oklch(15% 0.0334 84.25)",
+          "oklch(26% 0.0573 84.25)",
+          "oklch(37% 0.0764 84.25)",
+          "oklch(49% 0.0955 84.25)",
+          "oklch(61% 0.0955 84.25)",
+          "oklch(73% 0.0764 84.25)",
+          "oklch(85% 0.0477 84.25)",
+          "oklch(95% 0.0191 84.25)"
+        ]
+      },
+      "blueprint-dark-destructive": {
+        "role": "secondary",
+        "displayName": "Blueprint Dark Destructive",
+        "tonalRamp": [
+          "oklch(15% 0.0352 32.90)",
+          "oklch(26% 0.0603 32.90)",
+          "oklch(37% 0.0804 32.90)",
+          "oklch(49% 0.1005 32.90)",
+          "oklch(61% 0.1005 32.90)",
+          "oklch(73% 0.0804 32.90)",
+          "oklch(85% 0.0502 32.90)",
+          "oklch(95% 0.0201 32.90)"
+        ]
+      },
+      "blueprint-dark-info": {
+        "role": "secondary",
+        "displayName": "Blueprint Dark Info",
+        "tonalRamp": [
+          "oklch(15% 0.0207 234.37)",
+          "oklch(26% 0.0355 234.37)",
+          "oklch(37% 0.0473 234.37)",
+          "oklch(49% 0.0591 234.37)",
+          "oklch(61% 0.0591 234.37)",
+          "oklch(73% 0.0473 234.37)",
+          "oklch(85% 0.0296 234.37)",
+          "oklch(95% 0.0118 234.37)"
+        ]
+      },
+      "blueprint-dark-shadow-color": {
+        "role": "neutral",
+        "displayName": "Blueprint Dark Shadow Color",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.00)",
+          "oklch(26% 0.0000 0.00)",
+          "oklch(37% 0.0000 0.00)",
+          "oklch(49% 0.0000 0.00)",
+          "oklch(61% 0.0000 0.00)",
+          "oklch(73% 0.0000 0.00)",
+          "oklch(85% 0.0000 0.00)",
+          "oklch(95% 0.0000 0.00)"
+        ]
+      },
+      "blueprint-dark-category-math": {
+        "role": "secondary",
+        "displayName": "Blueprint Dark Category Math",
+        "tonalRamp": [
+          "oklch(15% 0.0259 31.31)",
+          "oklch(26% 0.0444 31.31)",
+          "oklch(37% 0.0591 31.31)",
+          "oklch(49% 0.0739 31.31)",
+          "oklch(61% 0.0739 31.31)",
+          "oklch(73% 0.0591 31.31)",
+          "oklch(85% 0.0370 31.31)",
+          "oklch(95% 0.0148 31.31)"
+        ]
+      },
+      "blueprint-dark-category-programming": {
+        "role": "secondary",
+        "displayName": "Blueprint Dark Category Programming",
+        "tonalRamp": [
+          "oklch(15% 0.0198 162.02)",
+          "oklch(26% 0.0340 162.02)",
+          "oklch(37% 0.0454 162.02)",
+          "oklch(49% 0.0567 162.02)",
+          "oklch(61% 0.0567 162.02)",
+          "oklch(73% 0.0454 162.02)",
+          "oklch(85% 0.0284 162.02)",
+          "oklch(95% 0.0113 162.02)"
+        ]
+      },
+      "blueprint-dark-category-management": {
+        "role": "secondary",
+        "displayName": "Blueprint Dark Category Management",
+        "tonalRamp": [
+          "oklch(15% 0.0209 237.69)",
+          "oklch(26% 0.0359 237.69)",
+          "oklch(37% 0.0479 237.69)",
+          "oklch(49% 0.0598 237.69)",
+          "oklch(61% 0.0598 237.69)",
+          "oklch(73% 0.0479 237.69)",
+          "oklch(85% 0.0299 237.69)",
+          "oklch(95% 0.0120 237.69)"
+        ]
+      },
+      "blueprint-dark-category-finance": {
+        "role": "secondary",
+        "displayName": "Blueprint Dark Category Finance",
+        "tonalRamp": [
+          "oklch(15% 0.0304 84.79)",
+          "oklch(26% 0.0520 84.79)",
+          "oklch(37% 0.0694 84.79)",
+          "oklch(49% 0.0867 84.79)",
+          "oklch(61% 0.0867 84.79)",
+          "oklch(73% 0.0694 84.79)",
+          "oklch(85% 0.0434 84.79)",
+          "oklch(95% 0.0173 84.79)"
+        ]
+      },
+      "blueprint-dark-category-other": {
+        "role": "secondary",
+        "displayName": "Blueprint Dark Category Other",
+        "tonalRamp": [
+          "oklch(15% 0.0058 233.07)",
+          "oklch(26% 0.0099 233.07)",
+          "oklch(37% 0.0132 233.07)",
+          "oklch(49% 0.0165 233.07)",
+          "oklch(61% 0.0165 233.07)",
+          "oklch(73% 0.0132 233.07)",
+          "oklch(85% 0.0082 233.07)",
+          "oklch(95% 0.0033 233.07)"
+        ]
+      },
+      "blueprint-dark-category-product": {
+        "role": "secondary",
+        "displayName": "Blueprint Dark Category Product",
+        "tonalRamp": [
+          "oklch(15% 0.0207 79.74)",
+          "oklch(26% 0.0354 79.74)",
+          "oklch(37% 0.0472 79.74)",
+          "oklch(49% 0.0591 79.74)",
+          "oklch(61% 0.0591 79.74)",
+          "oklch(73% 0.0472 79.74)",
+          "oklch(85% 0.0295 79.74)",
+          "oklch(95% 0.0118 79.74)"
+        ]
+      },
+      "blueprint-light-background": {
+        "role": "neutral",
+        "displayName": "Blueprint Light Background",
+        "tonalRamp": [
+          "oklch(15% 0.0012 219.53)",
+          "oklch(26% 0.0021 219.53)",
+          "oklch(37% 0.0028 219.53)",
+          "oklch(49% 0.0035 219.53)",
+          "oklch(61% 0.0035 219.53)",
+          "oklch(73% 0.0028 219.53)",
+          "oklch(85% 0.0017 219.53)",
+          "oklch(95% 0.0007 219.53)"
+        ]
+      },
+      "blueprint-light-surface": {
+        "role": "neutral",
+        "displayName": "Blueprint Light Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(26% 0.0000 89.88)",
+          "oklch(37% 0.0000 89.88)",
+          "oklch(49% 0.0000 89.88)",
+          "oklch(61% 0.0000 89.88)",
+          "oklch(73% 0.0000 89.88)",
+          "oklch(85% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "blueprint-light-surface-raised": {
+        "role": "neutral",
+        "displayName": "Blueprint Light Surface Raised",
+        "tonalRamp": [
+          "oklch(15% 0.0036 228.89)",
+          "oklch(26% 0.0061 228.89)",
+          "oklch(37% 0.0081 228.89)",
+          "oklch(49% 0.0102 228.89)",
+          "oklch(61% 0.0102 228.89)",
+          "oklch(73% 0.0081 228.89)",
+          "oklch(85% 0.0051 228.89)",
+          "oklch(95% 0.0020 228.89)"
+        ]
+      },
+      "blueprint-light-foreground": {
+        "role": "neutral",
+        "displayName": "Blueprint Light Foreground",
+        "tonalRamp": [
+          "oklch(15% 0.0123 242.96)",
+          "oklch(26% 0.0212 242.96)",
+          "oklch(37% 0.0282 242.96)",
+          "oklch(49% 0.0353 242.96)",
+          "oklch(61% 0.0353 242.96)",
+          "oklch(73% 0.0282 242.96)",
+          "oklch(85% 0.0176 242.96)",
+          "oklch(95% 0.0071 242.96)"
+        ]
+      },
+      "blueprint-light-muted": {
+        "role": "neutral",
+        "displayName": "Blueprint Light Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0123 239.51)",
+          "oklch(26% 0.0210 239.51)",
+          "oklch(37% 0.0281 239.51)",
+          "oklch(49% 0.0351 239.51)",
+          "oklch(61% 0.0351 239.51)",
+          "oklch(73% 0.0281 239.51)",
+          "oklch(85% 0.0175 239.51)",
+          "oklch(95% 0.0070 239.51)"
+        ]
+      },
+      "blueprint-light-line": {
+        "role": "neutral",
+        "displayName": "Blueprint Light Line",
+        "tonalRamp": [
+          "oklch(15% 0.0063 234.54)",
+          "oklch(26% 0.0108 234.54)",
+          "oklch(37% 0.0144 234.54)",
+          "oklch(49% 0.0180 234.54)",
+          "oklch(61% 0.0180 234.54)",
+          "oklch(73% 0.0144 234.54)",
+          "oklch(85% 0.0090 234.54)",
+          "oklch(95% 0.0036 234.54)"
+        ]
+      },
+      "blueprint-light-accent": {
+        "role": "primary",
+        "displayName": "Blueprint Light Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0262 236.30)",
+          "oklch(26% 0.0450 236.30)",
+          "oklch(37% 0.0600 236.30)",
+          "oklch(49% 0.0750 236.30)",
+          "oklch(61% 0.0750 236.30)",
+          "oklch(73% 0.0600 236.30)",
+          "oklch(85% 0.0375 236.30)",
+          "oklch(95% 0.0150 236.30)"
+        ]
+      },
+      "blueprint-light-accent-strong": {
+        "role": "primary",
+        "displayName": "Blueprint Light Accent Strong",
+        "tonalRamp": [
+          "oklch(15% 0.0221 238.16)",
+          "oklch(26% 0.0380 238.16)",
+          "oklch(37% 0.0506 238.16)",
+          "oklch(49% 0.0633 238.16)",
+          "oklch(61% 0.0633 238.16)",
+          "oklch(73% 0.0506 238.16)",
+          "oklch(85% 0.0316 238.16)",
+          "oklch(95% 0.0127 238.16)"
+        ]
+      },
+      "blueprint-light-button-ink": {
+        "role": "neutral",
+        "displayName": "Blueprint Light Button Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(26% 0.0000 89.88)",
+          "oklch(37% 0.0000 89.88)",
+          "oklch(49% 0.0000 89.88)",
+          "oklch(61% 0.0000 89.88)",
+          "oklch(73% 0.0000 89.88)",
+          "oklch(85% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "blueprint-light-editorial-accent": {
+        "role": "primary",
+        "displayName": "Blueprint Light Editorial Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0456 40.03)",
+          "oklch(26% 0.0782 40.03)",
+          "oklch(37% 0.1043 40.03)",
+          "oklch(49% 0.1304 40.03)",
+          "oklch(61% 0.1304 40.03)",
+          "oklch(73% 0.1043 40.03)",
+          "oklch(85% 0.0652 40.03)",
+          "oklch(95% 0.0261 40.03)"
+        ]
+      },
+      "blueprint-light-control-border": {
+        "role": "neutral",
+        "displayName": "Blueprint Light Control Border",
+        "tonalRamp": [
+          "oklch(15% 0.0068 158.76)",
+          "oklch(26% 0.0117 158.76)",
+          "oklch(37% 0.0156 158.76)",
+          "oklch(49% 0.0195 158.76)",
+          "oklch(61% 0.0195 158.76)",
+          "oklch(73% 0.0156 158.76)",
+          "oklch(85% 0.0098 158.76)",
+          "oklch(95% 0.0039 158.76)"
+        ]
+      },
+      "blueprint-light-success": {
+        "role": "secondary",
+        "displayName": "Blueprint Light Success",
+        "tonalRamp": [
+          "oklch(15% 0.0289 157.40)",
+          "oklch(26% 0.0496 157.40)",
+          "oklch(37% 0.0661 157.40)",
+          "oklch(49% 0.0826 157.40)",
+          "oklch(61% 0.0826 157.40)",
+          "oklch(73% 0.0661 157.40)",
+          "oklch(85% 0.0413 157.40)",
+          "oklch(95% 0.0165 157.40)"
+        ]
+      },
+      "blueprint-light-warning": {
+        "role": "secondary",
+        "displayName": "Blueprint Light Warning",
+        "tonalRamp": [
+          "oklch(15% 0.0352 70.61)",
+          "oklch(26% 0.0604 70.61)",
+          "oklch(37% 0.0805 70.61)",
+          "oklch(49% 0.1006 70.61)",
+          "oklch(61% 0.1006 70.61)",
+          "oklch(73% 0.0805 70.61)",
+          "oklch(85% 0.0503 70.61)",
+          "oklch(95% 0.0201 70.61)"
+        ]
+      },
+      "blueprint-light-destructive": {
+        "role": "secondary",
+        "displayName": "Blueprint Light Destructive",
+        "tonalRamp": [
+          "oklch(15% 0.0539 27.15)",
+          "oklch(26% 0.0924 27.15)",
+          "oklch(37% 0.1232 27.15)",
+          "oklch(49% 0.1540 27.15)",
+          "oklch(61% 0.1540 27.15)",
+          "oklch(73% 0.1232 27.15)",
+          "oklch(85% 0.0770 27.15)",
+          "oklch(95% 0.0308 27.15)"
+        ]
+      },
+      "blueprint-light-info": {
+        "role": "secondary",
+        "displayName": "Blueprint Light Info",
+        "tonalRamp": [
+          "oklch(15% 0.0262 236.30)",
+          "oklch(26% 0.0450 236.30)",
+          "oklch(37% 0.0600 236.30)",
+          "oklch(49% 0.0750 236.30)",
+          "oklch(61% 0.0750 236.30)",
+          "oklch(73% 0.0600 236.30)",
+          "oklch(85% 0.0375 236.30)",
+          "oklch(95% 0.0150 236.30)"
+        ]
+      },
+      "blueprint-light-shadow-color": {
+        "role": "neutral",
+        "displayName": "Blueprint Light Shadow Color",
+        "tonalRamp": [
+          "oklch(15% 0.0123 242.96)",
+          "oklch(26% 0.0212 242.96)",
+          "oklch(37% 0.0282 242.96)",
+          "oklch(49% 0.0353 242.96)",
+          "oklch(61% 0.0353 242.96)",
+          "oklch(73% 0.0282 242.96)",
+          "oklch(85% 0.0176 242.96)",
+          "oklch(95% 0.0071 242.96)"
+        ]
+      },
+      "blueprint-light-category-math": {
+        "role": "secondary",
+        "displayName": "Blueprint Light Category Math",
+        "tonalRamp": [
+          "oklch(15% 0.0406 36.55)",
+          "oklch(26% 0.0696 36.55)",
+          "oklch(37% 0.0928 36.55)",
+          "oklch(49% 0.1160 36.55)",
+          "oklch(61% 0.1160 36.55)",
+          "oklch(73% 0.0928 36.55)",
+          "oklch(85% 0.0580 36.55)",
+          "oklch(95% 0.0232 36.55)"
+        ]
+      },
+      "blueprint-light-category-programming": {
+        "role": "secondary",
+        "displayName": "Blueprint Light Category Programming",
+        "tonalRamp": [
+          "oklch(15% 0.0298 158.27)",
+          "oklch(26% 0.0511 158.27)",
+          "oklch(37% 0.0682 158.27)",
+          "oklch(49% 0.0852 158.27)",
+          "oklch(61% 0.0852 158.27)",
+          "oklch(73% 0.0682 158.27)",
+          "oklch(85% 0.0426 158.27)",
+          "oklch(95% 0.0170 158.27)"
+        ]
+      },
+      "blueprint-light-category-management": {
+        "role": "secondary",
+        "displayName": "Blueprint Light Category Management",
+        "tonalRamp": [
+          "oklch(15% 0.0248 231.76)",
+          "oklch(26% 0.0424 231.76)",
+          "oklch(37% 0.0566 231.76)",
+          "oklch(49% 0.0707 231.76)",
+          "oklch(61% 0.0707 231.76)",
+          "oklch(73% 0.0566 231.76)",
+          "oklch(85% 0.0354 231.76)",
+          "oklch(95% 0.0141 231.76)"
+        ]
+      },
+      "blueprint-light-category-finance": {
+        "role": "secondary",
+        "displayName": "Blueprint Light Category Finance",
+        "tonalRamp": [
+          "oklch(15% 0.0326 74.24)",
+          "oklch(26% 0.0559 74.24)",
+          "oklch(37% 0.0745 74.24)",
+          "oklch(49% 0.0932 74.24)",
+          "oklch(61% 0.0932 74.24)",
+          "oklch(73% 0.0745 74.24)",
+          "oklch(85% 0.0466 74.24)",
+          "oklch(95% 0.0186 74.24)"
+        ]
+      },
+      "blueprint-light-category-other": {
+        "role": "secondary",
+        "displayName": "Blueprint Light Category Other",
+        "tonalRamp": [
+          "oklch(15% 0.0078 231.12)",
+          "oklch(26% 0.0134 231.12)",
+          "oklch(37% 0.0179 231.12)",
+          "oklch(49% 0.0224 231.12)",
+          "oklch(61% 0.0224 231.12)",
+          "oklch(73% 0.0179 231.12)",
+          "oklch(85% 0.0112 231.12)",
+          "oklch(95% 0.0045 231.12)"
+        ]
+      },
+      "blueprint-light-category-product": {
+        "role": "secondary",
+        "displayName": "Blueprint Light Category Product",
+        "tonalRamp": [
+          "oklch(15% 0.0247 82.23)",
+          "oklch(26% 0.0424 82.23)",
+          "oklch(37% 0.0565 82.23)",
+          "oklch(49% 0.0706 82.23)",
+          "oklch(61% 0.0706 82.23)",
+          "oklch(73% 0.0565 82.23)",
+          "oklch(85% 0.0353 82.23)",
+          "oklch(95% 0.0141 82.23)"
+        ]
+      },
+      "vermilion-dark-background": {
+        "role": "neutral",
+        "displayName": "Vermilion Dark Background",
+        "tonalRamp": [
+          "oklch(15% 0.0013 164.71)",
+          "oklch(26% 0.0022 164.71)",
+          "oklch(37% 0.0029 164.71)",
+          "oklch(49% 0.0036 164.71)",
+          "oklch(61% 0.0036 164.71)",
+          "oklch(73% 0.0029 164.71)",
+          "oklch(85% 0.0018 164.71)",
+          "oklch(95% 0.0007 164.71)"
+        ]
+      },
+      "vermilion-dark-surface": {
+        "role": "neutral",
+        "displayName": "Vermilion Dark Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0024 145.38)",
+          "oklch(26% 0.0042 145.38)",
+          "oklch(37% 0.0056 145.38)",
+          "oklch(49% 0.0070 145.38)",
+          "oklch(61% 0.0070 145.38)",
+          "oklch(73% 0.0056 145.38)",
+          "oklch(85% 0.0035 145.38)",
+          "oklch(95% 0.0014 145.38)"
+        ]
+      },
+      "vermilion-dark-surface-raised": {
+        "role": "neutral",
+        "displayName": "Vermilion Dark Surface Raised",
+        "tonalRamp": [
+          "oklch(15% 0.0039 145.30)",
+          "oklch(26% 0.0067 145.30)",
+          "oklch(37% 0.0089 145.30)",
+          "oklch(49% 0.0112 145.30)",
+          "oklch(61% 0.0112 145.30)",
+          "oklch(73% 0.0089 145.30)",
+          "oklch(85% 0.0056 145.30)",
+          "oklch(95% 0.0022 145.30)"
+        ]
+      },
+      "vermilion-dark-foreground": {
+        "role": "neutral",
+        "displayName": "Vermilion Dark Foreground",
+        "tonalRamp": [
+          "oklch(15% 0.0039 89.72)",
+          "oklch(26% 0.0067 89.72)",
+          "oklch(37% 0.0089 89.72)",
+          "oklch(49% 0.0111 89.72)",
+          "oklch(61% 0.0111 89.72)",
+          "oklch(73% 0.0089 89.72)",
+          "oklch(85% 0.0055 89.72)",
+          "oklch(95% 0.0022 89.72)"
+        ]
+      },
+      "vermilion-dark-muted": {
+        "role": "neutral",
+        "displayName": "Vermilion Dark Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0049 115.89)",
+          "oklch(26% 0.0084 115.89)",
+          "oklch(37% 0.0111 115.89)",
+          "oklch(49% 0.0139 115.89)",
+          "oklch(61% 0.0139 115.89)",
+          "oklch(73% 0.0111 115.89)",
+          "oklch(85% 0.0070 115.89)",
+          "oklch(95% 0.0028 115.89)"
+        ]
+      },
+      "vermilion-dark-line": {
+        "role": "neutral",
+        "displayName": "Vermilion Dark Line",
+        "tonalRamp": [
+          "oklch(15% 0.0063 151.38)",
+          "oklch(26% 0.0108 151.38)",
+          "oklch(37% 0.0144 151.38)",
+          "oklch(49% 0.0180 151.38)",
+          "oklch(61% 0.0180 151.38)",
+          "oklch(73% 0.0144 151.38)",
+          "oklch(85% 0.0090 151.38)",
+          "oklch(95% 0.0036 151.38)"
+        ]
+      },
+      "vermilion-dark-accent": {
+        "role": "primary",
+        "displayName": "Vermilion Dark Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0523 33.33)",
+          "oklch(26% 0.0896 33.33)",
+          "oklch(37% 0.1195 33.33)",
+          "oklch(49% 0.1494 33.33)",
+          "oklch(61% 0.1494 33.33)",
+          "oklch(73% 0.1195 33.33)",
+          "oklch(85% 0.0747 33.33)",
+          "oklch(95% 0.0299 33.33)"
+        ]
+      },
+      "vermilion-dark-accent-strong": {
+        "role": "primary",
+        "displayName": "Vermilion Dark Accent Strong",
+        "tonalRamp": [
+          "oklch(15% 0.0358 34.15)",
+          "oklch(26% 0.0615 34.15)",
+          "oklch(37% 0.0819 34.15)",
+          "oklch(49% 0.1024 34.15)",
+          "oklch(61% 0.1024 34.15)",
+          "oklch(73% 0.0819 34.15)",
+          "oklch(85% 0.0512 34.15)",
+          "oklch(95% 0.0205 34.15)"
+        ]
+      },
+      "vermilion-dark-button-ink": {
+        "role": "neutral",
+        "displayName": "Vermilion Dark Button Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0013 164.71)",
+          "oklch(26% 0.0022 164.71)",
+          "oklch(37% 0.0029 164.71)",
+          "oklch(49% 0.0036 164.71)",
+          "oklch(61% 0.0036 164.71)",
+          "oklch(73% 0.0029 164.71)",
+          "oklch(85% 0.0018 164.71)",
+          "oklch(95% 0.0007 164.71)"
+        ]
+      },
+      "vermilion-dark-editorial-accent": {
+        "role": "primary",
+        "displayName": "Vermilion Dark Editorial Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0523 33.33)",
+          "oklch(26% 0.0896 33.33)",
+          "oklch(37% 0.1195 33.33)",
+          "oklch(49% 0.1494 33.33)",
+          "oklch(61% 0.1494 33.33)",
+          "oklch(73% 0.1195 33.33)",
+          "oklch(85% 0.0747 33.33)",
+          "oklch(95% 0.0299 33.33)"
+        ]
+      },
+      "vermilion-dark-control-border": {
+        "role": "neutral",
+        "displayName": "Vermilion Dark Control Border",
+        "tonalRamp": [
+          "oklch(15% 0.0060 166.49)",
+          "oklch(26% 0.0103 166.49)",
+          "oklch(37% 0.0137 166.49)",
+          "oklch(49% 0.0171 166.49)",
+          "oklch(61% 0.0171 166.49)",
+          "oklch(73% 0.0137 166.49)",
+          "oklch(85% 0.0086 166.49)",
+          "oklch(95% 0.0034 166.49)"
+        ]
+      },
+      "vermilion-dark-success": {
+        "role": "secondary",
+        "displayName": "Vermilion Dark Success",
+        "tonalRamp": [
+          "oklch(15% 0.0264 155.23)",
+          "oklch(26% 0.0452 155.23)",
+          "oklch(37% 0.0603 155.23)",
+          "oklch(49% 0.0754 155.23)",
+          "oklch(61% 0.0754 155.23)",
+          "oklch(73% 0.0603 155.23)",
+          "oklch(85% 0.0377 155.23)",
+          "oklch(95% 0.0151 155.23)"
+        ]
+      },
+      "vermilion-dark-warning": {
+        "role": "secondary",
+        "displayName": "Vermilion Dark Warning",
+        "tonalRamp": [
+          "oklch(15% 0.0334 84.25)",
+          "oklch(26% 0.0573 84.25)",
+          "oklch(37% 0.0764 84.25)",
+          "oklch(49% 0.0955 84.25)",
+          "oklch(61% 0.0955 84.25)",
+          "oklch(73% 0.0764 84.25)",
+          "oklch(85% 0.0477 84.25)",
+          "oklch(95% 0.0191 84.25)"
+        ]
+      },
+      "vermilion-dark-destructive": {
+        "role": "secondary",
+        "displayName": "Vermilion Dark Destructive",
+        "tonalRamp": [
+          "oklch(15% 0.0352 32.90)",
+          "oklch(26% 0.0603 32.90)",
+          "oklch(37% 0.0804 32.90)",
+          "oklch(49% 0.1005 32.90)",
+          "oklch(61% 0.1005 32.90)",
+          "oklch(73% 0.0804 32.90)",
+          "oklch(85% 0.0502 32.90)",
+          "oklch(95% 0.0201 32.90)"
+        ]
+      },
+      "vermilion-dark-info": {
+        "role": "secondary",
+        "displayName": "Vermilion Dark Info",
+        "tonalRamp": [
+          "oklch(15% 0.0207 234.37)",
+          "oklch(26% 0.0355 234.37)",
+          "oklch(37% 0.0473 234.37)",
+          "oklch(49% 0.0591 234.37)",
+          "oklch(61% 0.0591 234.37)",
+          "oklch(73% 0.0473 234.37)",
+          "oklch(85% 0.0296 234.37)",
+          "oklch(95% 0.0118 234.37)"
+        ]
+      },
+      "vermilion-dark-shadow-color": {
+        "role": "neutral",
+        "displayName": "Vermilion Dark Shadow Color",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.00)",
+          "oklch(26% 0.0000 0.00)",
+          "oklch(37% 0.0000 0.00)",
+          "oklch(49% 0.0000 0.00)",
+          "oklch(61% 0.0000 0.00)",
+          "oklch(73% 0.0000 0.00)",
+          "oklch(85% 0.0000 0.00)",
+          "oklch(95% 0.0000 0.00)"
+        ]
+      },
+      "vermilion-dark-category-math": {
+        "role": "secondary",
+        "displayName": "Vermilion Dark Category Math",
+        "tonalRamp": [
+          "oklch(15% 0.0259 31.31)",
+          "oklch(26% 0.0444 31.31)",
+          "oklch(37% 0.0591 31.31)",
+          "oklch(49% 0.0739 31.31)",
+          "oklch(61% 0.0739 31.31)",
+          "oklch(73% 0.0591 31.31)",
+          "oklch(85% 0.0370 31.31)",
+          "oklch(95% 0.0148 31.31)"
+        ]
+      },
+      "vermilion-dark-category-programming": {
+        "role": "secondary",
+        "displayName": "Vermilion Dark Category Programming",
+        "tonalRamp": [
+          "oklch(15% 0.0198 162.02)",
+          "oklch(26% 0.0340 162.02)",
+          "oklch(37% 0.0454 162.02)",
+          "oklch(49% 0.0567 162.02)",
+          "oklch(61% 0.0567 162.02)",
+          "oklch(73% 0.0454 162.02)",
+          "oklch(85% 0.0284 162.02)",
+          "oklch(95% 0.0113 162.02)"
+        ]
+      },
+      "vermilion-dark-category-management": {
+        "role": "secondary",
+        "displayName": "Vermilion Dark Category Management",
+        "tonalRamp": [
+          "oklch(15% 0.0209 237.69)",
+          "oklch(26% 0.0359 237.69)",
+          "oklch(37% 0.0479 237.69)",
+          "oklch(49% 0.0598 237.69)",
+          "oklch(61% 0.0598 237.69)",
+          "oklch(73% 0.0479 237.69)",
+          "oklch(85% 0.0299 237.69)",
+          "oklch(95% 0.0120 237.69)"
+        ]
+      },
+      "vermilion-dark-category-finance": {
+        "role": "secondary",
+        "displayName": "Vermilion Dark Category Finance",
+        "tonalRamp": [
+          "oklch(15% 0.0304 84.79)",
+          "oklch(26% 0.0520 84.79)",
+          "oklch(37% 0.0694 84.79)",
+          "oklch(49% 0.0867 84.79)",
+          "oklch(61% 0.0867 84.79)",
+          "oklch(73% 0.0694 84.79)",
+          "oklch(85% 0.0434 84.79)",
+          "oklch(95% 0.0173 84.79)"
+        ]
+      },
+      "vermilion-dark-category-other": {
+        "role": "secondary",
+        "displayName": "Vermilion Dark Category Other",
+        "tonalRamp": [
+          "oklch(15% 0.0058 233.07)",
+          "oklch(26% 0.0099 233.07)",
+          "oklch(37% 0.0132 233.07)",
+          "oklch(49% 0.0165 233.07)",
+          "oklch(61% 0.0165 233.07)",
+          "oklch(73% 0.0132 233.07)",
+          "oklch(85% 0.0082 233.07)",
+          "oklch(95% 0.0033 233.07)"
+        ]
+      },
+      "vermilion-dark-category-product": {
+        "role": "secondary",
+        "displayName": "Vermilion Dark Category Product",
+        "tonalRamp": [
+          "oklch(15% 0.0207 79.74)",
+          "oklch(26% 0.0354 79.74)",
+          "oklch(37% 0.0472 79.74)",
+          "oklch(49% 0.0591 79.74)",
+          "oklch(61% 0.0591 79.74)",
+          "oklch(73% 0.0472 79.74)",
+          "oklch(85% 0.0295 79.74)",
+          "oklch(95% 0.0118 79.74)"
+        ]
+      },
+      "vermilion-light-background": {
+        "role": "neutral",
+        "displayName": "Vermilion Light Background",
+        "tonalRamp": [
+          "oklch(15% 0.0026 80.72)",
+          "oklch(26% 0.0044 80.72)",
+          "oklch(37% 0.0059 80.72)",
+          "oklch(49% 0.0074 80.72)",
+          "oklch(61% 0.0074 80.72)",
+          "oklch(73% 0.0059 80.72)",
+          "oklch(85% 0.0037 80.72)",
+          "oklch(95% 0.0015 80.72)"
+        ]
+      },
+      "vermilion-light-surface": {
+        "role": "neutral",
+        "displayName": "Vermilion Light Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(26% 0.0000 89.88)",
+          "oklch(37% 0.0000 89.88)",
+          "oklch(49% 0.0000 89.88)",
+          "oklch(61% 0.0000 89.88)",
+          "oklch(73% 0.0000 89.88)",
+          "oklch(85% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "vermilion-light-surface-raised": {
+        "role": "neutral",
+        "displayName": "Vermilion Light Surface Raised",
+        "tonalRamp": [
+          "oklch(15% 0.0040 71.89)",
+          "oklch(26% 0.0069 71.89)",
+          "oklch(37% 0.0092 71.89)",
+          "oklch(49% 0.0114 71.89)",
+          "oklch(61% 0.0114 71.89)",
+          "oklch(73% 0.0092 71.89)",
+          "oklch(85% 0.0057 71.89)",
+          "oklch(95% 0.0023 71.89)"
+        ]
+      },
+      "vermilion-light-foreground": {
+        "role": "neutral",
+        "displayName": "Vermilion Light Foreground",
+        "tonalRamp": [
+          "oklch(15% 0.0027 128.76)",
+          "oklch(26% 0.0046 128.76)",
+          "oklch(37% 0.0062 128.76)",
+          "oklch(49% 0.0077 128.76)",
+          "oklch(61% 0.0077 128.76)",
+          "oklch(73% 0.0062 128.76)",
+          "oklch(85% 0.0038 128.76)",
+          "oklch(95% 0.0015 128.76)"
+        ]
+      },
+      "vermilion-light-muted": {
+        "role": "neutral",
+        "displayName": "Vermilion Light Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0052 86.88)",
+          "oklch(26% 0.0090 86.88)",
+          "oklch(37% 0.0120 86.88)",
+          "oklch(49% 0.0150 86.88)",
+          "oklch(61% 0.0150 86.88)",
+          "oklch(73% 0.0120 86.88)",
+          "oklch(85% 0.0075 86.88)",
+          "oklch(95% 0.0030 86.88)"
+        ]
+      },
+      "vermilion-light-line": {
+        "role": "neutral",
+        "displayName": "Vermilion Light Line",
+        "tonalRamp": [
+          "oklch(15% 0.0051 74.41)",
+          "oklch(26% 0.0088 74.41)",
+          "oklch(37% 0.0117 74.41)",
+          "oklch(49% 0.0146 74.41)",
+          "oklch(61% 0.0146 74.41)",
+          "oklch(73% 0.0117 74.41)",
+          "oklch(85% 0.0073 74.41)",
+          "oklch(95% 0.0029 74.41)"
+        ]
+      },
+      "vermilion-light-accent": {
+        "role": "primary",
+        "displayName": "Vermilion Light Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0517 31.31)",
+          "oklch(26% 0.0886 31.31)",
+          "oklch(37% 0.1181 31.31)",
+          "oklch(49% 0.1476 31.31)",
+          "oklch(61% 0.1476 31.31)",
+          "oklch(73% 0.1181 31.31)",
+          "oklch(85% 0.0738 31.31)",
+          "oklch(95% 0.0295 31.31)"
+        ]
+      },
+      "vermilion-light-accent-strong": {
+        "role": "primary",
+        "displayName": "Vermilion Light Accent Strong",
+        "tonalRamp": [
+          "oklch(15% 0.0452 30.79)",
+          "oklch(26% 0.0775 30.79)",
+          "oklch(37% 0.1033 30.79)",
+          "oklch(49% 0.1292 30.79)",
+          "oklch(61% 0.1292 30.79)",
+          "oklch(73% 0.1033 30.79)",
+          "oklch(85% 0.0646 30.79)",
+          "oklch(95% 0.0258 30.79)"
+        ]
+      },
+      "vermilion-light-button-ink": {
+        "role": "neutral",
+        "displayName": "Vermilion Light Button Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(26% 0.0000 89.88)",
+          "oklch(37% 0.0000 89.88)",
+          "oklch(49% 0.0000 89.88)",
+          "oklch(61% 0.0000 89.88)",
+          "oklch(73% 0.0000 89.88)",
+          "oklch(85% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "vermilion-light-editorial-accent": {
+        "role": "primary",
+        "displayName": "Vermilion Light Editorial Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0517 31.31)",
+          "oklch(26% 0.0886 31.31)",
+          "oklch(37% 0.1181 31.31)",
+          "oklch(49% 0.1476 31.31)",
+          "oklch(61% 0.1476 31.31)",
+          "oklch(73% 0.1181 31.31)",
+          "oklch(85% 0.0738 31.31)",
+          "oklch(95% 0.0295 31.31)"
+        ]
+      },
+      "vermilion-light-control-border": {
+        "role": "neutral",
+        "displayName": "Vermilion Light Control Border",
+        "tonalRamp": [
+          "oklch(15% 0.0068 158.76)",
+          "oklch(26% 0.0117 158.76)",
+          "oklch(37% 0.0156 158.76)",
+          "oklch(49% 0.0195 158.76)",
+          "oklch(61% 0.0195 158.76)",
+          "oklch(73% 0.0156 158.76)",
+          "oklch(85% 0.0098 158.76)",
+          "oklch(95% 0.0039 158.76)"
+        ]
+      },
+      "vermilion-light-success": {
+        "role": "secondary",
+        "displayName": "Vermilion Light Success",
+        "tonalRamp": [
+          "oklch(15% 0.0289 157.40)",
+          "oklch(26% 0.0496 157.40)",
+          "oklch(37% 0.0661 157.40)",
+          "oklch(49% 0.0826 157.40)",
+          "oklch(61% 0.0826 157.40)",
+          "oklch(73% 0.0661 157.40)",
+          "oklch(85% 0.0413 157.40)",
+          "oklch(95% 0.0165 157.40)"
+        ]
+      },
+      "vermilion-light-warning": {
+        "role": "secondary",
+        "displayName": "Vermilion Light Warning",
+        "tonalRamp": [
+          "oklch(15% 0.0352 70.61)",
+          "oklch(26% 0.0604 70.61)",
+          "oklch(37% 0.0805 70.61)",
+          "oklch(49% 0.1006 70.61)",
+          "oklch(61% 0.1006 70.61)",
+          "oklch(73% 0.0805 70.61)",
+          "oklch(85% 0.0503 70.61)",
+          "oklch(95% 0.0201 70.61)"
+        ]
+      },
+      "vermilion-light-destructive": {
+        "role": "secondary",
+        "displayName": "Vermilion Light Destructive",
+        "tonalRamp": [
+          "oklch(15% 0.0539 27.15)",
+          "oklch(26% 0.0924 27.15)",
+          "oklch(37% 0.1232 27.15)",
+          "oklch(49% 0.1540 27.15)",
+          "oklch(61% 0.1540 27.15)",
+          "oklch(73% 0.1232 27.15)",
+          "oklch(85% 0.0770 27.15)",
+          "oklch(95% 0.0308 27.15)"
+        ]
+      },
+      "vermilion-light-info": {
+        "role": "secondary",
+        "displayName": "Vermilion Light Info",
+        "tonalRamp": [
+          "oklch(15% 0.0262 236.30)",
+          "oklch(26% 0.0450 236.30)",
+          "oklch(37% 0.0600 236.30)",
+          "oklch(49% 0.0750 236.30)",
+          "oklch(61% 0.0750 236.30)",
+          "oklch(73% 0.0600 236.30)",
+          "oklch(85% 0.0375 236.30)",
+          "oklch(95% 0.0150 236.30)"
+        ]
+      },
+      "vermilion-light-shadow-color": {
+        "role": "neutral",
+        "displayName": "Vermilion Light Shadow Color",
+        "tonalRamp": [
+          "oklch(15% 0.0123 242.96)",
+          "oklch(26% 0.0212 242.96)",
+          "oklch(37% 0.0282 242.96)",
+          "oklch(49% 0.0353 242.96)",
+          "oklch(61% 0.0353 242.96)",
+          "oklch(73% 0.0282 242.96)",
+          "oklch(85% 0.0176 242.96)",
+          "oklch(95% 0.0071 242.96)"
+        ]
+      },
+      "vermilion-light-category-math": {
+        "role": "secondary",
+        "displayName": "Vermilion Light Category Math",
+        "tonalRamp": [
+          "oklch(15% 0.0406 36.55)",
+          "oklch(26% 0.0696 36.55)",
+          "oklch(37% 0.0928 36.55)",
+          "oklch(49% 0.1160 36.55)",
+          "oklch(61% 0.1160 36.55)",
+          "oklch(73% 0.0928 36.55)",
+          "oklch(85% 0.0580 36.55)",
+          "oklch(95% 0.0232 36.55)"
+        ]
+      },
+      "vermilion-light-category-programming": {
+        "role": "secondary",
+        "displayName": "Vermilion Light Category Programming",
+        "tonalRamp": [
+          "oklch(15% 0.0298 158.27)",
+          "oklch(26% 0.0511 158.27)",
+          "oklch(37% 0.0682 158.27)",
+          "oklch(49% 0.0852 158.27)",
+          "oklch(61% 0.0852 158.27)",
+          "oklch(73% 0.0682 158.27)",
+          "oklch(85% 0.0426 158.27)",
+          "oklch(95% 0.0170 158.27)"
+        ]
+      },
+      "vermilion-light-category-management": {
+        "role": "secondary",
+        "displayName": "Vermilion Light Category Management",
+        "tonalRamp": [
+          "oklch(15% 0.0248 231.76)",
+          "oklch(26% 0.0424 231.76)",
+          "oklch(37% 0.0566 231.76)",
+          "oklch(49% 0.0707 231.76)",
+          "oklch(61% 0.0707 231.76)",
+          "oklch(73% 0.0566 231.76)",
+          "oklch(85% 0.0354 231.76)",
+          "oklch(95% 0.0141 231.76)"
+        ]
+      },
+      "vermilion-light-category-finance": {
+        "role": "secondary",
+        "displayName": "Vermilion Light Category Finance",
+        "tonalRamp": [
+          "oklch(15% 0.0326 74.24)",
+          "oklch(26% 0.0559 74.24)",
+          "oklch(37% 0.0745 74.24)",
+          "oklch(49% 0.0932 74.24)",
+          "oklch(61% 0.0932 74.24)",
+          "oklch(73% 0.0745 74.24)",
+          "oklch(85% 0.0466 74.24)",
+          "oklch(95% 0.0186 74.24)"
+        ]
+      },
+      "vermilion-light-category-other": {
+        "role": "secondary",
+        "displayName": "Vermilion Light Category Other",
+        "tonalRamp": [
+          "oklch(15% 0.0078 231.12)",
+          "oklch(26% 0.0134 231.12)",
+          "oklch(37% 0.0179 231.12)",
+          "oklch(49% 0.0224 231.12)",
+          "oklch(61% 0.0224 231.12)",
+          "oklch(73% 0.0179 231.12)",
+          "oklch(85% 0.0112 231.12)",
+          "oklch(95% 0.0045 231.12)"
+        ]
+      },
+      "vermilion-light-category-product": {
+        "role": "secondary",
+        "displayName": "Vermilion Light Category Product",
+        "tonalRamp": [
+          "oklch(15% 0.0247 82.23)",
+          "oklch(26% 0.0424 82.23)",
+          "oklch(37% 0.0565 82.23)",
+          "oklch(49% 0.0706 82.23)",
+          "oklch(61% 0.0706 82.23)",
+          "oklch(73% 0.0565 82.23)",
+          "oklch(85% 0.0353 82.23)",
+          "oklch(95% 0.0141 82.23)"
+        ]
+      },
+      "on-media": {
+        "role": "neutral",
+        "displayName": "On Media",
+        "tonalRamp": [
+          "oklch(15% 0.0045 86.83)",
+          "oklch(26% 0.0076 86.83)",
+          "oklch(37% 0.0102 86.83)",
+          "oklch(49% 0.0127 86.83)",
+          "oklch(61% 0.0127 86.83)",
+          "oklch(73% 0.0102 86.83)",
+          "oklch(85% 0.0064 86.83)",
+          "oklch(95% 0.0025 86.83)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Condensed engineering display",
+        "purpose": "Latin introduction headings."
+      },
+      "body": {
+        "displayName": "Bilingual reading",
+        "purpose": "Catalog prose and sustained reading."
+      },
+      "persian-display": {
+        "displayName": "Persian display",
+        "purpose": "Locale-specific introduction sizes and open line height."
+      }
+    },
+    "shadows": [
+      {
+        "name": "floating-elevation",
+        "value": "0 12px 32px var(--shadow-color)",
+        "purpose": "Floating menus, search results, mobile navigation, and audio status."
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-hover",
+        "value": "background 160ms ease",
+        "purpose": "Primary button state transition."
+      },
+      {
+        "name": "theme-reveal",
+        "value": "520ms cubic-bezier(0.22, 0.61, 0.36, 1)",
+        "purpose": "Radial theme reveal from toggle position; bypassed for reduced motion."
+      },
+      {
+        "name": "scroll-reveal",
+        "value": "420ms cubic-bezier(.23, 1, .32, 1)",
+        "purpose": "Active Web Animations one-time entry from opacity 0 and translateY(16px); keyboard focus reveals content and reduced motion bypasses."
+      },
+      {
+        "name": "sukuna-sequence",
+        "value": "23000ms",
+        "purpose": "Explicit cinematic exception with skip and reduced-motion bypass."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "style-name-hidden",
+        "value": "1200px"
+      },
+      {
+        "name": "navigation-density",
+        "value": "1080px"
+      },
+      {
+        "name": "career-branches-stack",
+        "value": "900px"
+      },
+      {
+        "name": "editorial-stack",
+        "value": "800px"
+      },
+      {
+        "name": "career-columns-stack",
+        "value": "700px"
+      },
+      {
+        "name": "mobile",
+        "value": "600px"
+      },
+      {
+        "name": "header-actions-row",
+        "value": "420px"
+      },
+      {
+        "name": "compact-brand",
+        "value": "360px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Filled editorial action; active style accent and readable ink.",
+      "html": "<button class=\"ds-primary\">Explore courses</button>",
+      "css": ".ds-primary{display:inline-flex;align-items:center;gap:22px;min-height:48px;padding:12px 18px;border:0;border-radius:4px;background:var(--accent);color:var(--button-ink);font-size:.8125rem;transition:background 160ms ease;cursor:pointer;font-family:var(--font-body),var(--font-persian),sans-serif;}.ds-primary:hover{background:var(--accent-strong)}.ds-primary:focus-visible{outline:2px solid var(--accent);outline-offset:4px;}.ds-primary:active{opacity:.76}"
+    },
+    {
+      "name": "Quiet Header Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Compact quiet header action, raised on hover.",
+      "html": "<button class=\"ds-quiet\">FA</button>",
+      "css": ".ds-quiet{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:8px;border:1px solid transparent;border-radius:4px;background:transparent;color:var(--foreground);cursor:pointer;font-family:var(--font-body),var(--font-persian),sans-serif;}.ds-quiet:hover{background:var(--surface-raised);border-color:var(--line)}.ds-quiet:focus-visible{outline:2px solid var(--accent);outline-offset:4px;}.ds-quiet:active{opacity:.76}"
+    },
+    {
+      "name": "Catalog Search Field",
+      "kind": "input",
+      "refersTo": "search-field",
+      "description": "Labeled search surface with control border and accent focus.",
+      "html": "<label class=\"ds-search-label\">Search courses<span class=\"ds-search\"><input aria-label=\"Search courses\" placeholder=\"Course name or code\"></span></label>",
+      "css": ".ds-search-label{display:block;color:var(--muted);font-size:.75rem;font-family:var(--font-body),var(--font-persian),sans-serif;}.ds-search{display:flex;align-items:center;min-height:48px;margin-top:6px;padding:0 15px;border:1px solid var(--control-border);border-radius:4px;background:var(--surface)}.ds-search input{width:100%;min-width:0;padding:12px 0;border:0;background:transparent;color:var(--foreground);font-size:.875rem;outline:none;font-family:var(--font-body),var(--font-persian),sans-serif;}.ds-search input::placeholder{color:var(--muted)}.ds-search:focus-within{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:2px}"
+    },
+    {
+      "name": "Selected Resource Filter",
+      "kind": "chip",
+      "refersTo": "filter-chip",
+      "description": "URL-backed resource filter in its selected state.",
+      "html": "<button class=\"ds-filter\" aria-pressed=\"true\">Japan connection</button>",
+      "css": ".ds-filter{padding:12px 15px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--foreground);font-size:.8125rem;cursor:pointer;font-family:var(--font-body),var(--font-persian),sans-serif;}.ds-filter[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}.ds-filter:focus-visible{outline:2px solid var(--accent);outline-offset:4px;}.ds-filter:active{opacity:.76}"
+    },
+    {
+      "name": "Career Domain Container",
+      "kind": "card",
+      "refersTo": "career-domain",
+      "description": "Filled enclosing domain with a raised linked guide row.",
+      "html": "<section class=\"ds-domain\"><h3>Production</h3><a class=\"ds-guide\" href=\"#career-guide\">Production planning guide</a></section>",
+      "css": ".ds-domain{padding:28px;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--foreground);font-family:var(--font-body),var(--font-persian),sans-serif;}.ds-domain h3{padding-bottom:22px;margin:0 0 24px;border-bottom:1px solid var(--line)}.ds-guide{display:block;padding:21px;border:1px solid var(--line);border-radius:10px;background:var(--surface-raised);color:var(--foreground);text-decoration:none}.ds-guide:hover{color:var(--accent)}.ds-guide:focus-visible{outline:2px solid var(--accent);outline-offset:4px;}.ds-guide:active{opacity:.76}"
+    },
+    {
+      "name": "Editorial Navigation",
+      "kind": "nav",
+      "refersTo": "navigation-active",
+      "description": "Flat navigation with a lower accent border for the active destination.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Primary\"><a href=\"#courses\" aria-current=\"page\">Courses</a><a href=\"#careers\">Careers</a></nav>",
+      "css": ".ds-nav{display:flex;gap:24px;border-top:1px solid var(--line);font-family:var(--font-body),var(--font-persian),sans-serif;}.ds-nav a{display:flex;align-items:center;min-height:50px;padding:10px 0;border-bottom:2px solid transparent;color:var(--muted);font-size:.8125rem;font-weight:500;text-decoration:none}.ds-nav a[aria-current=page]{color:var(--foreground);border-bottom-color:var(--accent)}.ds-nav a:hover{color:var(--accent)}.ds-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;}.ds-nav a:active{opacity:.76}"
+    },
+    {
+      "name": "Style Trigger",
+      "kind": "button",
+      "refersTo": "style-trigger",
+      "description": "Labeled appearance selector, with its current style visible when space permits.",
+      "html": "<button class=\"ds-style\" aria-haspopup=\"menu\">Style <span>Graphite + Amber</span><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></button>",
+      "css": ".ds-style{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--foreground);font-size:.8125rem;font-weight:600;line-height:1.5;cursor:pointer;font-family:var(--font-body),var(--font-persian),sans-serif;}.ds-style span{color:var(--muted);font-weight:400}.ds-style:hover{background:var(--surface-raised);border-color:var(--accent)}.ds-style:focus-visible{outline:2px solid var(--accent);outline-offset:4px;}.ds-style:active{opacity:.76}"
+    }
+  ],
+  "narrative": {
+    "northStar": "JJK field guide",
+    "overview": "The Japanese-inspired JJK field guide pairs compact engineering headings with a readable bilingual catalog. Students explore courses, graduate pathways, tools, resources, and careers, then inspect their details. Supplied artwork identifies established subject domains; the approved appearance comparison changes ordinary interface colors while retaining the existing composition, fonts, content, and artwork.\n\nFour selectable styles share the same hierarchy and interaction grammar. Each has a complete light and dark palette. Existing JJK illustration, fire, and cinematic color grading remain authored media; surrounding reading surfaces and controls follow semantic roles. ENERGY 2 / RHYTHM 3 / MOTION 2 remains the recorded direction, with the requested Sukuna sequence an explicit cinematic exception.",
+    "keyCharacteristics": [
+      "Bilingual English/Persian reading with logical spacing and RTL-aware controls.",
+      "Numbered editorial directories, compact destination rows, and filled career-domain groups.",
+      "Four independent styles, each with complete light and dark semantic roles.",
+      "Preserved JJK artwork, local Persian fonts, and optional cinematic motion."
+    ],
+    "rules": [
+      {
+        "name": "The Semantic Surface Rule",
+        "body": "Use the active semantic roles for ordinary reading surfaces, text, borders, controls, search, menus, status, and focus. The static frontmatter component examples describe Graphite + Amber in dark mode; runtime components bind to the matching active CSS custom properties.",
+        "section": "colors"
+      },
+      {
+        "name": "The Authored Media Rule",
+        "body": "Keep supplied artwork and cinematic grading intact. Fixed on-media text stays readable on the authored dark artwork; surrounding controls use the active style.",
+        "section": "colors"
+      },
+      {
+        "name": "The Bilingual Type Rule",
+        "body": "Retain Barlow Condensed and Manrope for Latin text, and Sahel with Vazirmatn Persian digits for Persian. Apply the existing RTL type sizes and line heights rather than adding a new family.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tonal Layer Rule",
+        "body": "Ordinary editorial surfaces use background, surface, and raised surface with fine borders. Reserve the shared elevation shadow for floating menus, search results, mobile navigation, and audio status.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do bind ordinary UI to semantic roles and check all eight style/mode combinations.",
+      "Do preserve existing layout, content, fonts, JJK artwork, citations, URL filters, and real document links.",
+      "Do use logical inline spacing and RTL-aware directional controls for Persian.",
+      "Do retain focused skip controls, Escape handling, and reduced-motion bypasses for the cinematic sequence.",
+      "Do derive displayed counts from the typed catalog and retain explicit unrated AI-exposure states."
+    ],
+    "donts": [
+      "Don't restore the historical purple palette as a global surface or control requirement.",
+      "Don't recolor authored illustrations or cinematic fire to match the selected style.",
+      "Don't replace the existing directory and career hierarchy with repeated feature tiles or monument statistics.",
+      "Don't add blur to the supplied artwork or use utility glyphs as a substitute for the supplied logo and social marks.",
+      "Don't promote legacy kickers or overlines into a reusable typography role."
+    ]
+  }
+}

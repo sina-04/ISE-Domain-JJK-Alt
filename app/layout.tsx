@@ -3,6 +3,8 @@ import { Barlow_Condensed, Manrope } from 'next/font/google';
 import './globals.css';
 import './editorial.css';
 import './domain-trees.css';
+import './themes.css';
+import { appearanceBootstrap } from '@/lib/style-preferences';
 const display = Barlow_Condensed({
   weight: ['500', '600', '700', '800'],
   subsets: ['latin'],
@@ -41,7 +43,7 @@ export default function RootLayout({
         <style dangerouslySetInnerHTML={{ __html: persianFontFaces }} />
         <script
           dangerouslySetInnerHTML={{
-            __html: `const fa=/(?:^|\\/)fa(?:\\/|$)/.test(location.pathname);document.documentElement.lang=fa?'fa':'en';document.documentElement.dir=fa?'rtl':'ltr';try{document.documentElement.dataset.theme=localStorage.getItem('ise-theme')||'dark'}catch(e){}`,
+            __html: appearanceBootstrap,
           }}
         />
       </head>

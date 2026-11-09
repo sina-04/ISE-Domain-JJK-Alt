@@ -10,6 +10,7 @@
     "build": "vinext build",
     "start": "wrangler dev --config dist/server/wrangler.json",
     "lint": "oxlint",
+    "test:styles": "node --experimental-strip-types --test scripts/style-preferences.test.mjs",
     "format": "oxfmt"
   },
   "dependencies": {

@@ -30,6 +30,7 @@ import { categories, type Locale } from '@/lib/domain-config';
 import { withBasePath } from '@/lib/base-path';
 import { SukunaScene } from '@/components/sukuna-scene';
 import { SocialLinks } from '@/components/social-links';
+import { StyleSwitcher } from '@/components/style-switcher';
 
 const navigation = [
   ['home', 'Overview', 'نمای کلی'],
@@ -45,7 +46,7 @@ const subscribeTheme = (listener: () => void) => {
   window.addEventListener('ise-themechange', listener);
   return () => window.removeEventListener('ise-themechange', listener);
 };
-const readTheme = () => document.documentElement.dataset.theme || 'dark';
+const readTheme = () => document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
 const subscribeEffects = (listener: () => void) => {
   window.addEventListener('ise-effectschange', listener);
   return () => window.removeEventListener('ise-effectschange', listener);
@@ -401,6 +402,7 @@ export function DomainApp({
           </Link>
           <SiteSearch locale={locale} />
           <div className="header-actions">
+            <StyleSwitcher locale={locale} theme={theme} />
             <a
               className="repository-link"
               href="https://github.com/sina-04/ISE-Domain-JJK-Alt"
