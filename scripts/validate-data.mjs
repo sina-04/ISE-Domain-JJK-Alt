@@ -14,7 +14,7 @@ const ids = new Set(courses.map((c) => c.id));
 assert.equal(ids.size, courses.length, 'Duplicate course IDs');
 assert.equal(courses.length, 84);
 assert.equal(courses.filter((c) => c.group !== 'supplementary').length, 81);
-const degree = {
+const requiredDegree = {
   foundation: 21,
   mandatory: 66,
   elective: 22,
@@ -23,10 +23,15 @@ const degree = {
   project: 3,
 };
 assert.equal(
-  Object.values(degree).reduce((a, b) => a + b),
+  Object.values(requiredDegree).reduce((a, b) => a + b),
   140,
 );
-for (const [group, total] of Object.entries(degree))
+const listedDegree = { ...requiredDegree, general: 20 };
+assert.equal(
+  Object.values(listedDegree).reduce((a, b) => a + b),
+  138,
+);
+for (const [group, total] of Object.entries(listedDegree))
   if (group !== 'elective')
     assert.equal(
       courses
@@ -35,6 +40,11 @@ for (const [group, total] of Object.entries(degree))
       total,
       group,
     );
+assert.equal(
+  courses.find((c) => c.id === 'gen-009').name.en,
+  'General English',
+);
+assert.equal(courses.find((c) => c.id === 'gen-010').credits, 0);
 assert.equal(
   courses
     .find((c) => c.id === 'ise-103')
@@ -68,7 +78,7 @@ for (const [category, expected] of Object.entries(subjectTotals)) {
 }
 for (const c of courses) {
   assert(c.name.en && c.name.fa && c.description.en && c.description.fa, c.id);
-  assert(Number.isInteger(c.credits) && c.credits > 0, c.id);
+  assert(Number.isInteger(c.credits) && c.credits >= 0, c.id);
   for (const id of [...c.prerequisiteIds, ...c.corequisiteIds])
     assert(ids.has(id), `${c.id} dependency ${id}`);
   assert(c.sources.length, c.id);

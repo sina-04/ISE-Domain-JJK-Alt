@@ -358,6 +358,17 @@ const degreeCredits = officialGroups.reduce(
   (total, group) => total + group.credits,
   0,
 );
+const listedCreditsByGroup = Object.fromEntries(
+  officialGroups.map(({ id }) => [
+    id,
+    creditsFor(undergraduate.filter((course) => course.group === id)),
+  ]),
+);
+const listedDegreeCredits = officialGroups.reduce(
+  (total, { id, credits }) =>
+    total + (id === 'elective' ? credits : listedCreditsByGroup[id]),
+  0,
+);
 const degreeColors = [
   'var(--category-core)',
   'var(--category-management)',
@@ -827,6 +838,15 @@ export function Explorer({
                     'فهرست اکسل · ۶۶ واحد تخصصی الزامی + ۳ واحد پروژه. از مجموعه انتخابی، ۲۲ واحد انتخاب می‌شود؛ جمع گزینه‌ها، تعداد واحد لازم برای فراغت از تحصیل نیست.',
                   )}
                 </p>
+                {listedDegreeCredits !== degreeCredits && (
+                  <p className="source-note">
+                    <Info size={15} aria-hidden="true" />
+                    {t(
+                      `The listed plan totals ${num(listedDegreeCredits)} credits after applying the elective requirement.`,
+                      `با احتساب واحدهای انتخابی مورد نیاز، مجموع برنامهٔ درج‌شده ${num(listedDegreeCredits)} واحد است.`,
+                    )}
+                  </p>
+                )}
               </>
             )}
             {view === 'content' && (
@@ -847,7 +867,11 @@ export function Explorer({
                 )}
               </p>
             )}
-            <div className="results-meta" aria-live="polite">
+            <div
+              className="results-meta"
+              aria-live="polite"
+              hidden={view === 'timeline'}
+            >
               <span>
                 {num(totalMatched.length)}{' '}
                 {t('undergraduate courses', 'درس کارشناسی')}
@@ -871,6 +895,16 @@ export function Explorer({
                           <h2>{g.title[locale]}</h2>
                           <span>
                             {num(list.length)} {t('courses', 'درس')} <b>·</b>{' '}
+                            {g.id === 'general' &&
+                              listedCreditsByGroup[g.id] !== g.credits && (
+                                <>
+                                  {t(
+                                    `${num(listedCreditsByGroup[g.id])} listed credits`,
+                                    `${num(listedCreditsByGroup[g.id])} واحد در فهرست`,
+                                  )}{' '}
+                                  <b>·</b>{' '}
+                                </>
+                              )}
                             {num(g.credits)}{' '}
                             {t('required credits', 'واحد مورد نیاز')}
                           </span>
@@ -882,13 +916,7 @@ export function Explorer({
                               'Available elective pool:',
                               'جمع واحد گزینه‌های انتخابی:',
                             )}{' '}
-                            {num(
-                              creditsFor(
-                                undergraduate.filter(
-                                  (c) => c.group === 'elective',
-                                ),
-                              ),
-                            )}{' '}
+                            {num(listedCreditsByGroup.elective)}{' '}
                             {t(
                               'credits. Complete 22, subject to your university’s offering and rules.',
                               'واحد. مطابق ارائه و مقررات دانشگاه، ۲۲ واحد انتخاب کنید.',

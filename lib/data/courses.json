@@ -315,7 +315,7 @@
     "id": "gen-009",
     "code": null,
     "name": {
-      "en": "English Language",
+      "en": "General English",
       "fa": "زبان انگلیسی"
     },
     "credits": 2,
@@ -357,7 +357,7 @@
       "en": "Sacred Defense and Resistance Studies",
       "fa": "علوم و معارف دفاع مقدس و مقاومت"
     },
-    "credits": 2,
+    "credits": 0,
     "group": "general",
     "categories": [],
     "pathwayIds": [],

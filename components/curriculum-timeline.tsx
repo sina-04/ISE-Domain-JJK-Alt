@@ -241,7 +241,8 @@ export function CurriculumTimeline({ locale }: { locale: Locale }) {
                   const id = course.id;
                   const label = course.name[locale];
                   const longName =
-                    label.length > (course.credits === 1 ? 32 : 46);
+                    label.length > (course.credits === 1 ? 32 : 46) ||
+                    label.split(/\s+/).some((word) => word.length > 14);
                   const requirements = timelineLinks.filter(
                     ([, to]) => to === id,
                   );

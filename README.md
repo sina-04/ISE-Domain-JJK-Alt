@@ -30,7 +30,7 @@ Module links use native document navigation through `components/site-link.tsx`. 
 
 - The factory logo and favicon use the unmodified [Twemoji factory SVG](https://github.com/jdecked/twemoji/blob/main/assets/svg/1f3ed.svg), by Twitter, Inc. and other contributors, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The graphics license and attribution are bundled in `public/factory-LICENSE.txt` and `public/factory-ATTRIBUTION.md`.
 
-- The original workbook is authoritative: 81 undergraduate courses, 140 required credits (21 + 66 + 22 + 22 + 6 + 3), and the supplied overlapping subject categories.
+- The workbook contains 81 undergraduate courses, overlapping subject categories, and a 140-credit degree requirement (21 + 66 + 22 + 22 + 6 + 3). The course list contains 20 General Education credits, including the zero-credit Sacred Defense and Resistance Studies course. The listed plan adds up to 138 credits after applying the elective requirement.
 - Three healthcare courses remain supplementary; seven graduate pathways and three supporting groupings reproduce the workbook mappings.
 - Missing elective credits, prerequisite relationships and source references are enriched from the supplied 1403 PDF. The elective pool's sum is distinct from the 22-credit graduation requirement.
 - Bilingual introductions are editorial summaries. Workbook degree groupings and PDF syllabus details remain distinct.

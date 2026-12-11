@@ -41,7 +41,8 @@ def add(row, col, group, code, en=None):
     item = {'id':code.lower(), 'code':code if not code.startswith('GEN') else None, 'name':text(eng,fa), 'credits':int(value), 'group':group,'categories':[], 'pathwayIds':[], 'sources':sources}
     item.update(editorial[code])
     courses.append(item)
-for row in range(2,14): add(row,4,'general',f'GEN-{row-1:03}')
+for row in range(2,14):
+    add(row,4,'general',f'GEN-{row-1:03}', 'General English' if row == 10 else None)
 for row,code in zip(range(18,26),[101,102,103,104,106,114,115,116]): add(row,4,'foundation',f'SCI-{code}')
 for row in range(2,28): add(row,8,'mandatory',f'ISE-{row+99}')
 for row,code in zip(range(2,33),list(range(131,160))+[161,162]): add(row,12,'elective',f'ISE-{code}')
