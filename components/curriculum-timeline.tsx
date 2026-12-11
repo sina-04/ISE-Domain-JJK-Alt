@@ -46,26 +46,6 @@ const gridStyle = {
 } as CSSProperties;
 const terms = Array.from({ length: semesters }, (_, index) => index + 1);
 
-const shortEnglishNames: Partial<Record<string, string>> = {
-  'sci-104': 'Probability Theory',
-  'sci-115': 'Numerical Analysis',
-  'ise-103': 'Accounting and Costing',
-  'ise-104': 'Project Planning and Management',
-  'ise-105': 'Work Measurement',
-  'ise-111': 'Management and Organization Theory',
-  'ise-115': 'Warehouse and Inventory Management',
-  'ise-119': 'Information Technology',
-  'ise-121': 'Service Systems Design',
-  'ise-122': 'AI and Digital Transformation',
-  'ise-123': 'Research Methods and Reporting',
-  'ise-124': 'Technical English for ISE',
-  'ise-126': 'Welding and Foundry Workshop',
-  'ise-128': 'Technology, Innovation and Entrepreneurship',
-  'ise-132': 'Quality and Productivity',
-  'ise-138': 'Transport Planning',
-  'ise-153': 'Systems Analysis and Diagnosis',
-};
-
 const bands = timelineBands.map((band) => {
   const placements = band.rows.flatMap((row, index) =>
     Object.entries(row).map(([semester, id]) => ({
@@ -88,6 +68,11 @@ const bands = timelineBands.map((band) => {
     credits: placements.reduce((sum, item) => sum + item.course.credits, 0),
   };
 });
+const courseBands = new Map(
+  bands.flatMap((band) =>
+    band.placements.map(({ course }) => [course.id, band.id] as const),
+  ),
+);
 
 export function CurriculumTimeline({ locale }: { locale: Locale }) {
   const [hoveredCourse, setHoveredCourse] = useState<string | null>(null);
@@ -118,7 +103,11 @@ export function CurriculumTimeline({ locale }: { locale: Locale }) {
     : timelineLinks;
 
   return (
-    <div className="curriculum-timeline" dir={locale === 'fa' ? 'rtl' : 'ltr'}>
+    <div
+      className="curriculum-timeline"
+      lang={locale}
+      dir={locale === 'fa' ? 'rtl' : 'ltr'}
+    >
       <div className="timeline-guide">
         <h2>{t('How to read the timeline', 'راهنمای خواندن خط زمانی')}</h2>
         <ul className="timeline-legend">
@@ -140,12 +129,12 @@ export function CurriculumTimeline({ locale }: { locale: Locale }) {
                 aria-hidden="true"
               >
                 <path
-                  className="timeline-link-line"
+                  className="timeline-legend-line"
                   data-kind={kind}
                   d="M 1 8 H 41"
                 />
                 <path
-                  className="timeline-arrowhead"
+                  className="timeline-legend-arrowhead"
                   d="M 40 4 L 47 8 L 40 12 Z"
                 />
               </svg>
@@ -157,8 +146,8 @@ export function CurriculumTimeline({ locale }: { locale: Locale }) {
         </ul>
         <p id={descriptionId}>
           {t(
-            'Select a course to read its requirements. Arrows follow ISE Chart 1403.',
-            'برای دیدن شرایط هر درس، آن را انتخاب کنید. پیکان‌ها براساس چارت مهندسی صنایع ۱۴۰۳ هستند.',
+            'Arrow colors match the category of the starting course. Select a course to see its requirements from ISE Chart 1403.',
+            'رنگ هر پیکان با دستهٔ درس مبدأ آن یکسان است. برای دیدن شرایط هر درس در چارت ۱۴۰۳، آن را انتخاب کنید.',
           )}
         </p>
       </div>
@@ -187,17 +176,22 @@ export function CurriculumTimeline({ locale }: { locale: Locale }) {
             aria-hidden="true"
           >
             <defs>
-              <marker
-                id={markerId}
-                markerWidth="8"
-                markerHeight="8"
-                refX="8"
-                refY="4"
-                orient="auto"
-                markerUnits="userSpaceOnUse"
-              >
-                <path d="M 0 0 L 8 4 L 0 8 Z" fill="context-stroke" />
-              </marker>
+              {bands.map(({ id }) => (
+                <marker
+                  key={id}
+                  id={`${markerId}-${id}`}
+                  className="timeline-arrow-marker"
+                  data-band={id}
+                  markerWidth="10"
+                  markerHeight="10"
+                  refX="9"
+                  refY="5"
+                  orient="auto"
+                  markerUnits="userSpaceOnUse"
+                >
+                  <path d="M 1 1 L 9 5 L 1 9 Z" />
+                </marker>
+              ))}
             </defs>
             <g
               transform={
@@ -208,22 +202,21 @@ export function CurriculumTimeline({ locale }: { locale: Locale }) {
             >
               {displayedLinks.map((link) => {
                 const [from, to, kind, path] = link;
+                const band = courseBands.get(from);
                 return (
                   <g
                     className="timeline-link"
+                    data-band={band}
+                    data-kind={kind}
                     data-active={activeLinks.has(link)}
                     key={`${from}-${to}`}
                   >
-                    <path
-                      className="timeline-link-underlay"
-                      data-kind={kind}
-                      d={path}
-                    />
+                    <path className="timeline-link-underlay" d={path} />
+                    <path className="timeline-link-outline" d={path} />
                     <path
                       className="timeline-link-line"
-                      data-kind={kind}
                       d={path}
-                      markerEnd={`url(#${markerId})`}
+                      markerEnd={`url(#${markerId}-${band})`}
                     />
                   </g>
                 );
@@ -234,6 +227,7 @@ export function CurriculumTimeline({ locale }: { locale: Locale }) {
           {bands.map((band) => (
             <section
               key={band.id}
+              data-band={band.id}
               aria-labelledby={`${descriptionId}-${band.id}`}
             >
               <h3
@@ -245,10 +239,9 @@ export function CurriculumTimeline({ locale }: { locale: Locale }) {
               <div className="timeline-course-grid">
                 {band.placements.map(({ course, semester, row }) => {
                   const id = course.id;
-                  const label =
-                    locale === 'en'
-                      ? (shortEnglishNames[id] ?? course.name.en)
-                      : course.name.fa;
+                  const label = course.name[locale];
+                  const longName =
+                    label.length > (course.credits === 1 ? 32 : 46);
                   const requirements = timelineLinks.filter(
                     ([, to]) => to === id,
                   );
@@ -271,6 +264,7 @@ export function CurriculumTimeline({ locale }: { locale: Locale }) {
                         style={{ gridColumn: semester, gridRow: row }}
                         className="timeline-course"
                         data-credits={course.credits}
+                        data-long-name={longName || undefined}
                         data-connected={connectedCourses.has(id)}
                         aria-label={`${label}, ${creditLabel(course.credits)}, ${semesterLabel(semester)}`}
                         onPointerEnter={() => setHoveredCourse(id)}
@@ -288,9 +282,7 @@ export function CurriculumTimeline({ locale }: { locale: Locale }) {
                         sideOffset={10}
                         dir={locale === 'fa' ? 'rtl' : 'ltr'}
                       >
-                        <PopoverTitle>
-                          {id === 'ise-122' ? label : course.name[locale]}
-                        </PopoverTitle>
+                        <PopoverTitle>{label}</PopoverTitle>
                         <PopoverDescription>
                           {semesterLabel(semester)} ·{' '}
                           {creditLabel(course.credits)}

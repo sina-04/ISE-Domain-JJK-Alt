@@ -2,14 +2,30 @@
   --timeline-fill: #eef6fb;
   --timeline-ink: #162d3a;
   --timeline-border: #527d98;
-  --timeline-arrow: #345970;
+  --timeline-legend-arrow: #345970;
   --timeline-canvas: var(--surface);
   margin-block: 24px;
   min-width: 0;
 }
 
 [data-theme='dark'] .curriculum-timeline {
-  --timeline-arrow: #a9cadc;
+  --timeline-legend-arrow: #a9cadc;
+}
+
+.curriculum-timeline [data-band='mathematics'] {
+  --timeline-fill: #e2efd9;
+}
+
+.curriculum-timeline [data-band='programming'] {
+  --timeline-fill: #d9e2f3;
+}
+
+.curriculum-timeline [data-band='economics'] {
+  --timeline-fill: #fff2cc;
+}
+
+.curriculum-timeline [data-band='management'] {
+  --timeline-fill: #fbe4d5;
 }
 
 .timeline-guide {
@@ -151,12 +167,22 @@
 .timeline-band-title {
   display: flex;
   align-items: center;
+  gap: 8px;
   height: var(--timeline-heading-height);
   margin: 0;
   padding-inline: 16px;
   color: var(--foreground);
   font-size: 1rem;
   font-weight: 800;
+}
+
+.timeline-band-title::before {
+  flex: 0 0 12px;
+  height: 12px;
+  border: 1px solid var(--timeline-border);
+  border-radius: 2px;
+  background: var(--timeline-fill);
+  content: '';
 }
 
 .timeline-course-grid {
@@ -193,7 +219,7 @@
   width: var(--timeline-course-size);
   height: var(--timeline-course-size);
   gap: 4px;
-  padding: 8px 5px;
+  padding: 5px;
   border: 1.5px solid var(--timeline-border);
   background: var(--timeline-fill);
   color: var(--timeline-ink);
@@ -222,8 +248,8 @@
 }
 
 .timeline-course:is(:hover, [data-connected='true'], [data-popup-open]) {
-  background: #dceef8;
   border-color: var(--timeline-ink);
+  box-shadow: inset 0 0 0 1px var(--timeline-ink);
 }
 
 .timeline-course:focus-visible {
@@ -237,7 +263,13 @@
   font-weight: 700;
   line-height: 1.18;
   overflow-wrap: anywhere;
+  hyphens: auto;
   text-wrap: balance;
+}
+
+.timeline-course[data-long-name] .timeline-course-name {
+  font-size: 0.6875rem;
+  line-height: 1.15;
 }
 
 .timeline-course-credits {
@@ -255,30 +287,51 @@
   pointer-events: none;
 }
 
-.timeline-link-line,
-.timeline-link-underlay {
+.timeline-link,
+.timeline-legend-line {
   fill: none;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 
 .timeline-link-line {
-  stroke: var(--timeline-arrow);
-  stroke-width: 1.8;
+  stroke: var(--timeline-fill);
+  stroke-width: 2.6;
+}
+
+.timeline-link-outline,
+.timeline-arrow-marker path {
+  stroke: color-mix(in srgb, var(--timeline-fill) 34%, var(--timeline-ink));
+}
+
+.timeline-link-outline {
+  stroke-width: 4.2;
 }
 
 .timeline-link-underlay {
   stroke: var(--timeline-canvas);
-  stroke-width: 4.5;
+  stroke-width: 6.4;
 }
 
-.timeline-link-line[data-kind='corequisite'],
-.timeline-link-underlay[data-kind='corequisite'] {
-  stroke-dasharray: 5 4;
+.timeline-link[data-kind='corequisite'],
+.timeline-legend-line[data-kind='corequisite'] {
+  stroke-dasharray: 6 4;
+  stroke-linecap: butt;
 }
 
-.timeline-arrowhead {
-  fill: var(--timeline-arrow);
+.timeline-arrow-marker path {
+  fill: var(--timeline-fill);
+  stroke-width: 1;
+  stroke-linejoin: round;
+}
+
+.timeline-legend-line {
+  stroke: var(--timeline-legend-arrow);
+  stroke-width: 1.8;
+}
+
+.timeline-legend-arrowhead {
+  fill: var(--timeline-legend-arrow);
 }
 
 .timeline-connectors[data-highlighted='true']
@@ -287,7 +340,11 @@
 }
 
 .timeline-link[data-active='true'] .timeline-link-line {
-  stroke-width: 2.5;
+  stroke-width: 3.2;
+}
+
+.timeline-link[data-active='true'] .timeline-link-outline {
+  stroke-width: 4.8;
 }
 
 .timeline-course-details {

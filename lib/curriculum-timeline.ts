@@ -71,7 +71,7 @@ export const timelineCourseNotes: Partial<
     fa: 'کارگاه ماشین‌افزار را پیش از روش‌های ساخت و تولید بگذرانید. هر دو درس در این چیدمان در نیمسال سوم آمده‌اند.',
   },
   'ise-121': {
-    en: 'Complete Technology, Innovation and Entrepreneurship before Service Systems Design. Both appear in semester 6 of this layout.',
+    en: 'Complete the prerequisite before taking this course. Both appear in semester 6 of this layout.',
     fa: 'مدیریت فناوری، نوآوری و کارآفرینی را پیش از طراحی و برنامه‌ریزی سیستم‌های خدماتی بگذرانید. هر دو درس در این چیدمان در نیمسال ششم آمده‌اند.',
   },
   'ise-123': {
