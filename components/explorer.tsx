@@ -69,6 +69,7 @@ import { resources, resourcesForCourse, type Resource } from '@/lib/resources';
 import { withBasePath } from '@/lib/base-path';
 import { CareerGuide } from '@/components/career-guide';
 import { MathematicsTree } from '@/components/mathematics-tree';
+import { CurriculumTimeline } from '@/components/curriculum-timeline';
 const pageNames: Record<string, Text> = {
   chart: { en: 'CHART ANALYSIS', fa: 'تحلیل چارت' },
   majors: { en: 'FIND YOUR DIRECTION', fa: 'مسیر خود را پیدا کنید' },
@@ -79,8 +80,8 @@ const pageNames: Record<string, Text> = {
 };
 const pageDescriptions: Record<string, Text> = {
   chart: {
-    en: 'One curriculum. Three ways to understand it. Explore the subjects, connections and possibilities behind your degree.',
-    fa: 'یک برنامه درسی؛ سه راه برای شناخت آن. موضوعات، ارتباط‌ها و فرصت‌های رشته خود را کشف کنید.',
+    en: 'One curriculum. Four ways to understand it. Explore the subjects, connections and possibilities behind your degree.',
+    fa: 'یک برنامه درسی؛ چهار راه برای شناخت آن. موضوعات، ارتباط‌ها و فرصت‌های رشته خود را کشف کنید.',
   },
   majors: {
     en: 'Connect what you study today to the systems you could shape tomorrow.',
@@ -462,7 +463,7 @@ export function Explorer({
   );
   const params = new URLSearchParams(searchString);
   const query = params.get('q') || '';
-  const view = ['official', 'content', 'pathways'].includes(
+  const view = ['official', 'content', 'pathways', 'timeline'].includes(
     params.get('view') || '',
   )
     ? params.get('view')!
@@ -751,6 +752,7 @@ export function Explorer({
               ['official', 'Official classification', 'طبقه‌بندی رسمی'],
               ['content', 'Content categories', 'دسته‌بندی محتوایی'],
               ['pathways', 'Pathways & careers', 'گرایش‌ها و بازار کار'],
+              ['timeline', 'Visualized timeline', 'خط زمانی تصویری'],
             ].map(([id, en, fa]) => (
               <TabsTrigger
                 value={id}
@@ -762,7 +764,7 @@ export function Explorer({
               </TabsTrigger>
             ))}
           </TabsList>
-          <div className="explorer-toolbar">
+          <div className="explorer-toolbar" hidden={view === 'timeline'}>
             {searchBar}
             <FilterSelect
               withIcon
@@ -810,6 +812,7 @@ export function Explorer({
             />
           </div>
           <TabsContent value={view}>
+            {view === 'timeline' && <CurriculumTimeline locale={locale} />}
             {view === 'official' && (
               <>
                 <DegreeSummary
@@ -990,15 +993,17 @@ export function Explorer({
                     )
                   );
                 })}
-            {(view === 'pathways'
-              ? courses.filter(
-                  (c) =>
-                    courseMatches(c, query) &&
-                    (pathway === 'all'
-                      ? c.pathwayIds.length > 0
-                      : c.pathwayIds.includes(pathway)),
-                ).length
-              : totalMatched.length) === 0 && noResults}
+            {view !== 'timeline' &&
+              (view === 'pathways'
+                ? courses.filter(
+                    (c) =>
+                      courseMatches(c, query) &&
+                      (pathway === 'all'
+                        ? c.pathwayIds.length > 0
+                        : c.pathwayIds.includes(pathway)),
+                  ).length
+                : totalMatched.length) === 0 &&
+              noResults}
           </TabsContent>
         </Tabs>
       )}

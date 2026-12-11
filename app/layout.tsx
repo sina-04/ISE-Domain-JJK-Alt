@@ -4,6 +4,7 @@ import './globals.css';
 import './editorial.css';
 import './domain-trees.css';
 import './themes.css';
+import './curriculum-timeline.css';
 import { appearanceBootstrap } from '@/lib/style-preferences';
 const display = Barlow_Condensed({
   weight: ['500', '600', '700', '800'],
