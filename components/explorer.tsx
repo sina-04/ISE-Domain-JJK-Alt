@@ -352,6 +352,100 @@ const subscribeQuery = (listener: () => void) => {
   };
 };
 const readQuery = () => window.location.search;
+
+const degreeCredits = officialGroups.reduce(
+  (total, group) => total + group.credits,
+  0,
+);
+const degreeColors = [
+  'var(--category-core)',
+  'var(--category-management)',
+  'var(--category-math)',
+  'var(--category-programming)',
+  'var(--category-finance)',
+  'var(--category-other)',
+];
+
+function degreePiePoint(credits: number) {
+  const angle = (credits / degreeCredits) * 2 * Math.PI;
+  const x = 50 + 48 * Math.sin(angle);
+  const y = 50 - 48 * Math.cos(angle);
+  return `${x.toFixed(4)} ${y.toFixed(4)}`;
+}
+
+const degreeSlices = officialGroups.map((group, index) => {
+  const start = officialGroups
+    .slice(0, index)
+    .reduce((total, previous) => total + previous.credits, 0);
+  const end = start + group.credits;
+  const largeArc = group.credits > degreeCredits / 2 ? 1 : 0;
+  return {
+    ...group,
+    color: degreeColors[index],
+    path: `M 50 50 L ${degreePiePoint(start)} A 48 48 0 ${largeArc} 1 ${degreePiePoint(end)} Z`,
+  };
+});
+
+function DegreeSummary({
+  locale,
+  group,
+  onGroupChange,
+}: {
+  locale: Locale;
+  group: string;
+  onGroupChange: (group: string | null) => void;
+}) {
+  const toggleGroup = (id: string) => onGroupChange(group === id ? null : id);
+  const creditUnit = locale === 'fa' ? 'واحد' : 'credits';
+  const creditLabel = (credits: number) =>
+    `${formatNumber(credits, locale)} ${creditUnit}`;
+
+  return (
+    <div className="degree-summary">
+      <svg className="degree-pie" viewBox="0 0 100 100" aria-hidden="true">
+        {degreeSlices.map((slice) => (
+          <path
+            key={slice.id}
+            d={slice.path}
+            fill={slice.color}
+            data-selected={group === slice.id}
+            onClick={() => toggleGroup(slice.id)}
+          >
+            <title>{`${slice.title[locale]} · ${creditLabel(slice.credits)}`}</title>
+          </path>
+        ))}
+      </svg>
+      <div className="degree-total">
+        <strong>{formatNumber(degreeCredits, locale)}</strong>
+        <span>
+          {locale === 'fa' ? 'واحد برای دانش‌آموختگی' : 'credits to graduate'}
+        </span>
+      </div>
+      <div className="degree-legend">
+        {degreeSlices.map((slice) => (
+          <button
+            type="button"
+            key={slice.id}
+            aria-pressed={group === slice.id}
+            onClick={() => toggleGroup(slice.id)}
+          >
+            <span
+              className="degree-legend-swatch"
+              style={{ backgroundColor: slice.color }}
+              aria-hidden="true"
+            />
+            <span>{slice.title[locale]}</span>
+            <span className="degree-legend-value">
+              {formatNumber(slice.credits, locale)}
+              <span className="sr-only"> {creditUnit}</span>
+            </span>
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export function Explorer({
   locale,
   section,
@@ -718,41 +812,11 @@ export function Explorer({
           <TabsContent value={view}>
             {view === 'official' && (
               <>
-                <div className="degree-summary">
-                  <div>
-                    <strong>{num(140)}</strong>
-                    <span>
-                      {t('credits to graduate', 'واحد برای دانش‌آموختگی')}
-                    </span>
-                  </div>
-                  <div className="degree-segments">
-                    {officialGroups.map((g, i) => (
-                      <button
-                        key={g.id}
-                        onClick={() =>
-                          update({ group: group === g.id ? null : g.id })
-                        }
-                        style={
-                          {
-                            '--segment-color': [
-                              'var(--category-core)',
-                              'var(--category-management)',
-                              'var(--category-math)',
-                              'var(--category-programming)',
-                              'var(--category-finance)',
-                              'var(--category-product)',
-                            ][i],
-                            flex: g.credits,
-                          } as CSSProperties
-                        }
-                        aria-label={`${g.title[locale]}: ${num(g.credits)}`}
-                      >
-                        <span />
-                        <small>{num(g.credits)}</small>
-                      </button>
-                    ))}
-                  </div>
-                </div>
+                <DegreeSummary
+                  locale={locale}
+                  group={group}
+                  onGroupChange={(next) => update({ group: next })}
+                />
                 <p className="source-note">
                   <Info size={15} />
                   {t(
