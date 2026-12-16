@@ -49,7 +49,7 @@ test('timeline placements and credits match the approved semester grid', () => {
   );
 });
 
-test('connector paths meet their courses and use only horizontal, vertical or 45° segments', () => {
+test('connectors use centered edge ports and horizontal, vertical or 45° segments', () => {
   const {
     semesterHeight,
     headingHeight,
@@ -75,33 +75,53 @@ test('connector paths meet their courses and use only horizontal, vertical or 45
 
   const distanceFromCenter = ([x, y], [cx, cy]) =>
     Math.max(Math.abs(x - cx), Math.abs(y - cy));
+  const portsByEdge = new Map();
+  function recordPort(id, point, neighbor) {
+    const center = positions.get(id);
+    const offsets = point.map((coordinate, axis) => coordinate - center[axis]);
+    const normalAxis = Math.abs(offsets[0]) === radius ? 0 : 1;
+    const normal = offsets[normalAxis];
+    const offset = offsets[1 - normalAxis];
+    assert.equal(Math.abs(normal), radius, `${id} port must lie on an edge`);
+    assert.ok(Math.abs(offset) < radius, `${id} port must lie off the corners`);
+    assert.ok(
+      (neighbor[normalAxis] - point[normalAxis]) * normal > 0,
+      `${id} connector must meet the edge from the outside`,
+    );
+    const edge = `${id}:${normalAxis}:${normal}`;
+    const offsetsOnEdge = portsByEdge.get(edge) ?? [];
+    offsetsOnEdge.push(offset);
+    portsByEdge.set(edge, offsetsOnEdge);
+  }
+
   for (const [from, to, , path] of timelineLinks) {
     const points = [...path.matchAll(/[ML] ([\d.]+) ([\d.]+)/g)].map(
       ([, x, y]) => [Number(x), Number(y)],
     );
     assert.ok(positions.has(from) && positions.has(to));
     assert.ok(points.length >= 2);
-    assert.ok(points.length <= 6, `${from} → ${to} has more than four bends`);
-    assert.equal(
-      distanceFromCenter(points[0], positions.get(from)),
-      radius,
-      `${from} start`,
-    );
-    assert.equal(
-      distanceFromCenter(points.at(-1), positions.get(to)),
-      radius,
-      `${to} end`,
-    );
+    assert.ok(points.length <= 5, `${from} → ${to} has more than three bends`);
+    recordPort(from, points[0], points[1]);
+    recordPort(to, points.at(-1), points.at(-2));
 
+    let previousDirection;
     for (let index = 1; index < points.length; index += 1) {
       const [x, y] = points[index - 1];
       const [endX, endY] = points[index];
       const dx = endX - x;
       const dy = endY - y;
+      assert.ok(dx || dy, `${from} → ${to} has an empty segment`);
       assert.ok(
         dx === 0 || dy === 0 || Math.abs(dx) === Math.abs(dy),
         `${from} → ${to} angle`,
       );
+      const direction = `${Math.sign(dx)},${Math.sign(dy)}`;
+      assert.notEqual(
+        direction,
+        previousDirection,
+        `${from} → ${to} unnecessary breakpoint`,
+      );
+      previousDirection = direction;
 
       const samples = Math.ceil(Math.max(Math.abs(dx), Math.abs(dy)) / 2);
       for (let sample = 1; sample < samples; sample += 1) {
@@ -118,6 +138,20 @@ test('connector paths meet their courses and use only horizontal, vertical or 45
           `${from} → ${to} crosses ${overlap?.[0]}`,
         );
       }
+    }
+  }
+  for (const [edge, offsets] of portsByEdge) {
+    offsets.sort((a, b) => a - b);
+    assert.ok(
+      offsets[0] <= 0 && offsets.at(-1) >= 0,
+      `${edge} must use its center`,
+    );
+    for (let index = 1; index < offsets.length; index += 1) {
+      assert.equal(
+        offsets[index] - offsets[index - 1],
+        8,
+        `${edge} port spacing`,
+      );
     }
   }
 });

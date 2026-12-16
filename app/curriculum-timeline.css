@@ -186,12 +186,13 @@
 
 .timeline-semesters,
 .timeline-subtotals {
-  align-items: stretch;
-  background: color-mix(
+  --timeline-summary-fill: color-mix(
     in srgb,
     var(--surface-raised) 55%,
     var(--timeline-canvas)
   );
+  align-items: stretch;
+  background: var(--timeline-summary-fill);
   font-size: 0.8125rem;
   font-variant-numeric: tabular-nums;
 }
@@ -228,7 +229,11 @@
 }
 
 .timeline-subtotals dd {
+  position: relative;
+  z-index: 2;
   margin: 0;
+  padding-inline: 3px;
+  background: var(--timeline-summary-fill);
 }
 
 .timeline-subtotals strong {
