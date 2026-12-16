@@ -30,14 +30,14 @@ Module links use native document navigation through `components/site-link.tsx`. 
 
 - The factory logo and favicon use the unmodified [Twemoji factory SVG](https://github.com/jdecked/twemoji/blob/main/assets/svg/1f3ed.svg), by Twitter, Inc. and other contributors, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The graphics license and attribution are bundled in `public/factory-LICENSE.txt` and `public/factory-ATTRIBUTION.md`.
 
-- The workbook contains 81 undergraduate courses, overlapping subject categories, and a 140-credit degree requirement (21 + 66 + 22 + 22 + 6 + 3). The course list contains 20 General Education credits, including the zero-credit Sacred Defense and Resistance Studies course. The listed plan adds up to 138 credits after applying the elective requirement.
+- The workbook contains 81 undergraduate courses, six subject categories, and a 140-credit degree requirement (21 + 66 + 22 + 22 + 6 + 3). The course list contains 20 General Education credits, including the zero-credit Sacred Defense and Resistance Studies course. The listed plan adds up to 138 credits after applying the elective requirement.
 - Three healthcare courses remain supplementary; seven graduate pathways and three supporting groupings reproduce the workbook mappings.
 - Missing elective credits, prerequisite relationships and source references are enriched from the supplied 1403 PDF. The elective pool's sum is distinct from the 22-credit graduation requirement.
 - Bilingual introductions are editorial summaries. Workbook degree groupings and PDF syllabus details remain distinct.
-- `lib/data/courses.json`, `pathways.json`, and `tools.json` are the published typed catalog. Source records retain sheet/range or PDF page references. The public PDF is a byte-for-byte copy; the source workbook and its personal commentary are not published.
+- `lib/data/courses.json`, `pathways.json`, and `tools.json` are the published typed catalog. Source records retain sheet/range or PDF page references. The deployed site includes a byte-for-byte copy of the PDF. The project workbook is available in the repository.
 - `lib/data/careers.json` contains the bilingual Traditional/Modern ISE career hierarchy: 10 domains and 31 career guides. Industrial/Manufacturing contains Maintenance and Repair and Production Planning. The new maintenance guide links to the related O*NET occupation; it has no invented AI-exposure rating. The supplied JobVision links remain intact.
 - `lib/data/math-foundations.json` maps all 14 Mathematics courses into Foundations, Statistics, Optimization, and Machine Learning Foundations without changing course or credit totals.
-- `scripts/course-content.tsv`, `pathway-content.json`, and `tool-content.tsv` hold editable descriptions and mappings. Run `scripts/import-catalog.py` with Python containing openpyxl and pypdf, then `scripts/enrich-catalog.py` (requires internet access) to rebuild JSON. Keep the original workbook and PDF in the project root when rebuilding.
+- `scripts/course-content.tsv`, `pathway-content.json`, and `tool-content.tsv` hold editable descriptions and mappings. Run `scripts/import-catalog.py` with Python containing openpyxl and pypdf, then `scripts/enrich-catalog.py` (requires internet access) to rebuild JSON. Keep the project workbook and source PDF in the project root when rebuilding.
 - The enrichment script verifies Wikipedia article existence, follows redirects, excludes disambiguation pages, and validates Persian language links. Missing Persian articles are displayed honestly. Links are related-topic articles, not university course pages.
 - `lib/resources.ts` holds the curated library and source URLs. Two Persian books link to their curriculum bibliography, not unauthorized book copies.
 - Tool aliases are reconciled explicitly, including combined NumPy/SciPy, Python/R, Odoo, and SQL Server/Power Query entries. No positional name-to-URL matching is used.
@@ -51,7 +51,7 @@ Edit `categories` in `lib/domain-config.ts` to change each subject's artwork, de
 
 The latest requested changes and their checks are documented in [REVISION-VERIFICATION.md](REVISION-VERIFICATION.md).
 
-Data checks cover course identity, degree and category totals, accounting overlap, supplementary-course separation, prerequisite and pathway references, software consolidation, the complete bilingual career hierarchy, and external destinations. Browser QA covers responsive layouts, language/theme controls, search, filters, course dialogs, and URL-backed career dialogs. Reduced-motion media queries disable decorative transitions. Native links and accessible Base UI tabs/dialogs support keyboard use.
+Data checks cover course identity, degree and category totals, supplementary-course separation, prerequisite and pathway references, software consolidation, the complete bilingual career hierarchy, and external destinations. Browser QA covers responsive layouts, language/theme controls, search, filters, course dialogs, and URL-backed career dialogs. Reduced-motion media queries disable decorative transitions. Native links and accessible Base UI tabs/dialogs support keyboard use.
 
 ## Deployment
 

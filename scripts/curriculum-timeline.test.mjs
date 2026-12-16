@@ -81,6 +81,7 @@ test('connector paths meet their courses and use only horizontal, vertical or 45
     );
     assert.ok(positions.has(from) && positions.has(to));
     assert.ok(points.length >= 2);
+    assert.ok(points.length <= 6, `${from} → ${to} has more than four bends`);
     assert.equal(
       distanceFromCenter(points[0], positions.get(from)),
       radius,

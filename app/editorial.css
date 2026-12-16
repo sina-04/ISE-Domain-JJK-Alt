@@ -454,12 +454,6 @@ html {
 .field-entry-core p {
   max-width: 380px;
 }
-.directory-footnote {
-  border-top: 1px solid var(--line);
-  padding-top: 16px;
-  font-size: 0.75rem;
-  color: var(--muted);
-}
 .next-directory {
   display: grid;
   grid-template-columns: 0.75fr 1.25fr;
@@ -1154,9 +1148,6 @@ html {
     padding-top: 14px;
   }
   .field-entry-meta {
-    font-size: 0.75rem;
-  }
-  .directory-footnote {
     font-size: 0.75rem;
   }
   .next-directory {

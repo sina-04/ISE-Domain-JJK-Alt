@@ -356,7 +356,7 @@ Compact Latin headings establish engineering hierarchy; the body face supports s
 
 The main editorial container remains centered (1328px maximum), with desktop inline padding (32px) and a larger section gap (56px). The sticky header has a separate inner alignment target (1264px). Spacing uses a 4/8px rhythm with observed intermediate component values; it is not a requirement to round every existing dimension to the scale.
 
-The introduction keeps separate copy and artwork columns (1.1fr / 1fr). Industrial Engineering Core occupies a full-width row; peer subjects form a two-column directory. Supporting graduate, career, tool, and reading destinations remain compact editorial rows. Horizontal arrows identify drill-in destinations without being attached to every label.
+The introduction keeps separate copy and artwork columns (1.1fr / 1fr). Managerial, Industrial and Manufacturing occupies a full-width row. Peer subjects form a two-column directory. Supporting graduate, career, tool, and reading destinations remain compact editorial rows. Horizontal arrows identify drill-in destinations without being attached to every label.
 
 At 800px and below, the introduction stacks, the search becomes a full-width labeled row, and navigation becomes an expandable text menu. Gutters move to 24px and then 16px at 600px. Existing narrower layouts stack directory and destination content. Large screens retain seven navigation destinations and the split next-step section. The style trigger hides its selected name at 1200px; its small-screen treatment starts at 600px, and at 420px the header separates brand/actions while retaining full-width search. All locales use logical spacing and directional controls.
 
@@ -366,7 +366,7 @@ Reference: https://sina-04.github.io/ISE-Domain/en/careers#career-domain-product
 
 The tree containers stack at 900px; Traditional columns stack at 700px. Detailed career guides are full-width horizontal rows in one column, with number, icon, copy, resources, and arrow aligned. Below 700px, row contents stack. Connectors remain RTL-aware. The reference's Manrope, Barlow Condensed, Sahel, dark background, and accent were evidence for structure, not a requirement to copy reference colors. The current target retains its own four styles, rounded groups, controls, dialogs, artwork, and motion.
 
-Mathematics retains four branches and 14 existing course IDs. Industrial/Manufacturing contains Maintenance and Repair and Production Planning. Maintenance retains an explicit unrated AI-exposure state. Catalog counts overlap and remain labeled as such; the 140-credit reference is inherited curriculum data. These content structures are retained facts, not palette-dependent layout variations.
+Mathematics retains four branches and 14 existing course IDs. Industrial/Manufacturing contains Maintenance and Repair and Production Planning. Maintenance retains an explicit unrated AI-exposure state. The 140-credit reference comes from the curriculum.
 
 ## Elevation & Depth
 

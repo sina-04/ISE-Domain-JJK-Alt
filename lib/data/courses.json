@@ -994,8 +994,7 @@
     "credits": 3,
     "group": "mandatory",
     "categories": [
-      "finance",
-      "management"
+      "finance"
     ],
     "pathwayIds": [
       "finance",
@@ -1056,7 +1055,7 @@
     "credits": 3,
     "group": "mandatory",
     "categories": [
-      "management"
+      "core"
     ],
     "pathwayIds": [],
     "sources": [
@@ -1446,7 +1445,7 @@
     "credits": 2,
     "group": "mandatory",
     "categories": [
-      "management"
+      "core"
     ],
     "pathwayIds": [
       "quality"
@@ -3182,7 +3181,6 @@
     "credits": 3,
     "group": "elective",
     "categories": [
-      "management",
       "product"
     ],
     "pathwayIds": [],

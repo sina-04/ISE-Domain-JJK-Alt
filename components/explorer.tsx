@@ -353,6 +353,8 @@ const subscribeQuery = (listener: () => void) => {
   };
 };
 const readQuery = () => window.location.search;
+const resolveContentCategory = (id: string) =>
+  id === 'management' ? 'core' : id;
 
 const degreeCredits = officialGroups.reduce(
   (total, group) => total + group.credits,
@@ -479,11 +481,13 @@ export function Explorer({
   )
     ? params.get('view')!
     : 'official';
-  const category = params.get('category') || 'all';
+  const category = resolveContentCategory(params.get('category') || 'all');
   const pathway = params.get('pathway') || 'all';
   const group = params.get('group') || 'all';
   const resourceBasis = params.get('based') || 'all';
-  const resourceScope = params.get('scope') || 'all';
+  const scope = params.get('scope') || 'all';
+  const resourceScope =
+    resourceBasis === 'content' ? resolveContentCategory(scope) : scope;
   const resourceContext = params.get('context') || '';
   const resourceContextId = params.get('contextId') || '';
   const resourceContextInfo = (() => {
@@ -515,7 +519,8 @@ export function Explorer({
         : null;
     }
     if (resourceContext === 'content') {
-      const content = categories.find((item) => item.id === resourceContextId);
+      const contentId = resolveContentCategory(resourceContextId);
+      const content = categories.find((item) => item.id === contentId);
       return content
         ? { kind: 'content', id: content.id, label: content.title[locale] }
         : null;
@@ -853,8 +858,8 @@ export function Explorer({
               <p className="source-note">
                 <Info size={15} />
                 {t(
-                  'Subject groups can overlap. Accounting belongs to both finance and management; overall counts include each course once. Courses outside the supplied groups remain visible below.',
-                  'گروه‌های موضوعی می‌توانند هم‌پوشانی داشته باشند. حسابداری در مالی و مدیریت آمده است؛ هر درس در شمارش کل فقط یک بار لحاظ می‌شود. دروس خارج از گروه‌های ارائه‌شده در پایین قابل مشاهده‌اند.',
+                  'Courses outside the subject groups appear under Not yet grouped.',
+                  'درس‌های خارج از گروه‌های موضوعی در بخش «هنوز دسته‌بندی نشده» آمده‌اند.',
                 )}
               </p>
             )}

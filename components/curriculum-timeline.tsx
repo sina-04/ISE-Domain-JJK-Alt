@@ -355,7 +355,7 @@ export function CurriculumTimeline({ locale }: { locale: Locale }) {
               'گذراندن ۲۲ واحد انتخابی الزامی است.',
             )}
           </span>
-          <bdi dir="ltr">(6×3) + (2×2) = 22</bdi>
+          <bdi dir="ltr">{`(${num(6)}×${num(3)}) + (${num(2)}×${num(2)}) = ${num(22)}`}</bdi>
         </caption>
         <thead>
           <tr>

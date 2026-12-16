@@ -45,22 +45,23 @@ assert.equal(
   'General English',
 );
 assert.equal(courses.find((c) => c.id === 'gen-010').credits, 0);
-assert.equal(
-  courses
-    .find((c) => c.id === 'ise-103')
-    .categories.sort()
-    .join(','),
-  'finance,management',
-);
+assert.deepEqual(courses.find((c) => c.id === 'ise-103').categories, [
+  'finance',
+]);
+assert.deepEqual(courses.find((c) => c.id === 'ise-147').categories, [
+  'product',
+]);
 const subjectTotals = {
   finance: [10, 2],
-  management: [8, 3],
-  core: [20, 23],
+  core: [25, 23],
   math: [29, 11],
   programming: [7, 12],
   product: [0, 7],
   other: [14, 0],
 };
+for (const course of courses)
+  for (const category of course.categories)
+    assert(Object.hasOwn(subjectTotals, category), `${course.id}: ${category}`);
 for (const [category, expected] of Object.entries(subjectTotals)) {
   const members = courses.filter((c) => c.categories.includes(category));
   assert.deepEqual(
@@ -273,6 +274,7 @@ assert(
   'Character labels remain in category data',
 );
 for (const mapping of [
+  "asset: '/Satoru-Gojo-ISE.svg'",
   "asset: '/Mahito.svg'",
   "asset: '/Dagon.svg'",
   "asset: '/Yuta-Okkotsu.svg'",

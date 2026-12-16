@@ -258,12 +258,6 @@ export function DomainOverview({
             );
           })}
         </div>
-        <p className="directory-footnote">
-          {t(
-            'Subjects overlap. A course can belong to more than one domain.',
-            'حوزه‌ها هم‌پوشانی دارند؛ هر درس می‌تواند به بیش از یک قلمرو تعلق داشته باشد.',
-          )}
-        </p>
       </section>
       <section className="next-directory" aria-labelledby="next-title">
         <div className="next-introduction">

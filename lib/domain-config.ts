@@ -4,7 +4,10 @@ export const bilingual = (en: string, fa: string): Text => ({ en, fa });
 export const categories = [
   {
     id: 'core',
-    title: bilingual('Industrial Engineering Core', 'هسته مرکزی مهندسی صنایع'),
+    title: bilingual(
+      'Managerial, Industrial and Manufacturing',
+      'مدیریتی، صنعتی و ساخت و تولید',
+    ),
     caption: bilingual(
       'Build better. Think beyond limits.',
       'بهتر بسازید؛ فراتر از محدودیت‌ها بیندیشید.',
@@ -45,20 +48,6 @@ export const categories = [
     number: '03',
   },
   {
-    id: 'management',
-    title: bilingual('Humanities and Management', 'علوم انسانی و مدیریت'),
-    caption: bilingual(
-      'Understand the people behind systems.',
-      'انسان‌های پشت سیستم‌ها را بشناسید.',
-    ),
-    asset: '/Mei-Mei.svg',
-    position: '60% 40%',
-    mobilePosition: '65% 45%',
-    audio: null,
-    color: 'var(--category-management)',
-    number: '04',
-  },
-  {
     id: 'finance',
     title: bilingual('Economics and Finance', 'اقتصاد و امور مالی'),
     caption: bilingual(
@@ -70,7 +59,7 @@ export const categories = [
     mobilePosition: '64% 50%',
     audio: null,
     color: 'var(--category-finance)',
-    number: '05',
+    number: '04',
   },
   {
     id: 'other',
@@ -84,7 +73,7 @@ export const categories = [
     mobilePosition: '58% 46%',
     audio: '/audio/dagon-domain-expansion.m4a',
     color: 'var(--category-other)',
-    number: '06',
+    number: '05',
   },
   {
     id: 'product',
@@ -98,7 +87,7 @@ export const categories = [
     mobilePosition: '58% 45%',
     audio: null,
     color: 'var(--category-product)',
-    number: '07',
+    number: '06',
   },
 ];
 export const officialGroups = [
