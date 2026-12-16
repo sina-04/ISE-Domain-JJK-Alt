@@ -76,10 +76,9 @@ test('connector paths meet their courses and use only horizontal, vertical or 45
   const distanceFromCenter = ([x, y], [cx, cy]) =>
     Math.max(Math.abs(x - cx), Math.abs(y - cy));
   for (const [from, to, , path] of timelineLinks) {
-    const points = [...path.matchAll(/[ML] (\d+) (\d+)/g)].map(([, x, y]) => [
-      Number(x),
-      Number(y),
-    ]);
+    const points = [...path.matchAll(/[ML] ([\d.]+) ([\d.]+)/g)].map(
+      ([, x, y]) => [Number(x), Number(y)],
+    );
     assert.ok(positions.has(from) && positions.has(to));
     assert.ok(points.length >= 2);
     assert.equal(
@@ -103,7 +102,7 @@ test('connector paths meet their courses and use only horizontal, vertical or 45
         `${from} → ${to} angle`,
       );
 
-      const samples = Math.max(Math.abs(dx), Math.abs(dy)) / 2;
+      const samples = Math.ceil(Math.max(Math.abs(dx), Math.abs(dy)) / 2);
       for (let sample = 1; sample < samples; sample += 1) {
         const point = [
           x + (dx * sample) / samples,

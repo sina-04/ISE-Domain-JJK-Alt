@@ -20,23 +20,21 @@ import type { Locale } from '@/lib/domain-config';
 const {
   semesters,
   columnWidth,
-  totalWidth,
   rowHeight,
   courseSize,
   semesterHeight,
   headingHeight,
   totalsHeight,
 } = timelineGrid;
-const chartWidth = semesters * columnWidth + totalWidth;
+const chartWidth = (semesters + 1) * columnWidth;
 const chartHeight = timelineBands.reduce(
   (height, band) =>
     height + headingHeight + totalsHeight + band.rows.length * rowHeight,
   semesterHeight,
 );
 const gridStyle = {
-  '--timeline-columns': `repeat(${semesters}, ${columnWidth}px) ${totalWidth}px`,
+  '--timeline-columns': `repeat(${semesters + 1}, ${columnWidth}px)`,
   '--timeline-column-width': `${columnWidth}px`,
-  '--timeline-total-width': `${totalWidth}px`,
   '--timeline-course-size': `${courseSize}px`,
   '--timeline-row-height': `${rowHeight}px`,
   '--timeline-semester-height': `${semesterHeight}px`,
@@ -73,6 +71,14 @@ const courseBands = new Map(
     band.placements.map(({ course }) => [course.id, band.id] as const),
   ),
 );
+
+const suggestedElectives = [
+  {
+    credits: 3,
+    ids: ['ise-153', 'ise-139', 'ise-145', 'ise-140', 'ise-131', 'ise-136'],
+  },
+  { credits: 2, ids: ['ise-142', 'ise-141'] },
+];
 
 export function CurriculumTimeline({ locale }: { locale: Locale }) {
   const [hoveredCourse, setHoveredCourse] = useState<string | null>(null);
@@ -340,6 +346,42 @@ export function CurriculumTimeline({ locale }: { locale: Locale }) {
           ))}
         </div>
       </section>
+      <table className="timeline-electives">
+        <caption>
+          <strong>{t('Suggested electives', 'درس‌های انتخابی پیشنهادی')}</strong>
+          <span>
+            {t(
+              '22 credits are required for electives.',
+              'گذراندن ۲۲ واحد انتخابی الزامی است.',
+            )}
+          </span>
+          <bdi dir="ltr">(6×3) + (2×2) = 22</bdi>
+        </caption>
+        <thead>
+          <tr>
+            {suggestedElectives.map(({ credits }) => (
+              <th scope="col" key={credits}>
+                {t(`${credits}-credit courses`, `درس‌های ${num(credits)} واحدی`)}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            {suggestedElectives.map(({ credits, ids }) => (
+              <td key={credits}>
+                <ul>
+                  {ids.map((id) => (
+                    <li key={id} data-band={courseBands.get(id)}>
+                      {courseById[id].name[locale]}
+                    </li>
+                  ))}
+                </ul>
+              </td>
+            ))}
+          </tr>
+        </tbody>
+      </table>
     </div>
   );
 }
