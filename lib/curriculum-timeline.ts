@@ -49,7 +49,7 @@ export const timelineBands = [
       { 6: 'ise-107', 7: 'ise-132' },
       { 1: 'ise-112', 3: 'ise-125', 8: 'ise-136' },
       { 3: 'ise-114', 4: 'ise-105', 6: 'ise-106', 8: 'ise-131' },
-      { 4: 'ise-126', 5: 'ise-104' },
+      { 4: 'ise-126', 5: 'ise-104', 8: 'ise-141' },
       { 5: 'ise-115', 6: 'ise-116' },
       { 5: 'ise-123', 6: 'ise-128', 7: 'ise-130', 8: 'ise-129' },
       { 5: 'ise-111', 6: 'ise-121', 8: 'ise-127' },
@@ -83,6 +83,7 @@ export const timelineCourseNotes: Partial<
   'ise-128': { en: 'Semester 6 or later.', fa: 'نیمسال ششم و بعد.' },
   'ise-129': { en: 'Complete 80 credits.', fa: 'گذراندن ۸۰ واحد.' },
   'ise-132': { en: 'Semester 7.', fa: 'نیمسال هفتم.' },
+  'ise-141': { en: 'Complete 80 credits.', fa: 'گذراندن ۸۰ واحد.' },
   'ise-153': {
     en: 'The 1403 chart lists semester 6 in the requirements.',
     fa: 'در بخش پیش‌نیازهای چارت ۱۴۰۳، نیمسال ششم ذکر شده است.',

@@ -18,7 +18,7 @@ test('timeline placements and credits match the approved semester grid', () => {
     [3, 6, 9, 8, 0, 3, 3, 6],
     [0, 3, 0, 2, 3, 0, 5, 0],
     [0, 0, 2, 2, 6, 0, 2, 0],
-    [4, 0, 4, 4, 10, 16, 5, 11],
+    [4, 0, 4, 4, 10, 16, 5, 13],
   ];
   const placed = new Set();
   const subtotals = timelineBands.map(({ rows }) => {
@@ -37,11 +37,15 @@ test('timeline placements and credits match the approved semester grid', () => {
     }
     return credits;
   });
-  assert.equal(placed.size, 45);
+  assert.equal(placed.size, 46);
   assert.deepEqual(subtotals, expected);
   assert.deepEqual(
     subtotals.map((row) => row.reduce((a, b) => a + b, 0)),
-    [38, 13, 12, 54],
+    [38, 13, 12, 56],
+  );
+  assert.equal(
+    timelineBands.find(({ id }) => id === 'management').rows[3][8],
+    'ise-141',
   );
 });
 
