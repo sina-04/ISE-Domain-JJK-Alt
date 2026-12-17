@@ -431,29 +431,6 @@ html {
 .field-entry:hover h3 {
   color: var(--accent);
 }
-.field-entry-core {
-  grid-column: 1 / -1;
-  grid-template-columns: 1fr 1fr;
-  gap: 40px;
-  padding-top: 0;
-  border-top: 0;
-}
-.field-entry-core .field-entry-image {
-  aspect-ratio: 2.5;
-  order: 2;
-}
-.field-entry-core .field-entry-content {
-  padding: 24px 0 16px;
-}
-.field-entry-core h3 {
-  font-size: clamp(2rem, 3vw, 2.75rem);
-}
-.field-entry-core .field-entry-meta {
-  max-width: 320px;
-}
-.field-entry-core p {
-  max-width: 380px;
-}
 .next-directory {
   display: grid;
   grid-template-columns: 0.75fr 1.25fr;
@@ -785,9 +762,6 @@ html {
   font-size: 1.25rem;
   line-height: 1.65;
 }
-[dir='rtl'] .field-entry-core h3 {
-  font-size: 1.8rem;
-}
 [dir='rtl'] .next-introduction h2 {
   font-size: clamp(2rem, 3.5vw, 3rem);
   line-height: 1.6;
@@ -824,9 +798,6 @@ html {
   }
   .field-entry h3 {
     font-size: 1.65rem;
-  }
-  .field-entry-core h3 {
-    font-size: 2.5rem;
   }
   .next-directory {
     gap: 40px;
@@ -940,18 +911,6 @@ html {
   .field-entry p {
     font-size: 0.875rem;
   }
-  .field-entry-core {
-    grid-template-columns: 1fr 1fr;
-  }
-  .field-entry-core .field-entry-image {
-    aspect-ratio: 1.5;
-  }
-  .field-entry-core h3 {
-    font-size: 2rem;
-  }
-  .field-entry-core .field-entry-content {
-    padding-top: 8px;
-  }
   .next-directory {
     grid-template-columns: 1fr;
     gap: 28px;
@@ -996,9 +955,6 @@ html {
   }
   [dir='rtl'] .field-entry h3 {
     font-size: 1.05rem;
-  }
-  [dir='rtl'] .field-entry-core h3 {
-    font-size: 1.5rem;
   }
 }
 
@@ -1114,16 +1070,11 @@ html {
   .field-list {
     grid-template-columns: 1fr;
   }
-  .field-entry,
-  .field-entry-core {
+  .field-entry {
     grid-template-columns: 32% minmax(0, 1fr);
     gap: 20px;
     padding: 20px 0;
     border-top: 1px solid var(--line);
-  }
-  .field-entry-core .field-entry-image {
-    order: 0;
-    aspect-ratio: auto;
   }
   .field-entry-image {
     min-height: 175px;
@@ -1131,11 +1082,7 @@ html {
   .field-entry-image img {
     object-position: var(--field-mobile-position);
   }
-  .field-entry-core .field-entry-content {
-    padding: 2px 0;
-  }
-  .field-entry h3,
-  .field-entry-core h3 {
+  .field-entry h3 {
     margin-top: 14px;
     font-size: 1.75rem;
   }
@@ -1218,8 +1165,7 @@ html {
   [dir='rtl'] .directory-heading h2 {
     font-size: 1.65rem;
   }
-  [dir='rtl'] .field-entry h3,
-  [dir='rtl'] .field-entry-core h3 {
+  [dir='rtl'] .field-entry h3 {
     font-size: 1.15rem;
   }
   [dir='rtl'] .industry-copy h2 {

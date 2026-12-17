@@ -218,7 +218,7 @@ export function DomainOverview({
                 key={category.id}
                 href={`${href('chart')}?view=content&category=${category.id}`}
                 onClick={(event) => onDomainClick(event, category)}
-                className={`field-entry${index === 0 ? ' field-entry-core' : ''}`}
+                className="field-entry"
                 style={
                   {
                     '--field-position': category.position,
