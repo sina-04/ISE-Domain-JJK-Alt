@@ -19,7 +19,7 @@ Verified 2026-11-01 against https://sina-04.github.io/ISE-Domain/en/careers#care
 - The target purple palette, fonts, theme controls, artwork, card components, dialogs, career data, and resource destinations remain intact. Maintenance and Repair retains its existing unrated state.
 - TypeScript (`npx tsc --noEmit --incremental false`) and `node scripts/validate-data.mjs` passed.
 - The GitHub Pages production build prerendered all 18 routes. Artifact preparation verified 68 stylesheet and 269 script references.
-- Browser QA used the production export with the `/ISE-Domain-JJK-Alt` prefix. English and Persian passed at 375, 768, and 1440px without horizontal overflow; all 10 domains and 31 tree roles remained present.
+- Browser QA used the production export with the repository prefix in use at the time. English and Persian passed at 375, 768, and 1440px without horizontal overflow; all 10 domains and 31 tree roles remained present.
 - Verified domain anchors, career dialogs from tree and card entries, keyboard Escape dismissal, focus return, Persian RTL dialogs, and dark/light rendering. No browser console errors were recorded during this traversal.
 - Existing responsive breakpoints, logical tree connectors, rounded domain panels, and light/dark theme tokens were reused. No new dependency was added.
 
@@ -46,7 +46,7 @@ The following original revision notes remain historical evidence; the single ove
 - Data validation passed: 84 courses, 140 required degree credits, 77 tools, and 31 bilingual career profiles. The 30 existing AI-exposure mappings are preserved; the new maintenance profile is explicitly unrated.
 - The validator checks exact Mathematics-category coverage, duplicate course IDs, both Industrial/Manufacturing children, and the new profile's source.
 - Production build prerendered all 18 routes.
-- GitHub Pages artifact verification resolved 68 stylesheet and 269 script references under `/ISE-Domain-JJK-Alt`.
+- GitHub Pages artifact verification resolved 68 stylesheet and 269 script references under the project path.
 - The final static export was served and tested with its repository prefix. Mathematics branch counts, cinematic Escape, native navigation, and the maintenance dialog passed, with no production console errors during that traversal.
 - Overview, Mathematics, and Careers were checked in English and Persian at phone, tablet, and desktop widths (375, 768, 1024, 1440px) without horizontal overflow.
 - Tested theme pairings passed normal-text contrast: 7.85:1, 6.71:1, 8.56:1, and 7.11:1.

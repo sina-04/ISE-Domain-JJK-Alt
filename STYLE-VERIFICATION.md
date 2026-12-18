@@ -36,4 +36,4 @@ The Impeccable detector engine was unavailable: a partial cached download did no
 
 ## Delivery
 
-Target repository: `sina-04/ISE-Domain-JJK-Alt` via the `jjk-alt` remote. Existing unrelated working-directory changes are excluded from the commit. GitHub Pages deploys from `main` using the existing workflow.
+Target repository: `sina-04/ISE-Domain-SUTech`. Existing unrelated working-directory changes are excluded from the commit. GitHub Pages deploys from `main` using the existing workflow.

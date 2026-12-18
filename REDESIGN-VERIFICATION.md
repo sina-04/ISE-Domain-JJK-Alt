@@ -9,9 +9,9 @@ Verified 2026-11-01. Scope: the new overview, shared navigation/search/footer, t
 - PASS: `npx tsc --noEmit`.
 - PASS: scoped Oxlint on the authored application components and `lib`.
 - PASS: `node scripts/validate-data.mjs`: 84 courses, 10 pathway groups, 77 tools, and 30 bilingual career profiles.
-- PASS: production build with `GITHUB_PAGES=true` and `GITHUB_REPOSITORY=sina-04/ISE-Domain-JJK-Alt`; all 18 routes prerendered.
+- PASS: production build with `GITHUB_PAGES=true` and the repository name from `GITHUB_REPOSITORY`; all 18 routes prerendered.
 - PASS: `node scripts/prepare-github-pages.mjs`: 68 stylesheet references and 269 script references resolve in the built artifact.
-- PASS: served the production artifact locally under `/ISE-Domain-JJK-Alt`, then tested the hydrated interface.
+- PASS: served the production artifact locally under the project path, then tested the hydrated interface.
 
 ## Browser evidence
 

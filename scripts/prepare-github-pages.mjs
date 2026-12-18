@@ -12,7 +12,7 @@ import { join, parse } from 'node:path';
 
 const outputDirectory = join(process.cwd(), 'dist', 'client');
 const pagesRepository =
-  process.env.GITHUB_REPOSITORY?.split('/')[1] || 'ISE-Domain-JJK-Alt';
+  process.env.GITHUB_REPOSITORY?.split('/')[1] || 'ISE-Domain-SUTech';
 if (
   !/^[a-zA-Z0-9_.-]+$/.test(pagesRepository) ||
   ['.', '..'].includes(pagesRepository)

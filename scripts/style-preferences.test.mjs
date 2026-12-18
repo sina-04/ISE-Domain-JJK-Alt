@@ -9,7 +9,7 @@ import {
   styleOptions,
 } from '../lib/style-preferences.ts';
 
-function bootstrap(values = {}, pathname = '/ISE-Domain-JJK-Alt/en', blocked = false) {
+function bootstrap(values = {}, pathname = '/ISE-Domain-SUTech/en', blocked = false) {
   const root = { dataset: {} };
   runInNewContext(appearanceBootstrap, {
     document: { documentElement: root },
@@ -42,7 +42,7 @@ await test('all ten appearances initialize independently in both locales', () =>
       for (const locale of ['en', 'fa']) {
         const root = bootstrap(
           { 'ise-style': id, 'ise-theme': mode },
-          `/ISE-Domain-JJK-Alt/${locale}/careers`,
+          `/ISE-Domain-SUTech/${locale}/careers`,
         );
         assert.equal(root.dataset.style, id);
         assert.equal(root.dataset.theme, mode);

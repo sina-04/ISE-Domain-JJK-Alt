@@ -2,7 +2,7 @@ import type { NextConfig } from 'next';
 
 const isGitHubPages = process.env.GITHUB_PAGES === 'true';
 const pagesRepository =
-  process.env.GITHUB_REPOSITORY?.split('/')[1] || 'ISE-Domain-JJK-Alt';
+  process.env.GITHUB_REPOSITORY?.split('/')[1] || 'ISE-Domain-SUTech';
 const pagesBasePath = `/${pagesRepository}`;
 
 const nextConfig: NextConfig = isGitHubPages
