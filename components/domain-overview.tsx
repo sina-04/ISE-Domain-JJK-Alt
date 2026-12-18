@@ -2,7 +2,7 @@
 /* Supplied SVG artwork is preserved without raster optimization. */
 /* eslint-disable @next/next/no-img-element */
 
-import { useState, type MouseEvent, type ReactNode } from 'react';
+import { useState } from 'react';
 import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 import Link from '@/components/site-link';
 import {
@@ -48,18 +48,7 @@ const principles = [
   },
 ] as const;
 
-export function DomainOverview({
-  locale,
-  onDomainClick,
-  effectsControl,
-}: {
-  locale: Locale;
-  onDomainClick: (
-    event: MouseEvent<HTMLAnchorElement>,
-    category: (typeof categories)[number],
-  ) => void;
-  effectsControl: ReactNode;
-}) {
+export function DomainOverview({ locale }: { locale: Locale }) {
   const fa = locale === 'fa';
   const t = (en: string, per: string) => (fa ? per : en);
   const [principle, setPrinciple] = useState(0);
@@ -196,12 +185,6 @@ export function DomainOverview({
               {t('Choose your domain', 'قلمروتان را انتخاب کنید')}
             </h2>
           </div>
-          <div className="directory-settings">
-            {effectsControl}
-            <span>
-              {t('Audio & intro are optional', 'صدا و مقدمه اختیاری است')}
-            </span>
-          </div>
         </div>
         <div className="field-list">
           {categories.map((category, index) => {
@@ -212,12 +195,11 @@ export function DomainOverview({
               <Link
                 key={category.id}
                 href={`${href('chart')}?view=content&category=${category.id}`}
-                onClick={(event) => onDomainClick(event, category)}
                 className="field-entry"
               >
                 <div className="field-entry-image">
                   <img
-                    src={withBasePath(category.overviewAsset)}
+                    src={withBasePath(category.asset)}
                     width="420"
                     height="385"
                     loading="lazy"

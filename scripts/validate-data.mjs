@@ -113,11 +113,11 @@ assert.equal(mathFoundations.length, 4, 'Mathematical foundation branches');
 assert.equal(mathCourseIds.length, 14, 'Mathematics tree course count');
 assert.equal(new Set(mathCourseIds).size, 14, 'Mathematics tree duplicates');
 assert.deepEqual(
-  [...mathCourseIds].sort(),
+  [...mathCourseIds].sort((a, b) => a.localeCompare(b)),
   courses
     .filter((course) => course.categories.includes('math'))
     .map((course) => course.id)
-    .sort(),
+    .sort((a, b) => a.localeCompare(b)),
   'Mathematics tree must cover the existing category exactly',
 );
 const exposureCareerIds = new Set(aiExposure.map((item) => item.careerId));
@@ -273,36 +273,22 @@ assert(
   !categoryConfig.includes('character:'),
   'Character labels remain in category data',
 );
-for (const mapping of [
-  "asset: '/Satoru-Gojo-ISE.svg'",
-  "asset: '/Mahito.svg'",
-  "asset: '/Dagon.svg'",
-  "asset: '/Yuta-Okkotsu.svg'",
-  "audio: '/audio/gojo-domain-expansion.m4a'",
-  "audio: '/audio/sukuna-domain-expansion.m4a'",
-  "audio: '/audio/mahito-domain-expansion.m4a'",
-  "audio: '/audio/dagon-domain-expansion.m4a'",
-]) {
-  assert(categoryConfig.includes(mapping), `Missing domain media ${mapping}`);
+const illustrations = [
+  'production-line.svg',
+  'mathematics.svg',
+  'programming-software.svg',
+  'economics-finance.svg',
+  'engineering-foundations.svg',
+  'product-business.svg',
+];
+for (const asset of illustrations) {
+  assert(categoryConfig.includes("asset: '/" + asset + "'"), asset);
 }
-assert(
-  !categoryConfig.includes('/Megumi-Fushiguro.svg') &&
-    !categoryConfig.includes('/Toji-Fushiguro.svg'),
-  'Replaced domain artwork remains configured',
-);
+assert(!categoryConfig.includes('audio:'), 'Subject audio remains configured');
 for (const asset of [
-  'Kento-Nanami.svg',
-  'Mei-Mei.svg',
-  'Satoru-Gojo-ISE.svg',
-  'Ryomen-Sukuna.svg',
-  'Dagon.svg',
-  'Mahito.svg',
-  'Yuta-Okkotsu.svg',
-  'Sukuna-Domain-Expansion.svg',
-  'audio/dagon-domain-expansion.m4a',
-  'audio/gojo-domain-expansion.m4a',
-  'audio/mahito-domain-expansion.m4a',
-  'audio/sukuna-domain-expansion.m4a',
+  ...illustrations,
+  'data-science-mathematics.svg',
+  'data-science-programming.svg',
   'fonts/Vazirmatn-wght.woff2',
   'fonts/Vazirmatn-OFL.txt',
   'curriculum-1403.pdf',

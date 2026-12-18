@@ -20,7 +20,7 @@ The overview uses a subject directory, catalog-derived course counts, and editor
 
 `/en` and `/fa` contain the overview. Each locale has `/chart`, `/majors`, `/careers`, `/tools`, `/resources`, `/wikipedia`, and `/data-science` routes. The root route restores the previous language, defaulting to English. Dark mode is the initial theme; preferences are saved in browser local storage.
 
-JJK effects default on and can be disabled with the overview's **JJK effects** control. Mathematics plays the original 23-second Sukuna sequence with wallpaper, fire, subtitles, audio, and the final reveal. A focused skip button and Escape offer an immediate route to the courses; reduced-motion preferences bypass the introduction. Theme changes expand from their toggle and offscreen sections fade in once. Japanese industry principles advance only with the previous/next controls.
+Subject links open the curriculum directly. The site has no intro sequence or audio playback. Theme changes expand from their toggle and offscreen sections fade in once. Japanese industry principles advance only with the previous/next controls.
 
 Chart views and filters use URL parameters (`view`, `category`, `group`, `pathway`, `q`, `course`). Filters update immediately without server requests. Language links retain query parameters, including the selected course. There is no account system, database, or runtime AI service.
 
@@ -45,7 +45,7 @@ Module links use native document navigation through `components/site-link.tsx`. 
 
 ## Replace backgrounds
 
-Edit `categories` in `lib/domain-config.ts` to change each subject's artwork, desktop/mobile focal position, accent, and audio. The overview uses `JJK-all-in-one.svg`; the Data Science experience uses the supplied Red-and-Blue and Hollow-Purple Gojo artwork. `factory.svg` is the header logo.
+Edit `categories` in `lib/domain-config.ts` to change the shared subject illustration and accent for the overview, curriculum and course profiles. The overview cover uses `JJK-all-in-one.svg`. Data Science uses `data-science-mathematics.svg` and `data-science-programming.svg`. `factory.svg` is the header logo.
 
 ## Validation
 

@@ -11,24 +11,14 @@ import {
   type MouseEvent,
 } from 'react';
 import { flushSync } from 'react-dom';
-import {
-  ArrowUp,
-  Globe2,
-  Menu,
-  Moon,
-  Sun,
-  Volume2,
-  VolumeX,
-  X,
-} from 'lucide-react';
+import { ArrowUp, Globe2, Menu, Moon, Sun, X } from 'lucide-react';
 import Link from '@/components/site-link';
 import { DomainOverview } from '@/components/domain-overview';
 import { Explorer } from '@/components/explorer';
 import { DataSciencePage } from '@/components/data-science-page';
 import { SiteSearch } from '@/components/site-search';
-import { categories, type Locale } from '@/lib/domain-config';
+import type { Locale } from '@/lib/domain-config';
 import { withBasePath } from '@/lib/base-path';
-import { SukunaScene } from '@/components/sukuna-scene';
 import { SocialLinks } from '@/components/social-links';
 import { StyleSwitcher } from '@/components/style-switcher';
 
@@ -46,22 +36,8 @@ const subscribeTheme = (listener: () => void) => {
   window.addEventListener('ise-themechange', listener);
   return () => window.removeEventListener('ise-themechange', listener);
 };
-const readTheme = () => document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
-const subscribeEffects = (listener: () => void) => {
-  window.addEventListener('ise-effectschange', listener);
-  return () => window.removeEventListener('ise-effectschange', listener);
-};
-const readEffects = () => {
-  if (document.documentElement.dataset.domainEffects !== undefined) {
-    return document.documentElement.dataset.domainEffects === 'true';
-  }
-  try {
-    return localStorage.getItem('ise-domain-effects-v2') !== 'false';
-  } catch {
-    return true;
-  }
-};
-
+const readTheme = () =>
+  document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
 function GitHubMark() {
   return (
     <svg
@@ -89,25 +65,8 @@ export function DomainApp({
   const theme = useSyncExternalStore(subscribeTheme, readTheme, () => 'dark');
   const [activeSection, setActiveSection] = useState(section);
   const [menu, setMenu] = useState(false);
-  const effects = useSyncExternalStore(
-    subscribeEffects,
-    readEffects,
-    () => true,
-  );
-  const [audioPlaying, setAudioPlaying] = useState(false);
-  const [audioError, setAudioError] = useState(false);
-  const [introPhase, setIntroPhase] = useState<
-    'wallpaper' | 'fire' | 'reveal' | null
-  >(null);
-  const intro = introPhase !== null;
-  const audio = useRef<HTMLAudioElement | null>(null);
-  const introTimers = useRef<number[]>([]);
   const themeTransition = useRef(false);
-  const skipButton = useRef<HTMLButtonElement | null>(null);
-  const introDialog = useRef<HTMLDialogElement | null>(null);
   const menuButton = useRef<HTMLButtonElement | null>(null);
-  const pendingCategory = useRef<string | null>(null);
-
   useEffect(() => {
     document.documentElement.lang = locale;
     document.documentElement.dir = fa ? 'rtl' : 'ltr';
@@ -127,14 +86,6 @@ export function DomainApp({
     return () => window.removeEventListener('popstate', syncSection);
   }, [locale]);
 
-  useEffect(
-    () => () => {
-      audio.current?.pause();
-      introTimers.current.forEach((timer) => clearTimeout(timer));
-    },
-    [],
-  );
-
   useEffect(() => {
     if (!menu) return;
     const closeOnEscape = (event: KeyboardEvent) => {
@@ -146,17 +97,6 @@ export function DomainApp({
     document.addEventListener('keydown', closeOnEscape);
     return () => document.removeEventListener('keydown', closeOnEscape);
   }, [menu]);
-
-  useEffect(() => {
-    if (!intro) return;
-    const overflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
-    introDialog.current?.showModal();
-    skipButton.current?.focus();
-    return () => {
-      document.body.style.overflow = overflow;
-    };
-  }, [intro]);
 
   useEffect(() => {
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -273,104 +213,6 @@ export function DomainApp({
     }
   }
 
-  function stopAudio() {
-    audio.current?.pause();
-    audio.current = null;
-    setAudioPlaying(false);
-  }
-
-  function toggleEffects() {
-    const next = !effects;
-    document.documentElement.dataset.domainEffects = String(next);
-    window.dispatchEvent(new Event('ise-effectschange'));
-    setAudioError(false);
-    if (!next) stopAudio();
-    try {
-      localStorage.setItem('ise-domain-effects-v2', String(next));
-    } catch {}
-  }
-
-  function showDomain(category: string) {
-    window.history.pushState(
-      window.history.state,
-      '',
-      withBasePath(`${href('chart')}?view=content&category=${category}`),
-    );
-    window.dispatchEvent(new Event('ise-querychange'));
-    setActiveSection('chart');
-    window.scrollTo({ top: 0, behavior: 'instant' });
-  }
-
-  function finishIntro() {
-    introTimers.current.forEach((timer) => clearTimeout(timer));
-    introTimers.current = [];
-    introDialog.current?.close();
-    setIntroPhase(null);
-    stopAudio();
-    const category = pendingCategory.current;
-    pendingCategory.current = null;
-    if (category) {
-      showDomain(category);
-    }
-    requestAnimationFrame(() => document.getElementById('main')?.focus());
-  }
-
-  function handleDomainClick(
-    event: MouseEvent<HTMLAnchorElement>,
-    category: (typeof categories)[number],
-  ) {
-    if (
-      event.metaKey ||
-      event.ctrlKey ||
-      event.shiftKey ||
-      event.altKey ||
-      event.button !== 0
-    )
-      return;
-    if (!effects || !category.audio) return;
-    event.preventDefault();
-    stopAudio();
-    setAudioError(false);
-    const playback = new Audio(withBasePath(category.audio));
-    audio.current = playback;
-    setAudioPlaying(true);
-    playback.addEventListener(
-      'ended',
-      () => {
-        if (audio.current === playback) {
-          audio.current = null;
-          setAudioPlaying(false);
-        }
-      },
-      { once: true },
-    );
-    const playbackFailed = () => {
-      if (audio.current === playback) {
-        stopAudio();
-        setAudioError(true);
-      }
-    };
-    playback.addEventListener('error', playbackFailed, { once: true });
-    void playback.play().catch(playbackFailed);
-    if (
-      category.id === 'math' &&
-      !window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    ) {
-      pendingCategory.current = category.id;
-      setIntroPhase('wallpaper');
-      introTimers.current = [
-        window.setTimeout(() => setIntroPhase('fire'), 7000),
-        window.setTimeout(() => {
-          const category = pendingCategory.current;
-          pendingCategory.current = null;
-          if (category) showDomain(category);
-          setIntroPhase('reveal');
-        }, 18000),
-        window.setTimeout(finishIntro, 23000),
-      ];
-    } else showDomain(category.id);
-  }
-
   return (
     <div
       id="top"
@@ -380,7 +222,7 @@ export function DomainApp({
       <a href="#main" className="skip-link">
         {t('Skip to content', 'رفتن به محتوا')}
       </a>
-      <header className="site-header" inert={intro || undefined}>
+      <header className="site-header">
         <div className="header-topline">
           <Link
             href={href('home')}
@@ -486,35 +328,9 @@ export function DomainApp({
           ))}
         </nav>
       </header>
-      <main
-        id="main"
-        className="main-content"
-        tabIndex={-1}
-        inert={intro || undefined}
-      >
+      <main id="main" className="main-content" tabIndex={-1}>
         {activeSection === 'home' ? (
-          <DomainOverview
-            locale={locale}
-            onDomainClick={handleDomainClick}
-            effectsControl={
-              <button
-                type="button"
-                className="effects-toggle"
-                aria-pressed={effects}
-                onClick={toggleEffects}
-              >
-                {effects ? (
-                  <Volume2 size={17} aria-hidden="true" />
-                ) : (
-                  <VolumeX size={17} aria-hidden="true" />
-                )}
-                {t(
-                  `JJK effects ${effects ? 'on' : 'off'}`,
-                  `جلوه‌های انیمه: ${effects ? 'روشن' : 'خاموش'}`,
-                )}
-              </button>
-            }
-          />
+          <DomainOverview locale={locale} />
         ) : activeSection === 'data-science' ? (
           <DataSciencePage locale={locale} />
         ) : (
@@ -529,56 +345,7 @@ export function DomainApp({
           </Suspense>
         )}
       </main>
-      {audioPlaying && !intro && (
-        <output className="domain-audio-status">
-          <Volume2 size={17} aria-hidden="true" />
-          {t('Domain audio playing', 'صدای قلمرو در حال پخش است')}
-          <button type="button" onClick={stopAudio}>
-            {t('Stop audio', 'توقف صدا')}
-          </button>
-        </output>
-      )}
-      {audioError && (
-        <output className="domain-audio-status">
-          {t(
-            'Audio unavailable. You can keep browsing.',
-            'صدا در دسترس نیست. به کاوش ادامه دهید.',
-          )}
-          <button
-            type="button"
-            onClick={() => setAudioError(false)}
-            aria-label={t('Dismiss audio message', 'بستن پیام صدا')}
-          >
-            <X size={16} aria-hidden="true" />
-          </button>
-        </output>
-      )}
-      {intro && (
-        <dialog
-          ref={introDialog}
-          className={`sukuna-domain-expansion is-${introPhase}`}
-          aria-labelledby="domain-intro-title"
-          onCancel={(event) => {
-            event.preventDefault();
-            finishIntro();
-          }}
-        >
-          <SukunaScene />
-          <h2 id="domain-intro-title" className="sr-only">
-            {t('Domain Expansion', 'گسترش قلمرو')}
-          </h2>
-          <button
-            className="sukuna-skip"
-            type="button"
-            ref={skipButton}
-            onClick={finishIntro}
-          >
-            {t('Skip to mathematics', 'رفتن به ریاضیات')}
-            <X size={18} aria-hidden="true" />
-          </button>
-        </dialog>
-      )}
-      <footer className="site-footer" inert={intro || undefined}>
+      <footer className="site-footer">
         <div className="footer-main">
           <Link className="footer-brand" href={href('home')}>
             ISE DOMAIN

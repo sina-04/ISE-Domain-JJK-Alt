@@ -98,10 +98,6 @@ export function DataSciencePage({ locale }: { locale: Locale }) {
   const [mergePhase, setMergePhase] = useState<
     'foundations' | 'merging' | 'merged'
   >('foundations');
-  const [audioState, setAudioState] = useState<'idle' | 'playing' | 'failed'>(
-    'idle',
-  );
-  const activeAudio = useRef<HTMLAudioElement | null>(null);
   const mergeTimer = useRef<number | null>(null);
   const merging = mergePhase === 'merging';
   const merged = mergePhase === 'merged';
@@ -111,8 +107,6 @@ export function DataSciencePage({ locale }: { locale: Locale }) {
       if (mergeTimer.current !== null) {
         window.clearTimeout(mergeTimer.current);
       }
-      activeAudio.current?.pause();
-      activeAudio.current = null;
     },
     [],
   );
@@ -120,7 +114,6 @@ export function DataSciencePage({ locale }: { locale: Locale }) {
   function mergeFoundations() {
     if (mergePhase !== 'foundations') return;
     setMergePhase('merging');
-    setAudioState('playing');
 
     const reduceMotion = window.matchMedia(
       '(prefers-reduced-motion: reduce)',
@@ -133,27 +126,6 @@ export function DataSciencePage({ locale }: { locale: Locale }) {
       reduceMotion ? 40 : 2800,
     );
 
-    const audio = new Audio(
-      withBasePath('/audio/Satoru Gojo Hollow Purple-[AudioTrimmer.com].m4a'),
-    );
-    audio.preload = 'auto';
-    activeAudio.current = audio;
-    audio.addEventListener(
-      'ended',
-      () => {
-        if (activeAudio.current === audio) {
-          activeAudio.current = null;
-          setAudioState('idle');
-        }
-      },
-      { once: true },
-    );
-    void audio.play().catch(() => {
-      if (activeAudio.current === audio) {
-        activeAudio.current = null;
-        setAudioState('failed');
-      }
-    });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
@@ -162,9 +134,6 @@ export function DataSciencePage({ locale }: { locale: Locale }) {
       window.clearTimeout(mergeTimer.current);
       mergeTimer.current = null;
     }
-    activeAudio.current?.pause();
-    activeAudio.current = null;
-    setAudioState('idle');
     setMergePhase('foundations');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
@@ -183,12 +152,10 @@ export function DataSciencePage({ locale }: { locale: Locale }) {
   return (
     <article className={`data-science-page is-${mergePhase}`}>
       <section className="ds-hero" aria-labelledby="data-science-title">
-        <img
-          className="ds-scene-art ds-hollow-art"
-          src={withBasePath('/Satoru-Gojo-Hollow-Purple.svg')}
-          alt=""
-          aria-hidden="true"
-        />
+        <div className="ds-scene-art ds-hollow-art" aria-hidden="true">
+          <img src={withBasePath('/data-science-mathematics.svg')} alt="" />
+          <img src={withBasePath('/data-science-programming.svg')} alt="" />
+        </div>
         <div className="ds-scene-shade" aria-hidden="true" />
         <Link className="ds-back-link" href={`/${locale}/careers`}>
           <ArrowLeft size={17} aria-hidden="true" />
@@ -276,21 +243,6 @@ export function DataSciencePage({ locale }: { locale: Locale }) {
           </div>
         )}
       </section>
-
-      {audioState !== 'idle' && (
-        <output className="ds-audio-status" aria-live="polite">
-          <span aria-hidden="true" />
-          {audioState === 'playing'
-            ? t(
-                'Hollow Purple sequence playing…',
-                'سکانس بنفش توخالی در حال پخش است…',
-              )
-            : t(
-                'The visual sequence is active; audio could not start.',
-                'سکانس تصویری فعال است؛ پخش صدا آغاز نشد.',
-              )}
-        </output>
-      )}
 
       {merged && (
         <section className="ds-detail-shell" id="data-science-details">

@@ -939,8 +939,6 @@ export function Explorer({
                   id: 'unmapped',
                   title: { en: 'Not yet grouped', fa: 'هنوز دسته‌بندی نشده' },
                   asset: '',
-                  position: 'center',
-                  mobilePosition: 'center',
                   color: 'var(--muted)',
                   number: '+',
                 },
@@ -961,8 +959,6 @@ export function Explorer({
                           style={
                             {
                               '--category-color': cat.color,
-                              '--image-position': cat.position,
-                              '--mobile-position': cat.mobilePosition,
                             } as CSSProperties
                           }
                         >
@@ -974,7 +970,6 @@ export function Explorer({
                               className="category-art"
                             />
                           )}
-                          <div className="card-shade" />
                           <h2>{cat.title[locale]}</h2>
                           <p>
                             {num(list.length)} {t('courses', 'درس')}{' '}
@@ -1513,8 +1508,6 @@ function CourseDialog({
               className="dialog-banner"
               style={
                 {
-                  '--image-position': cat?.position,
-                  '--mobile-position': cat?.mobilePosition,
                   '--category-color': cat?.color,
                 } as CSSProperties
               }
@@ -1526,7 +1519,6 @@ function CourseDialog({
                   className="category-art"
                 />
               )}
-              <div className="card-shade" />
               <Link
                 className="dialog-language"
                 href={alternateUrl}

@@ -334,33 +334,6 @@ html {
   font-size: clamp(2rem, 3vw, 2.75rem);
   font-weight: 500;
 }
-.directory-settings {
-  display: flex;
-  align-items: end;
-  flex-direction: column;
-  gap: 5px;
-}
-.directory-settings > span {
-  color: var(--muted);
-  font-size: 0.75rem;
-}
-.effects-toggle {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-height: 44px;
-  padding: 8px 12px;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  background: transparent;
-  font-size: 0.75rem;
-}
-.effects-toggle:hover,
-.effects-toggle[aria-pressed='true'] {
-  background: var(--surface-raised);
-  border-color: var(--accent);
-}
 .field-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -610,83 +583,6 @@ html {
 .footer-links a:hover {
   color: var(--accent);
 }
-.editorial-shell .domain-audio-status {
-  flex-wrap: wrap;
-  max-width: calc(100vw - 32px);
-  padding: 8px 12px;
-  border-radius: 4px;
-  background: var(--surface);
-  box-shadow: 0 8px 24px #0003;
-  backdrop-filter: none;
-}
-.domain-audio-status button {
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 44px;
-  padding: 4px 12px;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  background: var(--surface-raised);
-}
-.domain-intro {
-  width: 100%;
-  height: 100%;
-  max-width: none;
-  max-height: none;
-  margin: 0;
-  padding: 0;
-  border: 0;
-  position: fixed;
-  inset: 0;
-  z-index: 1000;
-  display: grid;
-  place-items: end center;
-  background: #101113;
-  isolation: isolate;
-}
-.domain-intro > img {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.domain-intro::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: linear-gradient(transparent, #101113 95%);
-}
-.domain-intro-caption {
-  padding: 40px 24px max(40px, env(safe-area-inset-bottom));
-  text-align: center;
-  color: #f2eee5;
-}
-.domain-intro-caption > p {
-  font:
-    32px Georgia,
-    serif;
-  margin-bottom: 12px;
-}
-.domain-intro-caption h2 {
-  font-size: clamp(2rem, 5vw, 4rem);
-}
-.domain-intro-caption button {
-  display: inline-flex;
-  align-items: center;
-  gap: 16px;
-  min-height: 48px;
-  margin-top: 24px;
-  padding: 12px 20px;
-  border: 1px solid #eeb69e;
-  border-radius: 4px;
-  background: #151719;
-  color: #f2eee5;
-}
-
 /* Shared catalog surfaces use the same reading hierarchy as the directory. */
 .editorial-shell .page-heading {
   padding: 36px 0 32px;
@@ -1053,18 +949,6 @@ html {
   }
   .directory-heading h2 {
     font-size: 2.25rem;
-  }
-  .directory-settings {
-    width: 100%;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-  }
-  .directory-settings > span {
-    max-width: 140px;
-    font-size: 0.75rem;
-    text-align: end;
   }
   .field-list {
     grid-template-columns: 1fr;
