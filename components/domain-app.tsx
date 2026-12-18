@@ -244,7 +244,6 @@ export function DomainApp({
               <small>INDUSTRIAL & SYSTEMS ENGINEERING</small>
             </span>
           </Link>
-          <SiteSearch locale={locale} />
           <div className="header-actions">
             <StyleSwitcher locale={locale} theme={theme} />
             <a
@@ -308,6 +307,7 @@ export function DomainApp({
               <span>{t('Menu', 'فهرست')}</span>
             </button>
           </div>
+          <SiteSearch locale={locale} />
         </div>
         <nav
           id="primary-navigation"

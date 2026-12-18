@@ -245,22 +245,25 @@ export function StudentGuide({ locale }: { locale: Locale }) {
         <div>
           <div className="guide-kicker">
             <GraduationCap />
-            {t(
-              'Shiraz University of Technology · Class entering 2026',
-              'دانشگاه صنعتی شیراز · ویژه دانشجویان نوورود ۱۴۰۵',
-            )}
+            {t('For new students · 2026 entry', 'ویژه دانشجویان نو‌ورود ۱۴۰۵')}
           </div>
           <h1>
             <span>{t('Welcome to', 'خوش آمدید به')}</span>
             {t('Industrial & Systems Engineering', 'مهندسی صنایع و سیستم‌ها')}
           </h1>
+          <div className="guide-university">
+            {t('Shiraz University of Technology', 'دانشگاه صنعتی شیراز')}
+          </div>
+          <p className="guide-hook">{g.intro[0][locale]}</p>
           <p>
-            <strong>{g.intro[0][locale]}</strong> {g.intro[1][locale]}
+            {g.intro[1][locale]}
+            <br />
+            {g.intro[2][locale]}
           </p>
           <div className="guide-actions">
             <a href="#start">
               <ListChecks />
-              {t('First-day checklist', 'چک‌لیست اولین روز')}
+              {t('First-day checklist', 'چک لیست اولین روز')}
             </a>
             <a href="#links">
               <Link2 />

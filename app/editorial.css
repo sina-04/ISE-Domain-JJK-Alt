@@ -96,14 +96,6 @@ html {
 }
 .editorial-shell .site-search > svg {
   inset-inline-start: 12px;
-  top: calc(50% + 11px);
-}
-.site-search-label {
-  display: block;
-  margin-bottom: 6px;
-  color: var(--muted);
-  font-size: 0.75rem;
-  line-height: 16px;
 }
 .catalog-search-label {
   flex-shrink: 0;
@@ -111,6 +103,7 @@ html {
   color: var(--muted);
 }
 .editorial-shell .header-actions {
+  order: 1;
   display: flex;
   gap: 6px;
   margin: 0;
@@ -714,15 +707,16 @@ html {
 
 @media (max-width: 800px) {
   html {
-    scroll-padding-top: 150px;
+    scroll-padding-top: 76px;
   }
   .editorial-shell .site-header {
     padding: 0 24px;
   }
   .header-topline {
     flex-wrap: wrap;
-    gap: 12px;
-    padding: 16px 0;
+    gap: 8px;
+    min-height: 60px;
+    padding: 8px 0;
   }
   .editorial-shell .brand {
     order: 0;
@@ -730,6 +724,11 @@ html {
   .editorial-shell .header-actions {
     order: 1;
     margin-inline-start: auto;
+  }
+  .site-header:not(:has(.main-nav.open)) .site-search,
+  .editorial-shell .repository-link,
+  .editorial-shell .brand small {
+    display: none;
   }
   .editorial-shell .site-search {
     order: 2;
@@ -862,20 +861,10 @@ html {
     gap: 8px;
   }
   .editorial-shell .brand-symbol {
-    width: 36px;
-    height: 40px;
-    font-size: 16px;
-  }
-  .editorial-shell .brand small {
-    font-size: 0.37rem;
-    letter-spacing: 0.65px;
-    margin-top: 5px;
+    display: none;
   }
   .editorial-shell .header-actions {
     gap: 0;
-  }
-  .editorial-shell .repository-link {
-    display: none;
   }
   .editorial-shell .site-header .menu-button {
     gap: 0;
@@ -1050,15 +1039,6 @@ html {
   }
   [dir='rtl'] .industry-copy h2 {
     font-size: 1.2rem;
-  }
-}
-
-@media (max-width: 360px) {
-  .editorial-shell .brand-thin {
-    display: none;
-  }
-  .editorial-shell .brand {
-    letter-spacing: 0;
   }
 }
 

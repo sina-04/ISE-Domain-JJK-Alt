@@ -17,11 +17,6 @@
   --highlight: #f5c518;
   --on-highlight: #0b1f37;
 }
-@media (max-width: 420px) {
-  .guide section {
-    scroll-margin-top: 68px;
-  }
-}
 .guide-hero {
   display: grid;
   grid-template-columns: 1fr 32%;
@@ -34,8 +29,23 @@
   border-radius: 16px;
 }
 .guide-hero img {
-  width: 100%;
+  width: min(100%, 320px);
   margin: auto;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 3px #ffd84d55,
+    0 0 32px 5px #ffd84d38,
+    inset 0 0 30px #ffd84d1f;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .guide-hero img {
+    animation: guide-float 5s ease-in-out infinite;
+  }
+}
+@keyframes guide-float {
+  50% {
+    transform: translateY(-8px);
+  }
 }
 .guide-kicker,
 .guide-actions,
@@ -55,12 +65,30 @@
 .guide-kicker {
   font-size: 0.875rem;
   font-weight: 700;
+  background: #f5c518;
+  color: #0b1f37;
+  border-radius: 10px;
+  padding: 6px 12px;
+  width: fit-content;
+  gap: 8px;
+}
+.guide-kicker svg {
+  width: 20px;
+  height: 20px;
+}
+.guide-university {
+  font-size: clamp(1.2rem, 2vw, 1.8rem);
+  font-weight: 700;
+}
+.guide-hook {
   color: var(--highlight);
+  font-weight: 800;
+  margin-top: 16px;
 }
 .guide h1 {
   font-size: clamp(3rem, 5.6vw, 5.45rem);
   font-weight: 700;
-  margin: 24px 0 18px;
+  margin: 18px 0 8px;
   line-height: 1;
 }
 .guide h1 span {
@@ -120,8 +148,31 @@
   padding: 8px 0;
 }
 .guide section {
+  --band: var(--background);
+  background: var(--band);
+  box-shadow: 0 0 0 100vmax var(--band);
+  clip-path: inset(0 -100vmax);
   border-top: 1px solid var(--line);
   padding: clamp(32px, 4vw, 58px) 0;
+}
+.guide :is(#path, #advisor, #team, #faq) {
+  --band: var(--surface);
+}
+.guide :is(#start, #social) {
+  --band: color-mix(in srgb, var(--accent) 12%, var(--background));
+}
+[data-style='navy'][data-theme='light'] .guide :is(#start, #social) {
+  --band: #f5c518;
+  color: #0f2a4a;
+}
+[data-style='navy'][data-theme='light'] .guide #social > :is(p, small) {
+  color: #0f2a4a;
+}
+[data-style='navy'][data-theme='dark'] .guide :is(#start, #social) {
+  --band: var(--surface-raised);
+}
+[data-style='navy'][data-theme='dark'] .guide :is(#start, #social) h2 {
+  color: var(--highlight);
 }
 .guide h2 {
   font-size: clamp(2rem, 3.55vw, 3.45rem);
@@ -303,7 +354,7 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-@media (max-width: 760px) {
+@media (max-width: 800px) {
   .guide-hero,
   .guide-intro,
   .guide-advisor,
@@ -313,28 +364,52 @@
     gap: 20px;
   }
   .guide-hero {
-    position: relative;
-    padding: 22px;
+    text-align: center;
+    padding: 30px 16px 24px;
     margin-top: 14px;
-  }
-  .guide-kicker {
-    padding-inline-end: 82px;
-    min-height: 74px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
   }
   .guide-hero img {
-    position: absolute;
-    width: 78px;
-    inset-inline-end: 16px;
-    top: 18px;
+    grid-row: 1;
+    width: clamp(132px, 40vw, 205px);
+  }
+  .guide-kicker {
+    margin: auto;
+    font-size: clamp(0.74rem, 3.55vw, 0.9rem);
   }
   .guide h1 {
-    font-size: clamp(2.3rem, 9vw, 3.6rem);
-    margin-top: 12px;
+    font-size: clamp(2rem, 8vw, 3.5rem);
+    margin: 14px 0 4px;
+  }
+  [dir='rtl'] .guide h1 {
+    font-size: clamp(1.45rem, 6.6vw, 2.4rem);
+  }
+  [dir='rtl'] .guide h1 span {
+    font-size: 0.68em;
+  }
+  .guide-hero p {
+    margin-inline: auto;
+    font-size: clamp(0.84rem, 3.6vw, 1rem);
+  }
+  .guide-hero .guide-hook {
+    font-size: clamp(0.87rem, 3.8vw, 1.05rem);
+  }
+  .guide-actions {
+    justify-content: center;
+    gap: 8px;
+    margin-top: 18px;
   }
   .guide-actions a {
-    font-size: 0.83rem;
-    padding: 10px;
-    gap: 7px;
+    justify-content: center;
+    min-height: 44px;
+    font-size: clamp(0.75rem, 3.4vw, 0.9rem);
+    padding: 8px clamp(6px, 2.2vw, 16px);
+    gap: 5px;
+  }
+  .guide-actions svg {
+    width: 17px;
+    height: 17px;
   }
   .guide nav {
     justify-content: start;
@@ -364,6 +439,14 @@
   .guide-inline {
     overflow-wrap: anywhere;
     max-width: 100%;
+  }
+}
+@media (max-width: 380px) {
+  .guide-actions svg {
+    display: none;
+  }
+  .guide-hero {
+    padding-inline: 10px;
   }
 }
 @media (max-width: 520px) {

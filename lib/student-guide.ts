@@ -6,8 +6,12 @@ export const guide = {
       fa: 'هر چیزی که برای شروع لازم داری، همین‌جاست.',
     },
     {
-      en: 'Learn to see how systems work and improve them, from a production line to a hospital, a supply chain or a startup.',
-      fa: 'اینجا یاد می‌گیری «سیستم» را ببینی و بهترش کنی: از یک خط تولید تا یک بیمارستان، از زنجیره تأمین تا یک استارتاپ.',
+      en: 'Learn to see how a system works and how to improve it,',
+      fa: 'اینجا یاد می‌گیری «سیستم» را ببینی و بهترش کنی:',
+    },
+    {
+      en: 'from a production line to a hospital, a supply chain to a startup.',
+      fa: 'از یک خط تولید تا یک بیمارستان، از زنجیره تأمین تا یک استارتاپ.',
     },
   ],
   titles: [

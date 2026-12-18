@@ -88,9 +88,6 @@ export function SiteSearch({ locale }: { locale: Locale }) {
 
   return (
     <div className="site-search">
-      <label className="site-search-label" htmlFor="site-topic-search">
-        {t('Search topics', 'جست‌وجوی موضوعات')}
-      </label>
       <Search size={17} aria-hidden="true" />
       <Combobox
         items={suggestions}
@@ -111,7 +108,7 @@ export function SiteSearch({ locale }: { locale: Locale }) {
           id="site-topic-search"
           className="site-search-input"
           aria-label={t('Search topics', 'جست‌وجوی موضوعات')}
-          placeholder={t('Search topics…', 'جست‌وجوی موضوع…')}
+          placeholder={t('Search…', 'جست‌وجو…')}
           lang={resultLocale}
           dir={resultLocale === 'fa' ? 'rtl' : 'ltr'}
           showTrigger={false}

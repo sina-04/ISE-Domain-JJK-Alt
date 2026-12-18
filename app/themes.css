@@ -383,14 +383,14 @@ html {
 @media (max-width: 600px) {
   .style-trigger { gap: 5px; padding-inline: 8px; font-size: 0.75rem; }
   .style-trigger > svg:first-child { display: none; }
-  .editorial-shell .header-topline { column-gap: 8px; }
-  .editorial-shell .header-actions { flex-wrap: wrap; justify-content: flex-end; }
+  .editorial-shell .header-actions { flex-wrap: nowrap; }
 }
-@media (max-width: 420px) {
-  .editorial-shell .header-topline { display: grid; grid-template-columns: minmax(0, 1fr); }
-  .editorial-shell .header-actions { width: 100%; margin-inline-start: 0; justify-content: flex-end; }
-  .editorial-shell .site-search { width: 100%; }
-  .style-trigger { margin-inline-end: auto; }
+@media (max-width: 380px) {
+  .editorial-shell .site-header { padding-inline: 8px; }
+  .editorial-shell .brand { font-size: .92rem; }
+  .editorial-shell .site-header .menu-button svg { display: none; }
+  .editorial-shell .menu-button span { margin: 0; }
+  .style-trigger { padding-inline: 5px; gap: 3px; }
 }
 
 :root,
