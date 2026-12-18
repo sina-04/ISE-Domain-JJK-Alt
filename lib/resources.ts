@@ -139,7 +139,6 @@ export const resources: Resource[] = [
     url: 'https://bahmaniie.ir/mr-class360',
     categories: ['core'],
     pathwayIds: ['optimization'],
-    careerIds: ['industrial-engineer'],
   },
   {
     id: 'bahmani-alfa-msp-2',

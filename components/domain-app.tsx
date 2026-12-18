@@ -118,7 +118,7 @@ export function DomainApp({
     const register = () => {
       document
         .querySelectorAll(
-          '.field-entry, .next-directory, .industry-note, .course-group, .pathway-card, .career-domain-section, .tool-card, .resource-row, .wiki-row',
+          '.field-entry, .next-directory, .industry-note, .course-group, .pathway-card, .tool-card, .resource-row, .wiki-row',
         )
         .forEach((element) => {
           if (tracked.has(element) || reducedMotion.matches) return;

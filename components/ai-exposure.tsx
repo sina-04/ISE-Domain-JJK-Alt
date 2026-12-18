@@ -23,34 +23,6 @@ function scoreText(score: number, locale: Locale) {
   );
 }
 
-export function AIExposureBadge({
-  exposure,
-  locale,
-}: {
-  exposure?: AIExposure;
-  locale: Locale;
-}) {
-  const t = (en: string, fa: string) => (locale === 'fa' ? fa : en);
-  if (!exposure)
-    return (
-      <span className="ai-exposure-badge">
-        {t('AI exposure: not rated', 'مواجهه با AI: ارزیابی نشده')}
-      </span>
-    );
-  return (
-    <span
-      className="ai-exposure-badge"
-      title={`${t('AI Exposure', 'میزان مواجهه با هوش مصنوعی')}: ${scoreText(exposure.score, locale)}/${scoreText(10, locale)}`}
-    >
-      <BrainCircuit size={13} aria-hidden="true" />
-      {t('AI Exposure', 'مواجهه با AI')}{' '}
-      <b>
-        {scoreText(exposure.score, locale)}/{scoreText(10, locale)}
-      </b>
-    </span>
-  );
-}
-
 export function AIExposurePanel({
   exposure,
   locale,

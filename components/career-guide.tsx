@@ -30,7 +30,7 @@ import {
 } from '@/lib/catalog';
 import type { Locale } from '@/lib/domain-config';
 import { resourcesForCareer } from '@/lib/resources';
-import { AIExposureBadge, AIExposurePanel } from '@/components/ai-exposure';
+import { AIExposurePanel } from '@/components/ai-exposure';
 
 function formatNumber(value: number, locale: Locale, minimumIntegerDigits = 1) {
   return new Intl.NumberFormat(locale === 'fa' ? 'fa-IR' : 'en-US', {
@@ -74,80 +74,6 @@ function CareerTreeRole({
         </small>
       </span>
     </>
-  );
-}
-
-function CareerCard({
-  career,
-  locale,
-  number,
-  onOpen,
-}: {
-  career: CareerProfile;
-  locale: Locale;
-  number: string;
-  onOpen: (career: CareerProfile) => void;
-}) {
-  const t = (en: string, fa: string) => (locale === 'fa' ? fa : en);
-  const content = (
-    <>
-      <span className="career-card-number">{number}</span>
-      <span className="career-card-icon" aria-hidden="true">
-        <BriefcaseBusiness size={20} />
-      </span>
-      <span className="career-card-copy">
-        {career.abbreviation && (
-          <span className="career-card-kicker">{career.abbreviation}</span>
-        )}
-        <span className="career-card-title-row">
-          <strong>{career.name[locale]}</strong>
-          <AIExposureBadge exposure={career.aiExposure} locale={locale} />
-        </span>
-        <span>{career.summary[locale]}</span>
-      </span>
-      <span className="career-card-skills">
-        {career.skills[locale].slice(0, 2).join(' · ')}
-      </span>
-      <span
-        className={`card-resource-badge career-resource-badge ${resourcesForCareer(career.id).length ? 'has-resources' : ''}`}
-      >
-        <BookOpen size={13} aria-hidden="true" />
-        {t('Resources', 'منابع')}
-        {resourcesForCareer(career.id).length > 0 && (
-          <small>
-            {formatNumber(resourcesForCareer(career.id).length, locale)}
-          </small>
-        )}
-      </span>
-      <ArrowUpRight
-        className="career-card-arrow"
-        size={18}
-        aria-hidden="true"
-      />
-    </>
-  );
-
-  if (career.id === 'data-science') {
-    return (
-      <Link
-        className="career-card"
-        href={`/${locale}/data-science`}
-        aria-label={`${t('Open the Data Science experience', 'باز کردن تجربه علم داده')}`}
-      >
-        {content}
-      </Link>
-    );
-  }
-
-  return (
-    <button
-      type="button"
-      className="career-card"
-      onClick={() => onOpen(career)}
-      aria-label={`${t('Open career guide for', 'باز کردن راهنمای شغلی')} ${career.name[locale]}`}
-    >
-      {content}
-    </button>
   );
 }
 
@@ -239,8 +165,11 @@ export function CareerGuide({
                             (item) => item.id === domainId,
                           )!;
                           return (
-                            <li key={domain.id}>
-                              <a href={`#career-domain-${domain.id}`}>
+                            <li
+                              key={domain.id}
+                              id={`career-domain-${domain.id}`}
+                            >
+                              <h3 className="career-tree-domain-heading">
                                 <span>
                                   {formatPath(
                                     [trackIndex + 1, domainIndex + 1],
@@ -248,7 +177,7 @@ export function CareerGuide({
                                   )}
                                 </span>
                                 <strong>{domain.name[locale]}</strong>
-                              </a>
+                              </h3>
                               <ul>
                                 {domain.careerIds.map((id) => {
                                   const career = careerById[id];
@@ -292,68 +221,6 @@ export function CareerGuide({
           </ol>
         </nav>
       </section>
-
-      <div className="career-track-list">
-        {careerTracks.map((track, trackIndex) => (
-          <section className="career-track-section" key={track.id}>
-            <div className="career-track-heading">
-              <span>{formatNumber(trackIndex + 1, locale, 2)}</span>
-              <div>
-                <p className="overline">
-                  {t('ISE CAREER BRANCH', 'شاخه مسیرهای مهندسی صنایع')}
-                </p>
-                <h2>{track.name[locale]}</h2>
-              </div>
-            </div>
-            <div className="career-domain-list">
-              {track.domainIds.map((domainId, domainIndex) => {
-                const domain = careerDomains.find(
-                  (item) => item.id === domainId,
-                )!;
-                return (
-                  <section
-                    className="career-domain-section"
-                    id={`career-domain-${domain.id}`}
-                    key={domain.id}
-                  >
-                    <div className="career-domain-heading">
-                      <span>
-                        {formatPath([trackIndex + 1, domainIndex + 1], locale)}
-                      </span>
-                      <div>
-                        <p className="overline">
-                          {t('PROFESSIONAL DOMAIN', 'حوزه حرفه‌ای')}
-                        </p>
-                        <h3>{domain.name[locale]}</h3>
-                      </div>
-                      <small>
-                        {new Intl.NumberFormat(
-                          locale === 'fa' ? 'fa-IR' : 'en-US',
-                        ).format(domain.careerIds.length)}{' '}
-                        {t('paths', 'مسیر')}
-                      </small>
-                    </div>
-                    <div className="career-card-grid">
-                      {domain.careerIds.map((id, careerIndex) => (
-                        <CareerCard
-                          key={id}
-                          career={careerById[id]}
-                          locale={locale}
-                          number={formatPath(
-                            [trackIndex + 1, domainIndex + 1, careerIndex + 1],
-                            locale,
-                          )}
-                          onOpen={onOpen}
-                        />
-                      ))}
-                    </div>
-                  </section>
-                );
-              })}
-            </div>
-          </section>
-        ))}
-      </div>
 
       <CareerDialog
         career={selectedCareer}

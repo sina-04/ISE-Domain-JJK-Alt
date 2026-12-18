@@ -31,7 +31,6 @@
       "trackId": "traditional",
       "name": { "en": "Analytics Domain", "fa": "حوزه تحلیل" },
       "careerIds": [
-        "industrial-engineer",
         "feasibility-study-consultation",
         "capital-market-analyst",
         "hr-specialist"
@@ -2448,89 +2447,6 @@
           "fa": "مطالعه راهنمای شغلی جاب‌ویژن"
         },
         "url": "https://jobvision.ir/career-guide/hr-specialist"
-      }
-    },
-    {
-      "id": "industrial-engineer",
-      "domainId": "analytics",
-      "supplemental": false,
-      "name": { "en": "Industrial Engineering", "fa": "مهندسی صنایع" },
-      "abbreviation": "IE",
-      "summary": {
-        "en": "Improve integrated systems of people, materials, information, equipment, and energy across products and services.",
-        "fa": "سیستم‌های یکپارچه انسان، مواد، اطلاعات، تجهیزات و انرژی را در تولید و خدمات بهبود می‌دهد."
-      },
-      "iseFit": {
-        "en": "This is the broad professional identity behind the specialized paths on this page.",
-        "fa": "این هویت حرفه‌ای گسترده، پشت مسیرهای تخصصی همین صفحه قرار دارد."
-      },
-      "dayInLife": {
-        "en": "Observe a process, collect data, identify waste or variation, model alternatives, coordinate a change, and verify the result.",
-        "fa": "فرایند را مشاهده می‌کند، داده گرد می‌آورد، اتلاف یا تغییرپذیری را می‌یابد، گزینه‌ها را مدل، تغییر را هماهنگ و نتیجه را تأیید می‌کند."
-      },
-      "responsibilities": {
-        "en": [
-          "Analyze and redesign systems",
-          "Improve productivity, quality, and safety",
-          "Support planning and evidence-based decisions"
-        ],
-        "fa": [
-          "تحلیل و بازطراحی سیستم‌ها",
-          "بهبود بهره‌وری، کیفیت و ایمنی",
-          "پشتیبانی از برنامه‌ریزی و تصمیم مبتنی بر شواهد"
-        ]
-      },
-      "skills": {
-        "en": [
-          "Systems and process analysis",
-          "Statistics and optimization",
-          "Communication and change implementation"
-        ],
-        "fa": [
-          "تحلیل سیستم و فرایند",
-          "آمار و بهینه‌سازی",
-          "ارتباطات و اجرای تغییر"
-        ]
-      },
-      "tools": ["Excel", "Simulation", "Optimization tools", "Process mapping"],
-      "entrySteps": {
-        "en": [
-          "Build a balanced foundation across ISE subjects",
-          "Complete a measurable improvement project",
-          "Choose an entry function aligned with your strengths"
-        ],
-        "fa": [
-          "پایه متوازن در درس‌های صنایع بسازید",
-          "یک پروژه بهبود قابل‌اندازه‌گیری انجام دهید",
-          "یک واحد ورودی همسو با توانایی خود انتخاب کنید"
-        ]
-      },
-      "progression": {
-        "en": [
-          "Industrial-engineering intern",
-          "Industrial engineer or specialist",
-          "Senior engineer, consultant, or manager"
-        ],
-        "fa": [
-          "کارآموز مهندسی صنایع",
-          "مهندس صنایع یا کارشناس تخصصی",
-          "مهندس ارشد، مشاور یا مدیر"
-        ]
-      },
-      "relatedRoles": {
-        "en": [
-          "Process engineer",
-          "Operations analyst",
-          "Continuous-improvement specialist"
-        ],
-        "fa": ["مهندس فرایند", "تحلیلگر عملیات", "کارشناس بهبود مستمر"]
-      },
-      "source": {
-        "label": {
-          "en": "Read the JobVision career guide",
-          "fa": "مطالعه راهنمای شغلی جاب‌ویژن"
-        },
-        "url": "https://jobvision.ir/career-guide/industrial"
       }
     }
   ]

@@ -230,13 +230,5 @@
     "sourceScore": 7,
     "globalRank": 70,
     "estimated": false
-  },
-  {
-    "careerId": "industrial-engineer",
-    "score": 7,
-    "occupation": "Industrial engineers",
-    "sourceScore": 7,
-    "globalRank": 78,
-    "estimated": false
   }
 ]

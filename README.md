@@ -6,7 +6,7 @@
 
 A bilingual, responsive field guide to Industrial and Systems Engineering, with the supplied Jujutsu Kaisen artwork. Built on React 19 / TypeScript / vinext / Tailwind / Sites.
 
-The overview uses a subject directory, catalog-derived course counts, and editorial links to graduate pathways, careers, tools, and reading. `DESIGN.md` records the visual system and design decisions. `app/editorial.css` defines the supplied purple palette; `app/domain-trees.css` styles the Mathematics hierarchy, filled career-domain boxes, the complete career overview tree, and restored motion details.
+The overview welcomes new students in English and Persian. Courses uses a subject directory, catalog-derived course counts, and editorial links to graduate pathways, careers, tools, and reading. `DESIGN.md` records the visual system and design decisions. `app/editorial.css` defines the supplied purple palette; `app/domain-trees.css` styles the Mathematics hierarchy, filled career-domain boxes, the complete career overview tree, and restored motion details.
 
 ## Run
 
@@ -18,7 +18,7 @@ The overview uses a subject directory, catalog-derived course counts, and editor
 
 ## Routes and preferences
 
-`/en` and `/fa` contain the overview. Each locale has `/chart`, `/majors`, `/careers`, `/tools`, `/resources`, `/wikipedia`, and `/data-science` routes. The root route restores the previous language, defaulting to English. Dark mode is the initial theme; preferences are saved in browser local storage.
+`/en` and `/fa` contain the overview. Each locale has `/courses`, `/chart`, `/majors`, `/careers`, `/tools`, `/resources`, `/wikipedia`, and `/data-science` routes. The root route restores the previous language, defaulting to English. Navy + Gold in light mode is the initial theme; preferences are saved in browser local storage.
 
 Subject links open the curriculum directly. The site has no intro sequence or audio playback. Theme changes expand from their toggle and offscreen sections fade in once. Japanese industry principles advance only with the previous/next controls.
 
@@ -35,7 +35,7 @@ Module links use native document navigation through `components/site-link.tsx`. 
 - Missing elective credits, prerequisite relationships and source references are enriched from the supplied 1403 PDF. The elective pool's sum is distinct from the 22-credit graduation requirement.
 - Bilingual introductions are editorial summaries. Workbook degree groupings and PDF syllabus details remain distinct.
 - `lib/data/courses.json`, `pathways.json`, and `tools.json` are the published typed catalog. Source records retain sheet/range or PDF page references. The deployed site includes a byte-for-byte copy of the PDF. The project workbook is available in the repository.
-- `lib/data/careers.json` contains the bilingual Traditional/Modern ISE career hierarchy: 10 domains and 31 career guides. Industrial/Manufacturing contains Maintenance and Repair and Production Planning. The new maintenance guide links to the related O*NET occupation; it has no invented AI-exposure rating. The supplied JobVision links remain intact.
+- `lib/data/careers.json` contains the bilingual Traditional/Modern ISE career hierarchy: 10 domains and 30 career guides available directly from the tree. Industrial/Manufacturing contains Maintenance and Repair and Production Planning. The new maintenance guide links to the related O*NET occupation; it has no invented AI-exposure rating. The supplied JobVision links remain intact.
 - `lib/data/math-foundations.json` maps all 14 Mathematics courses into Foundations, Statistics, Optimization, and Machine Learning Foundations without changing course or credit totals.
 - `scripts/course-content.tsv`, `pathway-content.json`, and `tool-content.tsv` hold editable descriptions and mappings. Run `scripts/import-catalog.py` with Python containing openpyxl and pypdf, then `scripts/enrich-catalog.py` (requires internet access) to rebuild JSON. Keep the project workbook and source PDF in the project root when rebuilding.
 - The enrichment script verifies Wikipedia article existence, follows redirects, excludes disambiguation pages, and validates Persian language links. Missing Persian articles are displayed honestly. Links are related-topic articles, not university course pages.
