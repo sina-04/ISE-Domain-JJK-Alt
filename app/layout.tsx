@@ -4,6 +4,7 @@ import './globals.css';
 import './editorial.css';
 import './domain-trees.css';
 import './themes.css';
+import './student-guide.css';
 import './curriculum-timeline.css';
 import { appearanceBootstrap } from '@/lib/style-preferences';
 const display = Barlow_Condensed({

@@ -13,6 +13,7 @@ import {
 import { flushSync } from 'react-dom';
 import { ArrowUp, Globe2, Menu, Moon, Sun, X } from 'lucide-react';
 import Link from '@/components/site-link';
+import { StudentGuide } from '@/components/student-guide';
 import { DomainOverview } from '@/components/domain-overview';
 import { Explorer } from '@/components/explorer';
 import { DataSciencePage } from '@/components/data-science-page';
@@ -24,6 +25,7 @@ import { StyleSwitcher } from '@/components/style-switcher';
 
 const navigation = [
   ['home', 'Overview', 'نمای کلی'],
+  ['courses', 'Courses', 'درس‌ها'],
   ['chart', 'Curriculum', 'برنامه درسی'],
   ['majors', 'Graduate pathways', 'گرایش‌های ارشد'],
   ['careers', 'Careers', 'مسیرهای شغلی'],
@@ -62,7 +64,7 @@ export function DomainApp({
   const fa = locale === 'fa';
   const t = (en: string, per: string) => (fa ? per : en);
   const href = (id: string) => `/${locale}${id === 'home' ? '' : `/${id}`}`;
-  const theme = useSyncExternalStore(subscribeTheme, readTheme, () => 'dark');
+  const theme = useSyncExternalStore(subscribeTheme, readTheme, () => 'light');
   const [activeSection, setActiveSection] = useState(section);
   const [menu, setMenu] = useState(false);
   const themeTransition = useRef(false);
@@ -330,6 +332,8 @@ export function DomainApp({
       </header>
       <main id="main" className="main-content" tabIndex={-1}>
         {activeSection === 'home' ? (
+          <StudentGuide locale={locale} />
+        ) : activeSection === 'courses' ? (
           <DomainOverview locale={locale} />
         ) : activeSection === 'data-science' ? (
           <DataSciencePage locale={locale} />

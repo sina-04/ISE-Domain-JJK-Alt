@@ -1,5 +1,12 @@
 export const styleOptions = [
   {
+    id: 'navy',
+    name: { en: 'Navy + Gold', fa: 'سرمه‌ای و طلایی' },
+    description: { en: 'University navy and gold', fa: 'سرمه‌ای و طلایی دانشگاه' },
+    dark: ['#0b1f37', '#0f2a4a', '#f5c518'],
+    light: ['#fffbea', '#0f2a4a', '#f5c518'],
+  },
+  {
     id: 'graphite',
     name: { en: 'Graphite + Amber', fa: 'گرافیت و کهربا' },
     description: { en: 'Crisp surfaces, warm emphasis', fa: 'سطوح دقیق، تأکید گرم' },
@@ -30,7 +37,7 @@ export const styleOptions = [
 ] as const;
 
 export type SiteStyle = (typeof styleOptions)[number]['id'];
-export const defaultStyle: SiteStyle = 'graphite';
+export const defaultStyle: SiteStyle = 'navy';
 export const styleIds = styleOptions.map(({ id }) => id);
 
 export function isSiteStyle(value: unknown): value is SiteStyle {
@@ -59,4 +66,4 @@ export function applyStyle(value: string) {
 }
 
 // Run before paint, including full document navigation and language changes.
-export const appearanceBootstrap = `(()=>{const root=document.documentElement;const fa=/(?:^|\\/)fa(?:\\/|$)/.test(location.pathname);root.lang=fa?'fa':'en';root.dir=fa?'rtl':'ltr';let style='${defaultStyle}',theme='dark';try{style=localStorage.getItem('ise-style')||style;theme=localStorage.getItem('ise-theme')||theme}catch{}root.dataset.style=${JSON.stringify(styleIds)}.includes(style)?style:'${defaultStyle}';root.dataset.theme=theme==='light'?'light':'dark'})();`;
+export const appearanceBootstrap = `(()=>{const root=document.documentElement;const fa=/(?:^|\\/)fa(?:\\/|$)/.test(location.pathname);root.lang=fa?'fa':'en';root.dir=fa?'rtl':'ltr';let style='${defaultStyle}',theme='light';try{style=localStorage.getItem('ise-style')||style;theme=localStorage.getItem('ise-theme')||theme}catch{}root.dataset.style=${JSON.stringify(styleIds)}.includes(style)?style:'${defaultStyle}';root.dataset.theme=theme==='dark'?'dark':'light'})();`;

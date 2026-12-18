@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="student-m-title student-m-desc">
+  <title id="student-m-title">College student with a backpack</title>
+  <desc id="student-m-desc">A student with dark curls and round glasses smiles to the right, one hand on the strap of his backpack.</desc>
+  <defs>
+    <clipPath id="student-m-frame"><circle cx="128" cy="128" r="120"/></clipPath>
+  </defs>
+  <g stroke="#252b29" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g clip-path="url(#student-m-frame)">
+      <circle cx="128" cy="128" r="120" fill="#e1f6ee"/>
+      <g id="student-m-backpack">
+        <path fill="#579f9e" d="M17 240C11 191 20 149 53 147Q81 144 95 183L102 249Z"/>
+        <path d="M21 179Q47 141 69 168M27 187Q32 176 40 174" stroke-width="2.5"/>
+      </g>
+      <g id="student-m-hoodie">
+        <path fill="#519ddd" d="M27 251C34 209 38 183 80 165L143 150C176 162 215 160 219 201L232 261Z"/>
+        <path fill="#a2dbce" d="M161 145Q185 141 187 159L153 202 70 171C49 156 49 132 72 133Z"/>
+        <path fill="#fffefa" d="M97 105 93 147 85 155Q104 182 151 190L162 159 149 150 151 123Z"/>
+        <path fill="#252b29" d="M113 119 150 124 148 150Q130 144 113 119Z"/>
+        <path fill="#519ddd" d="M49 159C41 142 58 125 79 135Q120 148 150 193 166 171 181 163L191 166 155 211Q137 193 111 188C87 183 60 181 49 159Z"/>
+        <path d="M62 149Q83 151 105 169M137 198 139 234M164 201 165 228M193 204 199 224"/>
+        <path d="M139 227v7m26-13v7" stroke-width="6"/>
+      </g>
+      <g id="student-m-head">
+        <path fill="#fffefa" d="M85 61Q102 27 151 48C177 56 180 80 181 102L188 116 175 119C175 139 164 149 145 146Q122 142 111 123L90 119Z"/>
+        <path fill="#252b29" d="M94 133Q80 136 77 124 62 126 62 111 51 108 56 95 44 85 54 74 47 62 60 55 56 39 75 37 78 22 96 27 104 15 119 23 132 12 145 25 162 20 166 34 184 35 180 52 192 64 175 73L171 61Q159 74 147 62 132 78 122 67 120 83 105 80L101 107 92 109Z"/>
+        <path stroke="#fffefa" stroke-width="2.5" d="M68 65q-2-7 5-9m14-11q1-8 9-7m12 13q1-8 8-8m18-9q6-3 10 3m9 12q5-4 9 2M77 88q-5-7 1-12m12-8q0-6 7-7m-28 45q-4-1-3-7"/>
+        <path fill="#fffefa" d="M100 103C85 84 70 108 88 119Q94 123 101 118"/>
+        <path d="M87 106q6-3 8 5m28-27q8-5 15-2m24-3 10-1m-21 50q8 4 14-2" stroke-width="3"/>
+        <path d="M99 100 113 99M148 97Q153 93 158 97"/>
+        <circle cx="130" cy="100" r="17.5"/>
+        <ellipse cx="172" cy="96" rx="14" ry="16"/>
+        <path d="M135 98v4m36-9v4" stroke-width="5.5"/>
+      </g>
+      <g id="student-m-strap">
+        <path fill="#f5d57e" d="M50 161Q62 150 74 157C97 172 104 219 104 253L81 249Q79 179 50 161Z"/>
+        <path fill="#fffefa" d="M55 218 63 198C60 185 63 176 69 177L74 184Q76 175 83 176L101 181Q109 184 104 192 108 198 101 202 103 209 95 212 92 218 81 219L76 230Z"/>
+        <path d="M104 192 86 187m15 15-17-5m11 15-13-5" stroke-width="3"/>
+        <path fill="#a2dbce" d="M43 235 55 210 83 224 76 244Z"/>
+      </g>
+    </g>
+    <circle cx="128" cy="128" r="120"/>
+  </g>
+</svg>

@@ -3,6 +3,7 @@ import { DomainApp } from '@/components/domain-app';
 
 const locales = ['en', 'fa'] as const;
 const sections = [
+  'courses',
   'chart',
   'majors',
   'careers',

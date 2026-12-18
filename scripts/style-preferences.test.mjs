@@ -24,18 +24,18 @@ function bootstrap(values = {}, pathname = '/ISE-Domain-JJK-Alt/en', blocked = f
   return root;
 }
 
-test('defaults and invalid preferences resolve before paint', () => {
+await test('defaults and invalid preferences resolve before paint', () => {
   for (const values of [{}, { 'ise-style': 'purple', 'ise-theme': 'invalid' }]) {
     const root = bootstrap(values);
     assert.equal(root.dataset.style, defaultStyle);
-    assert.equal(root.dataset.theme, 'dark');
+    assert.equal(root.dataset.theme, 'light');
   }
   assert.equal(bootstrap({}, undefined, true).dataset.style, defaultStyle);
   assert.equal(isSiteStyle('constructor'), false);
   assert.equal(isSiteStyle(null), false);
 });
 
-test('all eight appearances initialize independently in both locales', () => {
+await test('all ten appearances initialize independently in both locales', () => {
   for (const { id } of styleOptions) {
     assert.equal(isSiteStyle(id), true);
     for (const mode of ['light', 'dark']) {
@@ -65,7 +65,7 @@ function contrast(a, b) {
   return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
 }
 
-test('all palettes keep text, status colors, buttons and focus readable', async () => {
+await test('all palettes keep text, status colors, buttons and focus readable', async () => {
   const css = await readFile(new URL('../app/themes.css', import.meta.url), 'utf8');
   let palettes = 0;
   for (const [, selector, body] of css.matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
@@ -84,5 +84,5 @@ test('all palettes keep text, status colors, buttons and focus readable', async 
       assert.ok(contrast(values['control-border'], values[surface]) >= 3, `${selector}: control on ${surface}`);
     }
   }
-  assert.equal(palettes, 8);
+  assert.equal(palettes, 10);
 });

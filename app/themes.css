@@ -1,5 +1,3 @@
-/* Four independent palettes; graphite/dark is also the no-JavaScript default. */
-:root,
 :root[data-style="graphite"]:not([data-theme="light"]) {
   --background: #15181b;
   --surface: #20262b;
@@ -393,4 +391,57 @@ html {
   .editorial-shell .header-actions { width: 100%; margin-inline-start: 0; justify-content: flex-end; }
   .editorial-shell .site-search { width: 100%; }
   .style-trigger { margin-inline-end: auto; }
+}
+
+:root,
+:root[data-style="navy"][data-theme="light"] {
+  --background: #fffbea;
+  --surface: #ffffff;
+  --surface-raised: #f5efd7;
+  --foreground: #1b2636;
+  --muted: #526378;
+  --line: #e8e1c4;
+  --accent: #0f2a4a;
+  --accent-strong: #173d66;
+  --button-ink: #ffffff;
+  --editorial-accent: #173d66;
+  color-scheme: light;
+  --control-border: #65758a;
+  --success: #216143;
+  --warning: #835307;
+  --destructive: #a9342e;
+  --info: #173d66;
+  --shadow-color: #0f2a4a24;
+  --category-math: #98462f;
+  --category-programming: #2d6d4c;
+  --category-management: #2e647e;
+  --category-finance: #805818;
+  --category-other: #54636b;
+  --category-product: #786032;
+}
+
+:root[data-style="navy"][data-theme="dark"] {
+  --background: #0b1f37;
+  --surface: #0f2a4a;
+  --surface-raised: #173d66;
+  --foreground: #fffbea;
+  --muted: #cfdbe8;
+  --line: #35577a;
+  --accent: #f5c518;
+  --accent-strong: #ffd84d;
+  --button-ink: #0b1f37;
+  --editorial-accent: #f5c518;
+  color-scheme: dark;
+  --control-border: #98b6d2;
+  --success: #9ed4b0;
+  --warning: #e8c681;
+  --destructive: #ffad9b;
+  --info: #9fcbe5;
+  --shadow-color: #00000055;
+  --category-math: #edb0a4;
+  --category-programming: #9ecab3;
+  --category-management: #99c3df;
+  --category-finance: #dfc183;
+  --category-other: #bac6cd;
+  --category-product: #d1b992;
 }

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="student-f-title student-f-desc">
+  <title id="student-f-title">College student in a hijab</title>
+  <desc id="student-f-desc">A student in a teal headscarf looks to the left with a smile, holding a yellow notebook against her blue coat.</desc>
+  <defs>
+    <clipPath id="student-f-frame"><circle cx="128" cy="128" r="120"/></clipPath>
+  </defs>
+  <g stroke="#252b29" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g clip-path="url(#student-f-frame)">
+      <circle cx="128" cy="128" r="120" fill="#fff2d6"/>
+      <g id="student-f-coat">
+        <path fill="#519ddd" d="M23 244Q28 172 77 157L165 139C225 154 229 182 242 245L165 262Z"/>
+        <path d="M199 198Q208 206 209 220M110 204 119 255"/>
+      </g>
+      <g id="student-f-scarf">
+        <path fill="#579f9e" d="M64 161C76 127 51 77 90 43 114 18 153 18 174 39 204 66 179 107 203 139Q213 154 216 181C176 179 136 206 110 221Q94 195 64 161Z"/>
+        <path fill="#a2dbce" d="M73 135Q81 166 149 194L112 214Q103 183 61 165Z"/>
+        <path fill="#252b29" d="M72 97C69 60 95 41 117 44Q160 46 170 105L102 152Z"/>
+        <path fill="#fffefa" d="M82 82C88 74 102 73 117 56Q127 83 157 93L161 117C151 135 131 151 109 151Q84 149 82 119L75 115Q83 106 82 82Z"/>
+        <path d="M85 88q6-5 13-1m22-2q8-5 17 2M95 128q8 7 18 0" stroke-width="3"/>
+        <path d="M92 100v4m35-4v4" stroke-width="5.5"/>
+        <path d="m90 99-3-2m40 2-4-2" stroke-width="2.6"/>
+        <path fill="#579f9e" d="M118 47C147 50 179 75 172 113 165 150 112 177 97 195L79 178Q80 163 106 151C133 139 151 118 150 99 133 86 122 68 118 47Z"/>
+        <path fill="#a2dbce" d="M83 146C105 169 161 164 185 121Q172 169 125 185L93 188Q79 175 83 146Z"/>
+        <path fill="#579f9e" d="M63 150C83 175 113 193 160 173Q183 163 193 151C181 188 130 190 96 222 94 197 80 189 53 179Z"/>
+        <path d="M117 37Q153 30 173 64M179 76Q184 86 182 100M76 175Q91 189 115 189" stroke-width="2.6"/>
+        <circle cx="161" cy="124" r="5.5" fill="#f5d57e"/>
+      </g>
+      <g id="student-f-notebook" transform="rotate(-16 98 217)">
+        <rect x="41" y="170" width="97" height="119" rx="6" fill="#f5d57e"/>
+        <path fill="#fffefa" d="M47 170H135L130 181H47Q37 176 47 170Z"/>
+        <path d="M57 181V260M122 181V265"/>
+        <path fill="#fffefa" d="M72 194H109V213H72Z"/>
+        <path d="M80 203H101" stroke-width="2.5"/>
+      </g>
+      <g id="student-f-hand">
+        <path fill="#fffefa" d="M178 235 154 219 147 202Q143 196 139 203L140 214 121 209C114 208 112 215 117 219Q110 224 117 229 113 236 126 239L147 246 162 253Z"/>
+        <path d="m117 219 17 5m-17 5 15 5" stroke-width="3"/>
+        <path fill="#a2dbce" d="M147 248 166 221 188 235 175 260Z"/>
+      </g>
+    </g>
+    <circle cx="128" cy="128" r="120"/>
+  </g>
+</svg>

@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" fill="#FBC429" fill-rule="evenodd">
+<title>SUTech • Scientific Association of Industrial Engineering</title>
+<desc>Shiraz University of Technology. Gold gear lettering with Persian and English inscriptions on transparent ground.</desc>
+<circle id="sut-ring" cx="324.67" cy="319.52" r="285" fill="none" stroke="#FBC429" stroke-width="16.3"/>
+<g id="sut-emblem">
+<path id="sut-left-gear" d="M109.3 272.9 132.9 249.3 142.6 259H268.3V292.6H175.1V308.4H276.8V258.3H310.1V341.9H175.1V351.2H246.4V384.8Q231.6 396.2 212.7 400.2V416.5H179.1V401.6Q165.6 399.3 153.7 393.1L140.5 406.3 116.9 382.7 129 370.6Q121.7 359.8 118.3 347.2H100.6V313.8H115.5Q116.7 300.1 123.1 286.7Z"/>
+<path id="sut-lower-block" d="M253.7 351.2H310.1V384.8H253.7Z"/>
+<path id="sut-right-gear" d="M318.4 258.3H352.7V350.1H359.1V305.3H392.6V350.1H399.7V305.3H433.2V350.1H476.9V292.8H399.7V258.3Q418.2 242.8 441.9 239.6V225.1H475.4V240.9Q486.7 243.1 496.9 248.5L506.8 238.5 530.4 262.1 522 270.5Q529 280.1 533.2 292.4H548.9V325.9H537.6Q536.6 345.2 527.5 362L533.9 368.4 510.3 392 502.6 384.3H318.4Z"/>
+<path id="sut-upper-block" d="M359.1 258.3H392.6V293.2H359.1Z"/>
+</g>
+<g id="sut-university-fa" transform="translate(0 231)" >
+  <path d="M150.7 0H156.6V11.7Q156.6 17.7 150.7 17.7Z M151.5 -5.9H155.9V-1.1H151.5Z"/>
+  <path d="M157.9 14V.8Q157.9 -5.1 163.8 -5.1V14Z"/>
+  <path d="M165.4 0H171.3V8H173V0H178.9V8H180.9V0H186.8V8H188.4V0H194.3V8H196V0H201.9V8Q201.9 14 196 14H193Q191.8 14 191.3 13Q190.9 14 189.4 14H185.7Q184.3 14 183.9 13Q183.4 14 182 14H177.9Q176.5 14 176 13Q175.4 14 173.9 14H171Q170.3 17.7 165.4 17.7Z M172.6 15.6H179.8V18.8H172.6Z M188 -1.1V-4.1H195V-1.1Z M190 -5V-8H193.1V-5Z"/>
+  <path d="M220.5 0V6H209.2V8H222V0H230Q236 0 236 6V8H237.8V0H243.7V8H249V6H245.2V0H259V6H255V8H260.5V0H266.4V8H268V0H283.8Q289.8 0 289.8 6V8Q289.8 14 283.8 14H265.5Q263.9 14 263.4 13Q262.9 14 261.4 14H242.5Q241.1 14 240.6 13Q240 14 238.6 14H230.1V6H228V8Q228 14 222 14H209.2Q203.2 14 203.2 8V6Q203.2 0 209.2 0Z M274 6V8H283.8V6Z M237 -1.1V-4.7H244.2V-1.1Z M261.1 -1.1V-5.9H265.7V-1.1Z"/>
+  <path d="M291.1 0H299Q304.9 0 304.9 6V8Q304.9 14 299 14H297Q291.1 14 291.1 8Z M296.3 6V8H299.6V6Z"/>
+  <path d="M312 -3.4V8H332.5V6H313.8V0L321.5 -7.3Q324.6 -4.2 322.5 0H332.5Q338.5 0 338.5 6V8H340V0H345.9V8H347.7V0H353.6V8H355.5V0H361.4V8H363V0H368.9V8Q368.9 14 363 14H360Q358.6 14 358.3 13Q357.8 14 356.5 14H352.5Q351.2 14 350.7 13Q350.2 14 348.9 14H345Q343.5 14 343 13Q342.5 14 341 14H337.4Q336 14 335.6 13Q335 14 333.6 14H312Q306.1 14 306.1 8V2.5Q306.1 -3.4 312 -3.4Z M313.1 -5 318.5 -10.3 320.5 -8.3 315.1 -3Z M347 -1.1V-4.1H354V-1.1Z M349 -5V-8H352.1V-5Z M363.8 -1.1V-5.9H368.1V-1.1Z"/>
+  <path d="M370.2 14V.8Q370.2 -5.1 376.1 -5.1V14Z M377.7 0H385.4Q391.5 0 391.5 6V8Q391.5 14 385.4 14H377.7V8H385.5V6H377.7Z"/>
+</g>
+<g id="sut-association-fa" transform="translate(0 400.7)" >
+  <path d="M246.3 0H257.9V4.9H254.3V6.4H259.1V0H264V6.4Q264 11.3 259.1 11.3H248.9V12.8H257.9V17.7H248.9Q244 17.7 244 12.8V11.3Q244 6.4 248.9 6.4H249.5V4.9H246.3Z M259 12.5H264.7V15.2H259Z"/>
+  <path d="M270.3 -3V6.4H272V0H276.9V6.4H278.2V0H291.3Q296.2 0 296.2 4.9V6.4Q296.2 11.3 291.3 11.3H276Q274.8 11.3 274.4 10.5Q274 11.3 272.8 11.3H270.3Q265.4 11.3 265.4 6.4V1.9Q265.4 -3 270.3 -3Z M283.1 4.9V6.4H291.3V4.9Z M272.7 -1V-5H276.2V-1Z"/>
+  <path d="M311.90000000000003 0V4.9H302.5V6.4H313.40000000000003V0H320.0Q324.90000000000003 0 324.90000000000003 4.9V6.4H326.4V0H331.3V6.4H332.9V0H337.8V6.4H339.2V0H344.1V6.4Q344.1 11.3 339.2 11.3H336.9Q335.7 11.3 335.3 10.5Q334.9 11.3 333.7 11.3H330.4Q329.2 11.3 328.8 10.5Q328.4 11.3 327.2 11.3H320.0V4.9H318.3V6.4Q318.3 11.3 313.40000000000003 11.3H302.5Q297.6 11.3 297.6 6.4V4.9Q297.6 0 302.5 0Z"/>
+  <path d="M346 0H352.3Q357.2 0 357.2 4.9V6.4H358.7V0H363.6V6.4H365V0H371.3Q376.2 0 376.2 4.9V6.4H377.8V0H384.1Q389 0 389 4.9V6.4Q389 11.3 384.1 11.3H376.2V17.8H369.9Q365 17.8 365 12.9V11.3H362.8Q361.6 11.3 361.2 10.5Q360.8 11.3 359.6 11.3H357Q355.8 11.3 355.4 10.5Q355 11.3 353.8 11.3H346V6.4H352.3V4.9H346Z M359.4 -1V-5H362.9V-1Z M369 4.9V6.4H372V4.9Z M369 11.3V12.9H372V11.3Z M382 4.9V6.4H385V4.9Z"/>
+  <path d="M404.90000000000003 0V4.9H395.5V6.4H406.40000000000003V0H413.0Q417.90000000000003 0 417.90000000000003 4.9V6.4H419.3V0H425.8Q430.7 0 430.7 4.9V6.4H432.1V1.9Q432.1 -3 437 -3V6.4H438.5V4.9Q438.5 0 443.4 0H450V4.9H443.4V6.4H450V11.3H436.4Q435.1 11.3 434.6 10.5Q434.2 11.3 433 11.3H430Q428.8 11.3 428.4 10.5Q428 11.3 426.8 11.3H413.0V4.9H411.3V6.4Q411.3 11.3 406.40000000000003 11.3H395.5Q390.6 11.3 390.6 6.4V4.9Q390.6 0 395.5 0Z M423.7 4.9V6.4H426.7V4.9Z"/>
+  <path d="M451.5 0H456.4V9.3H458V0H462.9V6.4H464.1V0H470.7Q475.6 0 475.6 4.9V6.4H483.5Q483.5 4.9 481 4.9Q477 4.9 477 0H483.4Q488.3 0 488.3 4.9V6.4H490V0H494.9V6.4Q494.9 11.3 490 11.3H487.6Q486.4 11.3 486 10.5Q485.6 11.3 484.4 11.3H475Q473.8 11.3 473.4 10.5Q473 11.3 471.8 11.3H462.6Q461.9 14.2 458 14.2H456.4Q451.5 14.2 451.5 9.3Z M468.5 4.9V6.4H471.5V4.9Z M455.3 -1V-5H458.8V-1Z M481 12.4H484.8V16.3H481Z M490.7 -1V-5H494.2V-1Z M496.4 11.3V1.9Q496.4 -3 501.3 -3V11.3Z"/>
+</g>
+<g id="sut-university-en" transform="translate(0 205.5) scale(1 0.967)" fill="none" stroke="#FBC429" stroke-linejoin="round" stroke-linecap="square">
+<g id="sut-university-en-Shiraz" transform="translate(0 0)" >
+<path transform="translate(152.400 0) scale(0.8571 1)" stroke-width="1.389" d="M7 .9C5.1 -.7 0 -.3 0 2.9C0 6.9 7 4.7 7 9C7 12.2 2.9 12.8 0 11.1"/>
+<path transform="translate(161.500 0) scale(0.8500 1)" stroke-width="1.394" d="M0 12V0M0 7.6C0 3 8 2.4 8 7.8V12"/>
+<path transform="translate(167.932 0) scale(0.9670 1)" stroke-width="1.310" d="M4 4V12"/>
+<ellipse cx="171.8" cy="1" rx="0.94766" ry=".98" fill="#FBC429" stroke="none"/>
+<path transform="translate(176.000 0) scale(0.6750 1)" stroke-width="1.543" d="M0 12V4M0 7.6C0 5.6 1.8 4.1 4 4"/>
+<path transform="translate(179.800 0) scale(1.0000 1)" stroke-width="1.288" d="M8 8A4 4 0 1 1 0 8A4 4 0 1 1 8 8ZM8 4V12"/>
+<path transform="translate(190.800 0) scale(0.5375 1)" stroke-width="1.684" d="M0 4H8L0 12H8"/>
+</g>
+<g id="sut-university-en-University" transform="translate(0 0)" >
+<path transform="translate(202.300 0) scale(0.9423 1)" stroke-width="1.327" d="M0 0V6.8C0 13.73 10.4 13.73 10.4 6.8V0"/>
+<path transform="translate(215.400 0) scale(0.8625 1)" stroke-width="1.385" d="M0 12V4M0 7.6C0 3 8 2.4 8 7.8V12"/>
+<path transform="translate(221.832 0) scale(0.9670 1)" stroke-width="1.310" d="M4 4V12"/>
+<ellipse cx="225.7" cy="1" rx="0.94766" ry=".98" fill="#FBC429" stroke="none"/>
+<path transform="translate(228.400 0) scale(0.9000 1)" stroke-width="1.357" d="M0 4 4 12 8 4"/>
+<path transform="translate(237.500 0) scale(0.9375 1)" stroke-width="1.330" d="M7.6 10A4 4 0 1 1 6.83 5.17L1.7 11.27"/>
+<path transform="translate(247.400 0) scale(0.6500 1)" stroke-width="1.567" d="M0 12V4M0 7.6C0 5.6 1.8 4.1 4 4"/>
+<path transform="translate(251.600 0) scale(0.9200 1)" stroke-width="1.343" d="M5 4.6C3.2 3.4 0 3.9 0 5.9C0 8.6 5 7.3 5 10C5 12 2.3 12.6 0 11.4"/>
+<path transform="translate(255.032 0) scale(0.9670 1)" stroke-width="1.310" d="M4 4V12"/>
+<ellipse cx="258.9" cy="1" rx="0.94766" ry=".98" fill="#FBC429" stroke="none"/>
+<path transform="translate(261.900 0) scale(0.8750 1)" stroke-width="1.375" d="M2 1.8V12M0 4H4"/>
+<path transform="translate(267.100 0) scale(0.9250 1)" stroke-width="1.339" d="M0 4 3.85 11.7M8 4 2.5 15"/>
+</g>
+<g id="sut-university-en-of" transform="translate(0 0)" >
+<path transform="translate(281.800 0) scale(1.0250 1)" stroke-width="1.272" d="M8 8A4 4 0 1 1 0 8A4 4 0 1 1 8 8Z"/>
+<path transform="translate(292.400 0) scale(0.8500 1)" stroke-width="1.394" d="M4 .6Q1.5 .2 1.5 3V12M0 4H3.6"/>
+</g>
+<g id="sut-university-en-Technology" transform="translate(0 0)" >
+<path transform="translate(302.700 0) scale(0.8125 1)" stroke-width="1.424" d="M0 0H8M4 0V12"/>
+<path transform="translate(309.600 0) scale(0.9250 1)" stroke-width="1.339" d="M7.6 10A4 4 0 1 1 6.83 5.17L1.7 11.27"/>
+<path transform="translate(318.600 0) scale(0.9793 1)" stroke-width="1.302" d="M7.25 5.67A4 4 0 1 0 7.25 10.33"/>
+<path transform="translate(328.400 0) scale(0.8875 1)" stroke-width="1.366" d="M0 12V0M0 7.6C0 3 8 2.4 8 7.8V12"/>
+<path transform="translate(338.600 0) scale(0.8500 1)" stroke-width="1.394" d="M0 12V4M0 7.6C0 3 8 2.4 8 7.8V12"/>
+<path transform="translate(347.700 0) scale(1.0250 1)" stroke-width="1.272" d="M8 8A4 4 0 1 1 0 8A4 4 0 1 1 8 8Z"/>
+<path transform="translate(355.032 0) scale(0.9670 1)" stroke-width="1.310" d="M4 0V12"/>
+<path transform="translate(362.300 0) scale(0.9750 1)" stroke-width="1.305" d="M8 8A4 4 0 1 1 0 8A4 4 0 1 1 8 8Z"/>
+<path transform="translate(372.700 0) scale(1.0125 1)" stroke-width="1.280" d="M8 8A4 4 0 1 1 0 8A4 4 0 1 1 8 8ZM8 4V11Q8 15 4 15Q1.8 15 .5 13.3"/>
+<path transform="translate(383.200 0) scale(0.8625 1)" stroke-width="1.385" d="M0 4 3.85 11.7M8 4 2.5 15"/>
+</g>
+</g>
+<g id="sut-association-en" transform="translate(0 423.5) scale(1 0.686)" fill="none" stroke="#FBC429" stroke-linejoin="round" stroke-linecap="square">
+<g id="sut-association-en-Scientific" transform="translate(0 0)" >
+<path transform="translate(245.300 0) scale(0.6143 1)" stroke-width="1.382" d="M7 .9C5.1 -.7 0 -.3 0 2.9C0 6.9 7 4.7 7 9C7 12.2 2.9 12.8 0 11.1"/>
+<path transform="translate(251.400 0) scale(0.7172 1)" stroke-width="1.281" d="M7.25 5.67A4 4 0 1 0 7.25 10.33"/>
+<path transform="translate(255.956 0) scale(0.6860 1)" stroke-width="1.310" d="M4 4V12"/>
+<ellipse cx="258.7" cy="1" rx="0.67228" ry=".98" fill="#FBC429" stroke="none"/>
+<path transform="translate(260.800 0) scale(0.7000 1)" stroke-width="1.297" d="M7.6 10A4 4 0 1 1 6.83 5.17L1.7 11.27"/>
+<path transform="translate(267.500 0) scale(0.6250 1)" stroke-width="1.371" d="M0 12V4M0 7.6C0 3 8 2.4 8 7.8V12"/>
+<path transform="translate(274.300 0) scale(0.6250 1)" stroke-width="1.371" d="M2 1.8V12M0 4H4"/>
+<path transform="translate(275.756 0) scale(0.6860 1)" stroke-width="1.310" d="M4 4V12"/>
+<ellipse cx="278.5" cy="1" rx="0.67228" ry=".98" fill="#FBC429" stroke="none"/>
+<path transform="translate(280.300 0) scale(0.6750 1)" stroke-width="1.321" d="M4 .6Q1.5 .2 1.5 3V12M0 4H3.6"/>
+<path transform="translate(281.756 0) scale(0.6860 1)" stroke-width="1.310" d="M4 4V12"/>
+<ellipse cx="284.5" cy="1" rx="0.67228" ry=".98" fill="#FBC429" stroke="none"/>
+<path transform="translate(286.400 0) scale(0.7034 1)" stroke-width="1.294" d="M7.25 5.67A4 4 0 1 0 7.25 10.33"/>
+</g>
+<g id="sut-association-en-Association" transform="translate(0 0)" >
+<path transform="translate(297.200 0) scale(0.7300 1)" stroke-width="1.269" d="M0 12 5 0 10 12M2 7.2H8"/>
+<path transform="translate(306.500 0) scale(0.6800 1)" stroke-width="1.316" d="M5 4.6C3.2 3.4 0 3.9 0 5.9C0 8.6 5 7.3 5 10C5 12 2.3 12.6 0 11.4"/>
+<path transform="translate(311.500 0) scale(0.6000 1)" stroke-width="1.398" d="M5 4.6C3.2 3.4 0 3.9 0 5.9C0 8.6 5 7.3 5 10C5 12 2.3 12.6 0 11.4"/>
+<path transform="translate(316.000 0) scale(0.7250 1)" stroke-width="1.274" d="M8 8A4 4 0 1 1 0 8A4 4 0 1 1 8 8Z"/>
+<path transform="translate(323.500 0) scale(0.6897 1)" stroke-width="1.307" d="M7.25 5.67A4 4 0 1 0 7.25 10.33"/>
+<path transform="translate(327.856 0) scale(0.6860 1)" stroke-width="1.310" d="M4 4V12"/>
+<ellipse cx="330.6" cy="1" rx="0.67228" ry=".98" fill="#FBC429" stroke="none"/>
+<path transform="translate(332.500 0) scale(0.7375 1)" stroke-width="1.263" d="M8 8A4 4 0 1 1 0 8A4 4 0 1 1 8 8ZM8 4V12"/>
+<path transform="translate(340.400 0) scale(0.7250 1)" stroke-width="1.274" d="M2 1.8V12M0 4H4"/>
+<path transform="translate(342.556 0) scale(0.6860 1)" stroke-width="1.310" d="M4 4V12"/>
+<ellipse cx="345.3" cy="1" rx="0.67228" ry=".98" fill="#FBC429" stroke="none"/>
+<path transform="translate(347.500 0) scale(0.7375 1)" stroke-width="1.263" d="M8 8A4 4 0 1 1 0 8A4 4 0 1 1 8 8Z"/>
+<path transform="translate(355.400 0) scale(0.6375 1)" stroke-width="1.358" d="M0 12V4M0 7.6C0 3 8 2.4 8 7.8V12"/>
+</g>
+<g id="sut-association-en-of" transform="translate(0 0)" >
+<path transform="translate(365.500 0) scale(0.7375 1)" stroke-width="1.263" d="M8 8A4 4 0 1 1 0 8A4 4 0 1 1 8 8Z"/>
+<path transform="translate(373.200 0) scale(0.6250 1)" stroke-width="1.371" d="M4 .6Q1.5 .2 1.5 3V12M0 4H3.6"/>
+</g>
+<g id="sut-association-en-Industrial" transform="translate(0 0)" >
+<path transform="translate(377.756 0) scale(0.6860 1)" stroke-width="1.310" d="M4 0V12"/>
+<path transform="translate(382.600 0) scale(0.6750 1)" stroke-width="1.321" d="M0 12V4M0 7.6C0 3 8 2.4 8 7.8V12"/>
+<path transform="translate(390.300 0) scale(0.8000 1)" stroke-width="1.210" d="M8 8A4 4 0 1 1 0 8A4 4 0 1 1 8 8ZM8 0V12"/>
+<path transform="translate(399.000 0) scale(0.5625 1)" stroke-width="1.440" d="M0 4V8.2C0 13.6 8 13 8 8.4M8 4V12"/>
+<path transform="translate(405.000 0) scale(0.7000 1)" stroke-width="1.297" d="M5 4.6C3.2 3.4 0 3.9 0 5.9C0 8.6 5 7.3 5 10C5 12 2.3 12.6 0 11.4"/>
+<path transform="translate(410.400 0) scale(0.6750 1)" stroke-width="1.321" d="M2 1.8V12M0 4H4"/>
+<path transform="translate(415.300 0) scale(0.5000 1)" stroke-width="1.515" d="M0 12V4M0 7.6C0 5.6 1.8 4.1 4 4"/>
+<path transform="translate(416.056 0) scale(0.6860 1)" stroke-width="1.310" d="M4 4V12"/>
+<ellipse cx="418.8" cy="1" rx="0.67228" ry=".98" fill="#FBC429" stroke="none"/>
+<path transform="translate(420.800 0) scale(0.7250 1)" stroke-width="1.274" d="M8 8A4 4 0 1 1 0 8A4 4 0 1 1 8 8ZM8 4V12"/>
+<path transform="translate(426.856 0) scale(0.6860 1)" stroke-width="1.310" d="M4 0V12"/>
+</g>
+<g id="sut-association-en-Engineering" transform="translate(0 0)" >
+<path transform="translate(434.600 0) scale(0.6250 1)" stroke-width="1.371" d="M8 0H0V12H8M0 6H7"/>
+<path transform="translate(441.400 0) scale(0.6500 1)" stroke-width="1.345" d="M0 12V4M0 7.6C0 3 8 2.4 8 7.8V12"/>
+<path transform="translate(448.500 0) scale(0.7500 1)" stroke-width="1.252" d="M8 8A4 4 0 1 1 0 8A4 4 0 1 1 8 8ZM8 4V11Q8 15 4 15Q1.8 15 .5 13.3"/>
+<path transform="translate(454.656 0) scale(0.6860 1)" stroke-width="1.310" d="M4 4V12"/>
+<ellipse cx="457.4" cy="1" rx="0.67228" ry=".98" fill="#FBC429" stroke="none"/>
+<path transform="translate(459.700 0) scale(0.6750 1)" stroke-width="1.321" d="M0 12V4M0 7.6C0 3 8 2.4 8 7.8V12"/>
+<path transform="translate(467.200 0) scale(0.6750 1)" stroke-width="1.321" d="M7.6 10A4 4 0 1 1 6.83 5.17L1.7 11.27"/>
+<path transform="translate(473.700 0) scale(0.6750 1)" stroke-width="1.321" d="M7.6 10A4 4 0 1 1 6.83 5.17L1.7 11.27"/>
+<path transform="translate(481.100 0) scale(0.5000 1)" stroke-width="1.515" d="M0 12V4M0 7.6C0 5.6 1.8 4.1 4 4"/>
+<path transform="translate(481.856 0) scale(0.6860 1)" stroke-width="1.310" d="M4 4V12"/>
+<ellipse cx="484.6" cy="1" rx="0.67228" ry=".98" fill="#FBC429" stroke="none"/>
+<path transform="translate(486.700 0) scale(0.6750 1)" stroke-width="1.321" d="M0 12V4M0 7.6C0 3 8 2.4 8 7.8V12"/>
+<path transform="translate(494.400 0) scale(0.7375 1)" stroke-width="1.263" d="M8 8A4 4 0 1 1 0 8A4 4 0 1 1 8 8ZM8 4V11Q8 15 4 15Q1.8 15 .5 13.3"/>
+</g>
+</g>
+</svg>
