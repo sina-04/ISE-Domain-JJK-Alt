@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 385" role="img" aria-labelledby="software-title software-desc">
+  <title id="software-title">From Python to the dashboard</title>
+  <desc id="software-desc">A blue python coils around a three-tier database and taps a laptop key with its tail. A Python file on the screen branches through a decision diagram beside a dashboard with a donut chart, columns and a trend line.</desc>
+  <style>
+    .ink{fill:#252b29}.paper{fill:#fff}.blue{fill:#519ddd}.mint{fill:#a2dbce}.teal{fill:#579f9e}.gold{fill:#f5d57e}.fine{stroke-width:2.2}
+  </style>
+  <defs>
+    <g id="software-tier">
+      <path class="mint" d="M22 0H130V43C130 71 22 71 22 43Z"/>
+      <ellipse class="paper" cx="76" rx="54" ry="19"/>
+      <path class="teal" d="M109 15V59Q130 53 130 43V0Q129 10 109 15Z" stroke="none"/>
+      <path d="M130 0V43Q130 55 108 60"/>
+      <path class="fine" d="M58 39q19 4 35 0m-35 7q13 3 22 1"/>
+    </g>
+    <g id="software-key">
+      <path class="paper" d="M2 0H25L24 11H0Z"/>
+    </g>
+    <g id="software-row">
+      <use href="#software-key"/><use href="#software-key" x="31"/>
+      <use href="#software-key" x="62"/><use href="#software-key" x="93"/>
+      <use href="#software-key" x="124"/><use href="#software-key" x="155"/>
+      <use href="#software-key" x="186"/><use href="#software-key" x="217"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#252b29" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <g id="software-laptop">
+      <path class="teal" d="M110 268 116 70Q116 52 133 52L378 48Q395 48 394 66L388 268Z"/>
+      <path class="paper" d="M126 252 132 69 379 65 373 252Z"/>
+      <path class="mint" d="M110 268H388L410 345Q413 359 399 359H92Q78 359 82 345Z"/>
+      <path class="teal" d="M82 345H410Q413 359 399 359H92Q78 359 82 345Z"/>
+      <path class="paper" d="M207 327H292L294 345H204Z"/>
+      <g class="fine">
+        <use href="#software-row" x="129" y="278"/>
+        <use href="#software-row" x="137" y="295"/>
+        <path class="paper" d="M119 312H167V322H116ZM174 312H311L312 322H173ZM319 312H350L351 322H320ZM357 312H382L384 322H358Z"/>
+      </g>
+      <path class="gold" d="M112 295H158L155 307H108Z"/>
+    </g>
+    <g id="software-algorithm">
+      <path fill="#a2dbce" d="M132 69 244 67 241 108H130Z"/>
+      <text x="193" y="96" text-anchor="middle" stroke="none" class="ink" font-family="monospace" font-size="29" font-weight="bold">.py</text>
+      <path d="M244 67 240 251M187 109V130M156 155H146V183H157V202M214 155H222V202"/>
+      <path class="gold" d="M187 127 218 155 186 181 155 155Z"/>
+      <path class="ink" d="M151 193 157 202 163 193ZM216 193 222 202 228 193Z"/>
+      <rect class="blue" x="141" y="207" width="33" height="24" rx="6"/>
+      <rect class="mint" x="196" y="207" width="38" height="24" rx="6"/>
+      <path d="M179 148c0-10 16-10 16 0 0 6-9 5-9 12m0 7v1" stroke-width="4.5"/>
+    </g>
+    <g id="software-dashboard">
+      <circle class="blue" cx="294" cy="120" r="36"/>
+      <path class="gold" d="M294 84A36 36 0 0 1 330 120H294Z"/>
+      <path class="mint" d="M330 120A36 36 0 0 1 273 149L294 120Z"/>
+      <circle class="paper" cx="294" cy="120" r="15"/>
+      <path d="M342 101h21m-21 17h15m-15 17h18"/>
+      <path class="teal" d="M257 235V214H274V235ZM310 235V199H327V235Z"/>
+      <path class="mint" d="M283 235V194H300V235ZM338 235V175H355V235Z"/>
+      <path d="M252 235H363M261 198 291 174 318 184 350 155"/>
+      <g class="gold" stroke-width="3">
+        <circle cx="261" cy="198" r="5"/><circle cx="291" cy="174" r="5"/>
+        <circle cx="318" cy="184" r="5"/><circle cx="350" cy="155" r="5"/>
+      </g>
+    </g>
+    <g id="software-python-head">
+      <path class="blue" d="M25 181C7 128 15 57 65 31 91 17 111 25 122 39 134 54 151 43 154 61 158 85 119 95 87 80 67 92 69 124 102 161Z"/>
+      <path class="gold" d="M72 164C48 129 44 87 81 66Q109 83 152 67C146 87 115 93 87 80 67 92 69 124 102 161Z"/>
+      <path class="gold" stroke="none" d="M26 94Q53 84 46 69 37 63 26 94M21 112Q46 96 48 120 46 132 22 134ZM55 45Q63 62 76 52 86 43 73 30Z"/>
+      <path class="paper" d="M89 50C89 31 111 30 111 49 111 67 89 66 89 50Z"/>
+      <ellipse class="ink" cx="104" cy="49" rx="4" ry="8"/>
+      <path class="fine" d="M139 58l3 1M63 93l10 5m-12 9 12 4m-9 10 13 3"/>
+      <path d="M141 71Q155 82 170 66M159 74l15 4"/>
+    </g>
+    <g id="software-database">
+      <use href="#software-tier" y="231"/>
+      <use href="#software-tier" y="186"/>
+      <use href="#software-tier" y="141"/>
+      <circle class="gold" cx="42" cy="176" r="5"/>
+      <circle class="gold" cx="42" cy="266" r="5"/>
+      <ellipse class="mint" cx="76" cy="141" rx="31" ry="9"/>
+    </g>
+    <g id="software-python-tail">
+      <path class="blue" d="M22 199C-5 215 5 255 58 258 92 260 111 245 130 242Q139 230 130 202C109 218 16 246 22 199Z"/>
+      <path class="gold" stroke="none" d="M21 207Q15 219 26 228C15 242 4 217 21 207M42 234Q60 249 74 234L79 241Q62 259 42 247ZM101 221Q90 245 116 242L126 237V211Z"/>
+      <path class="blue" d="M22 269C-12 296 20 355 76 346 111 341 108 306 137 301 104 277 87 326 53 311Q34 303 41 289Q22 283 22 274Z"/>
+      <path class="gold" stroke="none" d="M15 302C24 321 36 305 31 297Q23 287 15 302M42 319Q59 313 65 338 43 338 42 319M79 316Q84 307 97 311L96 321Q82 334 79 316"/>
+
+    </g>
+  </g>
+</svg>

@@ -2,12 +2,7 @@
 /* Supplied SVG artwork is preserved without raster optimization. */
 /* eslint-disable @next/next/no-img-element */
 
-import {
-  useState,
-  type CSSProperties,
-  type MouseEvent,
-  type ReactNode,
-} from 'react';
+import { useState, type MouseEvent, type ReactNode } from 'react';
 import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 import Link from '@/components/site-link';
 import {
@@ -219,18 +214,12 @@ export function DomainOverview({
                 href={`${href('chart')}?view=content&category=${category.id}`}
                 onClick={(event) => onDomainClick(event, category)}
                 className="field-entry"
-                style={
-                  {
-                    '--field-position': category.position,
-                    '--field-mobile-position': category.mobilePosition,
-                  } as CSSProperties
-                }
               >
                 <div className="field-entry-image">
                   <img
-                    src={withBasePath(category.asset)}
-                    width="640"
-                    height="400"
+                    src={withBasePath(category.overviewAsset)}
+                    width="420"
+                    height="385"
                     loading="lazy"
                     alt=""
                   />

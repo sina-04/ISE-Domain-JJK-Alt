@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 385" role="img" aria-labelledby="product-title product-desc">
+  <title id="product-title">From first sketch to launch</title>
+  <desc id="product-desc">A rocket rises from its packaging beside a matching design sketch. A hand raises a megaphone to announce the launch. A route on the box links completed milestones to a flag at the finish.</desc>
+  <style>
+    .ink{fill:#252b29}.paper{fill:#fff}.blue{fill:#519ddd}.mint{fill:#a2dbce}.teal{fill:#579f9e}.gold{fill:#f5d57e}.fine{stroke-width:2.2}
+  </style>
+  <defs>
+    <g id="product-check">
+      <circle r="13" class="paper"/>
+      <path d="m-6 0 4 5 9-11"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#252b29" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <g id="product-sketch" transform="translate(-10 0) rotate(-10 79 133)">
+      <path class="mint" d="M25 67H132V215H25Z"/>
+      <path class="paper" d="M32 59H140V208H32Z"/>
+      <path class="fine" stroke-dasharray="5 6" d="M87 68V180M45 145H128"/>
+      <path class="mint" d="M74 130Q60 136 62 160L76 150H99L113 160Q113 136 100 130Z"/>
+      <path class="paper" d="M77 151Q64 103 87 80Q111 106 98 151Z"/>
+      <path class="blue" d="M75 101Q79 89 87 80Q95 89 99 101Z"/>
+      <circle class="gold" cx="87" cy="120" r="8"/>
+      <path class="fine" d="M48 82V160M43 82H54M43 160H54M76 157H98M46 187H79M46 195H67"/>
+      <g transform="translate(119 190) rotate(-78) scale(.91)">
+        <path class="gold" d="M0 0 21-7H130V7H21Z"/>
+        <path class="paper" d="M0 0 21-7 18 0 21 7Z"/>
+        <path class="ink" d="M0 0 8-3V3Z"/>
+        <path class="fine" d="M18 0H114"/>
+        <path class="mint" d="M114-7H126V7H114Z"/>
+        <path class="blue" d="M126-7H134Q139-7 139 0T134 7H126Z"/>
+      </g>
+    </g>
+    <g id="product-carton-interior">
+      <path class="teal" d="M69 238 122 199H324L289 247Z"/>
+      <path class="ink" d="M72 238 122 211H312L276 238Z"/>
+    </g>
+    <g id="product-launch">
+      <path class="gold" d="M188 163Q171 190 190 215L197 199Q198 217 211 231 229 206 222 192L232 202Q244 178 221 162Z"/>
+      <path class="paper" d="M200 166Q194 184 208 200 220 181 214 166Z"/>
+      <path class="paper" d="M92 242Q76 218 109 211C105 187 137 180 147 200 166 188 181 205 177 218Q199 207 210 230 219 212 235 220C235 198 258 190 269 203 282 187 308 202 301 222 322 224 307 244Z"/>
+      <path class="fine" d="M114 222Q127 207 138 219M262 226Q269 214 282 221"/>
+      <path class="blue" d="M173 111Q138 126 143 185L185 153H228L268 184Q273 135 240 111Z"/>
+      <path class="teal" d="M184 151 177 174H235L228 151Z"/>
+      <path class="paper" d="M180 154C154 91 175 43 206 14 238 42 258 95 232 154Z"/>
+      <path class="blue" d="M178 56Q186 33 206 14 226 32 234 56Q207 49 178 56Z"/>
+      <path class="mint" d="M175 140Q208 136 237 140L232 154H180Z"/>
+      <circle class="gold" cx="206" cy="94" r="28"/>
+      <circle class="teal" cx="206" cy="94" r="18"/>
+      <path stroke="white" class="fine" d="m196 97 12-13m-8 19 14-15"/>
+      <path d="M154 94V75M144 108V98M257 86V60M268 102V89"/>
+    </g>
+    <g id="product-carton">
+      <path class="teal" d="M276 238 324 199V326L276 366Z"/>
+      <path class="mint" d="M69 238H276V366H69Z"/>
+      <path class="gold" d="M69 238H276L245 270H38Z"/>
+      <path class="gold" d="M276 238 324 199 361 226 311 266Z"/>
+      <path class="fine" d="M289 339 310 321M289 329 302 318M65 261H94M102 261H110"/>
+    </g>
+    <g id="product-roadmap">
+      <path d="M98 341H131Q151 341 151 322T170 303H191Q205 303 205 319T222 335H246" stroke-width="4.5"/>
+      <use href="#product-check" x="98" y="341"/>
+      <use href="#product-check" x="151" y="322"/>
+      <circle class="gold" cx="190" cy="303" r="9"/>
+      <path d="M246 335V278"/>
+      <path class="blue" d="M246 281C234 272 227 289 214 281V303C228 310 234 294 246 302Z"/>
+      <path class="fine" d="M233 343H260M241 350H254"/>
+    </g>
+    <g id="product-announcement" transform="translate(0 -14)">
+      <path class="ink" d="M299 138 329 191Q336 198 346 187L325 131Z"/>
+      <path class="teal" d="M306 110 284 121Q270 130 282 148 289 159 316 144Z"/>
+      <path class="gold" d="M295 114Q326 94 344 56L385 135Q345 127 310 148Z"/>
+      <path class="fine" d="M313 116Q325 106 334 94M303 110 318 144"/>
+      <ellipse class="blue" cx="365" cy="95" rx="18" ry="48" transform="rotate(-26 365 95)"/>
+      <path class="paper" d="M347 96Q365 77 371 94 374 106 356 112Z"/>
+      <path d="M374 45 381 27M390 60 406 49M397 80 411 78"/>
+      <path class="paper" d="M390 200 366 169Q362 150 349 145C332 138 331 151 343 160L336 163 328 151Q321 144 314 151L303 159Q297 166 307 173 304 183 314 185 313 194 323 195 326 207 340 201L351 195 368 218Z"/>
+      <path d="m307 173 15-10m-8 22 17-11m-8 21 16-10"/>
+      <path class="fine" d="M343 160Q350 162 353 171"/>
+      <path class="mint" d="M354 208 385 182 397 196 365 222Z"/>
+      <path class="blue" d="M361 219 395 190 411 207V280Q390 267 361 219Z"/>
+      <path class="fine" d="m388 219 10-10"/>
+      <circle class="paper" cx="398" cy="233" r="4"/>
+    </g>
+  </g>
+</svg>

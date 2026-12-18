@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 385" role="img" aria-labelledby="finance-title finance-description">
+  <title id="finance-title">Weighing a factory investment</title>
+  <desc id="finance-description">A balance compares stacks of coins with a working factory. A supply and demand chart and a global economic trend frame the balance. A pencil rests on an open two-column ledger below.</desc>
+  <style>
+    .ink{fill:#252b29}.paper{fill:#fff}.blue{fill:#519ddd}.mint{fill:#a2dbce}.teal{fill:#579f9e}.gold{fill:#f5d57e}.fine{stroke-width:2.2}
+  </style>
+  <defs>
+    <g id="finance-coin">
+      <path class="gold" d="M0 0H53V10C53 21 0 21 0 10Z"/>
+      <ellipse class="gold" cx="26.5" rx="26.5" ry="7.5"/>
+      <path class="fine" d="M8 6v7m7-5v7m7-6v7"/>
+    </g>
+    <g id="finance-pan">
+      <path class="blue" d="M-75 0C-66 48 59 52 75 0Z"/>
+      <path class="mint" d="M-77-7H77Q83-7 81 0 80 5 75 5H-76Q-82 5-82-1-82-7-77-7Z"/>
+      <path class="fine" d="M-53 14q10 8 26 10m8 2 6 1"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#252b29" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <g id="finance-market" transform="rotate(-5 106 68)">
+      <path class="mint" d="M41 23H164V111H41Z"/>
+      <path class="paper" d="M48 17H171V105H48Z"/>
+      <path d="M61 27V92H160"/>
+      <path class="fine" stroke-dasharray="4 5" d="M62 59H110V92"/>
+      <path stroke="#579f9e" stroke-width="6" d="M71 83Q110 68 149 31"/>
+      <path stroke="#519ddd" stroke-width="6" d="M71 31Q110 68 149 83"/>
+      <circle class="gold" cx="110" cy="59.5" r="7"/>
+    </g>
+    <g id="finance-world">
+      <circle class="mint" cx="308" cy="64" r="51"/>
+      <path class="fine" d="M257 64H359M267 34Q308 52 349 34M267 94Q308 76 349 94M308 13V115M308 13C275 23 276 105 308 115 340 105 341 24 308 13Z"/>
+      <path class="teal" stroke-width="2.5" d="M259 51Q264 30 284 20L300 22 295 30 283 32 281 40 270 44 277 53 273 63 266 60ZM285 66 302 74 298 83 288 90 286 100 280 90 281 81 275 72ZM327 39 338 32 348 33Q357 45 359 60L343 58 338 67 330 56 322 57 317 48Z"/>
+      <path stroke="white" stroke-width="11" d="M246 102 281 76 313 84 368 36"/>
+      <path stroke-width="5" d="M246 102 281 76 313 84 368 36"/>
+      <path class="gold" d="M379 26 351 32 371 52Z"/>
+    </g>
+    <g id="finance-balance">
+      <path class="teal" d="M160 315C188 302 196 243 199 128H221C224 246 230 301 257 315Z"/>
+      <path class="gold" d="M190 292H230L237 304H183Z"/>
+      <path class="blue" d="M140 336 151 312Q154 304 165 304H253Q264 304 269 314L280 336Z"/>
+      <rect x="126" y="330" width="166" height="19" rx="7" class="teal"/>
+      <path class="gold" d="M202 130 210 68 219 130Z"/>
+      <path class="blue" d="M89 127Q163 128 210 114 269 128 331 127V141Q258 145 210 136 162 145 89 141Z"/>
+      <circle class="gold" cx="210" cy="130" r="19"/>
+      <circle class="paper" cx="210" cy="130" r="7"/>
+      <path class="fine" d="M193 91 188 85m22-27v-8m17 41 6-7"/>
+      <path d="M20 242 91 138 161 242M258 242 329 138 400 242"/>
+      <circle class="gold" cx="91" cy="134" r="9"/>
+      <circle class="gold" cx="329" cy="134" r="9"/>
+    </g>
+    <g id="finance-capital">
+      <use href="#finance-coin" x="48" y="226"/>
+      <use href="#finance-coin" x="48" y="214"/>
+      <use href="#finance-coin" x="48" y="202"/>
+      <use href="#finance-coin" x="48" y="190"/>
+      <use href="#finance-coin" x="48" y="178"/>
+      <use href="#finance-coin" x="91" y="228"/>
+      <use href="#finance-coin" x="91" y="216"/>
+      <use href="#finance-coin" x="91" y="204"/>
+      <g transform="translate(78 219) rotate(12)">
+        <circle class="gold" cx="-4" cy="1" r="27"/>
+        <circle class="gold" r="27"/>
+        <circle class="fine" r="20"/>
+        <path d="M7-10C-8-16-13-3-1 0S9 15-7 10M0-15V15"/>
+      </g>
+      <use href="#finance-pan" x="91" y="247"/>
+    </g>
+    <g id="finance-factory">
+      <path class="paper" d="M311 175Q301 166 293 170C274 174 271 159 282 157 288 146 301 153 301 158 313 155 316 165 311 175Z"/>
+      <path class="teal" d="M299 234 302 177H320L323 229Z"/>
+      <path class="gold" d="M298 176H323V186H298Z"/>
+      <path class="mint" d="M276 244V213L312 193V211L346 191V210L378 191V244Z"/>
+      <path class="blue" d="M287 220H302V233H287ZM310 220H325V233H310Z"/>
+      <path class="teal" d="M340 241V217H365V241Z"/>
+      <path class="fine" d="M342 224H363M342 231H363"/>
+      <use href="#finance-pan" x="329" y="247"/>
+    </g>
+    <g id="finance-ledger" transform="translate(0 43) scale(1 .885) rotate(-5 115 330)">
+      <path class="teal" d="M20 291Q65 276 119 295 160 279 209 294L225 371Q166 358 120 375 66 357 12 368Z"/>
+      <path class="paper" d="M27 285Q72 274 119 291 161 274 205 287L218 363Q166 349 120 366 68 348 19 361Z"/>
+      <path d="M119 291 120 366M33 303Q74 295 109 307M130 306Q160 295 200 301"/>
+      <path class="fine" d="M76 302 75 347M168 300 171 348M36 316l22-2m-23 13 27-2m-28 14 18-2m34-21 13 2m-13 9 18 2m-18 9 12 1m34-21 22-4m-21 15 13-3m-12 15 20-4m23-24 16 1m-15 10 18 1m-17 10h12"/>
+    </g>
+    <g id="finance-pencil" transform="translate(144 354) rotate(-22) scale(.91)">
+      <path class="gold" d="M0 0 24-8H148V8H24Z"/>
+      <path class="paper" d="M0 0 24-8 21 0 24 8Z"/>
+      <path class="ink" d="M0 0 9-3V3Z"/>
+      <path class="fine" d="M21 0H135"/>
+      <path class="mint" d="M134-8H146V8H134Z"/>
+      <path class="blue" d="M146-8H156Q163-8 163 0T156 8H146Z"/>
+    </g>
+  </g>
+</svg>

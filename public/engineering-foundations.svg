@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 385" role="img" aria-labelledby="eng-title eng-desc">
+  <title id="eng-title">From a turn of the crank to a spark of light</title>
+  <desc id="eng-desc">A hand turns a large gear that drives a smaller pinion on a generator shaft. Two leads connect the generator to a glowing light bulb.</desc>
+  <style>
+    .ink{fill:#252b29}.paper{fill:#fff}.blue{fill:#519ddd}.mint{fill:#a2dbce}.teal{fill:#579f9e}.gold{fill:#f5d57e}.fine{stroke-width:2.2}
+  </style>
+  <defs>
+    <path id="eng-opening" d="M-12-34Q-12-28-19-24L-38-44C-46-53-37-61-23-65Q-12-69-12-59Z"/>
+    <path id="eng-leads" d="M66 111C60 140 5 100 13 151Q15 158 39 157M95 111C103 137 165 82 176 116C184 144 106 108 106 141"/>
+  </defs>
+  <g fill="none" stroke="#252b29" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <g id="eng-frame">
+      <path class="teal" d="M231 336Q263 289 275 208H318L349 337Z"/>
+      <path class="mint" d="M29 333 53 273H119L148 333Z"/>
+      <path class="teal" d="M22 326H350L377 342V359H12V342Z"/>
+      <path class="mint" d="M22 326H350L377 342H12Z"/>
+      <path class="fine" d="M23 351h67m9 0h12"/>
+      <path class="ink" d="M31 359H65V366H31ZM301 359H335V366H301Z"/>
+    </g>
+    <g id="eng-circuit">
+      <use href="#eng-leads" stroke-width="10"/>
+      <use href="#eng-leads" stroke="#a2dbce" stroke-width="4"/>
+      <path class="gold" d="M61 94C60 78 39 75 40 49 41 2 118 1 121 48 123 71 102 81 100 94Z"/>
+      <path d="M74 94 64 54 74 61 81 51 88 61 98 53 87 94"/>
+      <path class="paper" d="M59 91H102V108L94 116H67L59 108Z"/>
+      <path d="M59 100 102 97M60 108 101 105"/>
+      <path stroke-width="5" d="M24 24 33 31M13 55 27 54M23 88 35 79M129 29l11-10m-5 34h17m-23 23 14 9"/>
+    </g>
+    <g id="eng-generator">
+      <path class="ink" d="M32 148H50V178H32ZM96 134H116V159H96Z"/>
+      <g transform="translate(0 -6.5)">
+      <path class="blue" d="M139 151H64C-4 150-5 294 64 294H139Z"/>
+      <path class="mint" d="M60 151C7 154 7 289 60 294H79C30 282 28 158 79 151Z"/>
+      <path d="M72 166H128M68 178H111M68 267H115M73 279H130"/>
+      <ellipse class="teal" cx="139" cy="222.5" rx="46" ry="71.5"/>
+      <path class="gold" d="M70 190 51 229H68L62 257 90 215H73L84 190Z"/>
+      </g>
+    </g>
+    <g id="eng-pinion" transform="translate(154 216)">
+      <path class="gold" d="M37.70 -10.00 49.26 -8.60 54.71 -5.61 54.71 5.61 49.26 8.60 37.70 10.00
+        33.72 19.59 40.91 28.75 42.65 34.72 34.72 42.65 28.75 40.91 19.59 33.72
+        10.00 37.70 8.60 49.26 5.61 54.71 -5.61 54.71 -8.60 49.26 -10.00 37.70
+        -19.59 33.72 -28.75 40.91 -34.72 42.65 -42.65 34.72 -40.91 28.75 -33.72 19.59
+        -37.70 10.00 -49.26 8.60 -54.71 5.61 -54.71 -5.61 -49.26 -8.60 -37.70 -10.00
+        -33.72 -19.59 -40.91 -28.75 -42.65 -34.72 -34.72 -42.65 -28.75 -40.91 -19.59 -33.72
+        -10.00 -37.70 -8.60 -49.26 -5.61 -54.71 5.61 -54.71 8.60 -49.26 10.00 -37.70
+        19.59 -33.72 28.75 -40.91 34.72 -42.65 42.65 -34.72 40.91 -28.75 33.72 -19.59Z"/>
+      <circle r="26" class="paper"/>
+      <circle r="15" class="teal"/>
+      <path class="ink" d="M-6-4 0-8 6-4V4L0 8-6 4Z"/>
+    </g>
+    <g id="eng-wheel" transform="translate(298 216)">
+      <path class="blue" d="M86.81 5.80 97.41 10.75 101.91 14.91 99.86 25.22 94.11 27.34 82.42 27.86
+        77.98 38.58 85.88 47.21 88.45 52.78 82.61 61.52 76.48 61.27 65.49 57.28
+        57.28 65.49 61.27 76.48 61.52 82.61 52.78 88.45 47.21 85.88 38.58 77.98
+        27.86 82.42 27.34 94.11 25.22 99.86 14.91 101.91 10.75 97.41 5.80 86.81
+        -5.80 86.81 -10.75 97.41 -14.91 101.91 -25.22 99.86 -27.34 94.11 -27.86 82.42
+        -38.58 77.98 -47.21 85.88 -52.78 88.45 -61.52 82.61 -61.27 76.48 -57.28 65.49
+        -65.49 57.28 -76.48 61.27 -82.61 61.52 -88.45 52.78 -85.88 47.21 -77.98 38.58
+        -82.42 27.86 -94.11 27.34 -99.86 25.22 -101.91 14.91 -97.41 10.75 -86.81 5.80
+        -86.81 -5.80 -97.41 -10.75 -101.91 -14.91 -99.86 -25.22 -94.11 -27.34 -82.42 -27.86
+        -77.98 -38.58 -85.88 -47.21 -88.45 -52.78 -82.61 -61.52 -76.48 -61.27 -65.49 -57.28
+        -57.28 -65.49 -61.27 -76.48 -61.52 -82.61 -52.78 -88.45 -47.21 -85.88 -38.58 -77.98
+        -27.86 -82.42 -27.34 -94.11 -25.22 -99.86 -14.91 -101.91 -10.75 -97.41 -5.80 -86.81
+        5.80 -86.81 10.75 -97.41 14.91 -101.91 25.22 -99.86 27.34 -94.11 27.86 -82.42
+        38.58 -77.98 47.21 -85.88 52.78 -88.45 61.52 -82.61 61.27 -76.48 57.28 -65.49
+        65.49 -57.28 76.48 -61.27 82.61 -61.52 88.45 -52.78 85.88 -47.21 77.98 -38.58
+        82.42 -27.86 94.11 -27.34 99.86 -25.22 101.91 -14.91 97.41 -10.75 86.81 -5.80Z"/>
+      <circle r="77" class="mint"/>
+      <g class="paper">
+        <use href="#eng-opening" transform="rotate(22.5)"/>
+        <use href="#eng-opening" transform="rotate(67.5)"/>
+        <use href="#eng-opening" transform="rotate(112.5)"/>
+        <use href="#eng-opening" transform="rotate(157.5)"/>
+        <use href="#eng-opening" transform="rotate(202.5)"/>
+        <use href="#eng-opening" transform="rotate(247.5)"/>
+        <use href="#eng-opening" transform="rotate(292.5)"/>
+        <use href="#eng-opening" transform="rotate(337.5)"/>
+      </g>
+      <circle r="29" class="teal"/>
+    </g>
+    <g id="eng-motion">
+      <path d="M219 122Q279 67 357 108" stroke-width="5"/>
+      <path class="ink" d="M367 115 344 113 354 97Z"/>
+      <path class="fine" d="M230 101Q254 83 283 81m12 0 12 1"/>
+    </g>
+    <g id="eng-crank">
+      <path class="gold" d="M283 231C263 211 292 181 313 201L366 262Q375 280 350 287Z"/>
+      <circle cx="298" cy="216" r="13" class="paper"/>
+      <path d="m292 220 12-8"/>
+      <path class="ink" d="M336 272C330 259 345 245 356 249L383 252 392 282 357 294Z"/>
+      <path class="paper" d="M408 310C401 294 403 275 395 260L382 245C373 237 365 241 369 252L375 261 350 265C340 265 338 275 345 279 339 285 342 292 348 294 345 300 349 305 357 305 359 313 369 314 379 318L389 328Z"/>
+      <path d="M345 279 368 276M348 294 369 290M357 305 374 302"/>
+      <path class="fine" d="M375 261Q386 263 387 275m-6 13 6 6"/>
+      <path class="mint" d="M371 323 404 301 413 316 381 337Z"/>
+      <path class="blue" d="M411 312 375 336 390 369H411Z"/>
+      <path class="fine" d="m395 335 10-9"/>
+    </g>
+  </g>
+</svg>

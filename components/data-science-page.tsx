@@ -1,5 +1,4 @@
 'use client';
-/* Supplied SVG artwork is intentionally rendered as full-bleed scene art. */
 /* eslint-disable @next/next/no-img-element */
 
 import {
@@ -7,11 +6,9 @@ import {
   ArrowLeft,
   ArrowRight,
   CheckCircle2,
-  Code2,
   Compass,
   RotateCcw,
   Route,
-  Sparkles,
   Wrench,
 } from 'lucide-react';
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
@@ -56,53 +53,40 @@ const energyParticles = Array.from({ length: 14 }, (_, index) => ({
   duration: `${2.4 + (index % 5) * 0.42}s`,
 }));
 
-function KnowledgeOrbit({
-  tone,
-  title,
-  items,
+function Foundation({
+  subject,
   locale,
 }: {
-  tone: 'red' | 'blue';
-  title: { en: string; fa: string };
-  items: { en: string; fa: string }[];
+  subject: keyof typeof foundations;
   locale: Locale;
 }) {
+  const { title, items } = foundations[subject];
   return (
     <section
-      className={`knowledge-orbit knowledge-orbit-${tone}`}
-      aria-labelledby={`${tone}-foundation-title`}
-      style={{ '--segment-count': items.length } as CSSProperties}
+      className={`ds-foundation ds-${subject}`}
+      aria-labelledby={`${subject}-title`}
     >
-      <div className="knowledge-orbit-ring" aria-hidden="true" />
-      <div className="knowledge-core">
-        {tone === 'red' ? (
-          <Sparkles size={22} aria-hidden="true" />
-        ) : (
-          <Code2 size={22} aria-hidden="true" />
-        )}
-        <h2 id={`${tone}-foundation-title`}>{title[locale]}</h2>
-      </div>
-      <ol className="knowledge-orbit-items">
-        {items.map((item, index) => {
-          const angle = -90 + (360 / items.length) * index;
-          return (
-            <li
-              key={item.en}
-              style={
-                {
-                  '--orbit-angle': `${angle}deg`,
-                  '--orbit-counter-angle': `${-angle}deg`,
-                } as CSSProperties
-              }
-            >
-              <span>
-                <b>{String(index + 1).padStart(2, '0')}</b>
-                {item[locale]}
-              </span>
-            </li>
-          );
-        })}
-      </ol>
+      <img
+        className="ds-workbench"
+        src={withBasePath(`/data-science-${subject}.svg`)}
+        width="720"
+        height="390"
+        alt={
+          subject === 'mathematics'
+            ? locale === 'fa'
+              ? 'توزیع احتمال، ماتریس، بردارها، بهینه‌سازی و رگرسیون خطی'
+              : 'A probability distribution, matrix, vectors, optimization surface and linear regression'
+            : locale === 'fa'
+              ? 'تحلیل داده با پایتون، R، SQL، Jupyter، pandas، NumPy، scikit-learn و Power BI'
+              : 'Data analysis with Python, R, SQL, Jupyter, pandas, NumPy, scikit-learn and Power BI'
+        }
+      />
+      <h2 id={`${subject}-title`}>{title[locale]}</h2>
+      <ul>
+        {items.map((item) => (
+          <li key={item.en}>{item[locale]}</li>
+        ))}
+      </ul>
     </section>
   );
 }
@@ -200,12 +184,6 @@ export function DataSciencePage({ locale }: { locale: Locale }) {
     <article className={`data-science-page is-${mergePhase}`}>
       <section className="ds-hero" aria-labelledby="data-science-title">
         <img
-          className="ds-scene-art ds-foundation-art"
-          src={withBasePath('/Satoru-Gojo-Red-and-Blue.svg')}
-          alt=""
-          aria-hidden="true"
-        />
-        <img
           className="ds-scene-art ds-hollow-art"
           src={withBasePath('/Satoru-Gojo-Hollow-Purple.svg')}
           alt=""
@@ -246,18 +224,8 @@ export function DataSciencePage({ locale }: { locale: Locale }) {
           className="ds-foundation-map"
           aria-hidden={mergePhase !== 'foundations'}
         >
-          <KnowledgeOrbit
-            tone="red"
-            title={foundations.mathematics.title}
-            items={foundations.mathematics.items}
-            locale={locale}
-          />
-          <KnowledgeOrbit
-            tone="blue"
-            title={foundations.programming.title}
-            items={foundations.programming.items}
-            locale={locale}
-          />
+          <Foundation subject="mathematics" locale={locale} />
+          <Foundation subject="programming" locale={locale} />
           <button
             className="ds-merge-button"
             type="button"

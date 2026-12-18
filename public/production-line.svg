@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 385" role="img" aria-labelledby="line-title line-desc">
+  <title id="line-title">The production schedule</title>
+  <desc id="line-desc">A planner checks off a batch while an articulated robot lowers a taped carton into an empty place on a roller conveyor.</desc>
+  <style>
+    .ink{fill:#252b29}.paper{fill:#fff}.blue{fill:#519ddd}.mint{fill:#a2dbce}.teal{fill:#579f9e}.gold{fill:#f5d57e}.fine{stroke-width:2}
+  </style>
+  <defs>
+    <g id="line-box">
+      <path class="gold" d="M0 9 19 0H82V57L64 68H0Z"/>
+      <path class="paper" d="M1 9 19 0H82L64 9Z"/>
+      <path d="M64 9V68M82 0V57L64 68V9Z" fill="#252b29" fill-opacity=".12"/>
+      <path class="mint" d="M26 9 44 0H56L38 9V28L32 24 26 28Z"/>
+      <path class="fine" d="M8 57H25M8 51H19M70 52l6-4m-6-2 6-4"/>
+    </g>
+    <g id="line-roller">
+      <circle r="13" class="paper"/><circle r="4" class="ink"/>
+      <path class="fine" d="M-8 1Q-8-6-2-8"/>
+    </g>
+  </defs>
+  <g stroke="#252b29" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g id="line-drive">
+      <path class="ink" d="M311 203C382 193 404 111 359 52 334 18 287 3 247 30L226 68 232 74 254 36C306 2 378 62 374 123Q372 180 309 192Z"/>
+      <path class="blue" d="M269 65Q254 35 283 23 310 12 322 40L384 181 303 207Z"/>
+      <path class="fine" d="M310 65 348 151M316 61l7 16"/>
+      <path class="mint" d="M301 266 305 184C306 133 379 128 385 182L389 266Z"/>
+      <circle class="teal" cx="345" cy="185" r="29"/>
+      <circle class="paper" cx="345" cy="185" r="17"/>
+      <path class="ink" d="m337 181 8-5 8 5v9l-8 5-8-5Z"/>
+      <path d="M315 229h23m-23 8h23m-23 8h23"/>
+      <path class="gold" d="M357 224h19v27h-19Z"/>
+      <path class="ink" d="m362 245 5-14 5 14Z"/>
+      <path class="teal" d="M293 257H394V283H293Z"/>
+      <path class="blue" d="M199 94 269 25Q298 3 317 32 332 60 301 75L218 125Z"/>
+      <path class="fine" d="m232 89 38-36m-27 37 25-18"/>
+      <circle class="mint" cx="293" cy="48" r="24"/>
+      <circle class="ink" cx="293" cy="48" r="11"/>
+      <path stroke="white" class="fine" d="m288 51 9-7"/>
+    </g>
+    <g id="line-gripper" transform="translate(14 0)">
+      <path class="ink" d="M186 112H209V153H186Z"/>
+      <circle class="mint" cx="198" cy="108" r="22"/>
+      <circle class="paper" cx="198" cy="108" r="10"/>
+      <path d="m194 109 8-2"/>
+      <path class="teal" d="M149 151 165 139H232L247 151 242 166H154Z"/>
+      <use href="#line-box" x="157" y="169"/>
+      <path class="blue" d="M174 151H150Q143 151 143 159V202H158V165H174ZM221 151H246Q253 151 253 159V202H239V165H221Z"/>
+      <path class="ink" d="M142 188H159V205H142ZM238 188H254V205H238Z"/>
+      <path d="M190 245v13m-7-6 7 7 7-7m8-7v7" stroke-width="2.7"/>
+    </g>
+    <g id="line-planner" transform="translate(-4 -23)">
+      <path class="ink" d="M48 77C21 74 9 97 23 115 34 130 22 143 14 145 38 155 63 137 56 113L65 86Z"/>
+      <path stroke="white" class="fine" d="M27 89q-7 9 0 18m10 11q5 14-4 21"/>
+      <path class="mint" d="M40 89Q40 75 55 71L61 86 48 99Z"/>
+      <path class="paper" d="M55 92 55 125 43 138 88 159 84 120Q108 126 107 102L115 99 106 83 105 65 53 67Z"/>
+      <path class="ink" d="M83 120Q70 115 69 108L84 133Z"/>
+      <path class="ink" d="M49 103C34 87 44 54 74 52Q108 50 108 75L79 80 68 96Q57 81 57 98Z"/>
+      <path class="paper" d="M66 94C57 82 49 103 64 104"/>
+      <path class="fine" d="m59 95 3 3m29-14 8 1m-2 24q4 2 8-1"/>
+      <circle class="ink" cx="97" cy="92" r="1.5"/>
+      <path class="gold" d="M38 78C36 27 101 19 109 67L121 69Q127 74 114 76L42 85Q36 85 38 78Z"/>
+      <path d="M39 76 108 67M65 70Q62 49 74 38M76 69Q73 48 81 39"/>
+      <path class="fine" d="m46 69 8-1m-7-5 8-1"/>
+      <path class="blue" d="M47 125C13 136 9 176 16 214L29 254 22 301H121L109 198Q116 155 88 143Z"/>
+      <path class="paper" d="M49 121 79 141 85 134 94 155 80 145 68 156 44 129Z"/>
+      <path d="m80 146 6 36m-48-34 11 8"/>
+      <g transform="rotate(13 108 194)">
+        <path class="teal" d="M75 153H145V239H75Z"/>
+        <path class="paper" d="M81 159H139V233H81Z"/>
+        <path class="mint" d="M96 165V153H104C104 143 117 143 117 153H125V165Z"/>
+        <path class="fine" d="m88 176 3 4 6-8m-9 17 3 4 6-8m6-8h26m-26 13h18m-18 13h24"/>
+        <path stroke="#579f9e" stroke-width="6" d="M89 213h13m4 6h13m-4 7h15"/>
+      </g>
+      <path class="paper" d="M124 233Q118 229 125 223L131 216Q135 211 137 217 147 214 143 225L137 237Q130 246 119 239Z"/>
+      <path class="fine" d="m137 217-6 7m9-2-6 8"/>
+      <path class="gold" d="M45 178 49 172 94 200 101 210 89 207Z"/>
+      <path class="paper" d="M55 201Q61 186 74 187L90 194Q96 198 88 201L77 199Q89 205 84 210L75 216Q69 220 58 215Z"/>
+      <path class="fine" d="m71 202 11 8m-14-3 9 7"/>
+      <path class="mint" d="M47 201 56 195 69 217 57 224Z"/>
+      <path class="blue" d="M35 165 31 200 50 196 63 224C20 256 6 226 15 177"/>
+      <path class="fine" d="m31 200-8 7m16-13-5 5m-8 41 13 3"/>
+    </g>
+    <g id="line-belt">
+      <path class="teal" d="M47 310H70L64 364H39ZM347 310H369L376 364H351Z"/>
+      <path class="ink" d="M33 361H69V369H33ZM346 361H382V369H346Z"/>
+      <path class="mint" d="M19 285 46 267H386Q407 267 408 287 410 304 379 321H34Z"/>
+      <use href="#line-box" x="45" y="211"/>
+      <use href="#line-box" x="273" y="211"/>
+      <rect x="11" y="279" width="383" height="48" rx="24" class="teal"/>
+      <use href="#line-roller" x="35" y="303"/>
+      <use href="#line-roller" x="77" y="303"/>
+      <use href="#line-roller" x="119" y="303"/>
+      <use href="#line-roller" x="161" y="303"/>
+      <use href="#line-roller" x="203" y="303"/>
+      <use href="#line-roller" x="245" y="303"/>
+      <use href="#line-roller" x="287" y="303"/>
+      <use href="#line-roller" x="329" y="303"/>
+      <use href="#line-roller" x="371" y="303"/>
+    </g>
+  </g>
+</svg>

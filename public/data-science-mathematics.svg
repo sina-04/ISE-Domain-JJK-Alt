@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" role="img" aria-labelledby="quant-title quant-desc">
+  <title id="quant-title">The mathematics workbench</title>
+  <desc id="quant-desc">A spiral notebook pairs a histogram and normal curve with a matrix and vectors. Beside it a ball descends a quadratic loss surface. A pencil, two dice and a regression plot sit in the foreground.</desc>
+  <style>
+    .ink{fill:#252b29}.paper{fill:#fffefa}.red{fill:#ef684d}.mint{fill:#a2dbce}.teal{fill:#579f9e}.gold{fill:#f5d57e}.fine{stroke-width:2}
+    text{font: italic 25px Georgia,serif;fill:#252b29;stroke:none}
+  </style>
+  <defs>
+    <path id="quant-wire" d="M0 0C-12-19 6-29 12-15Q16-5 12 2"/>
+    <g id="quant-die">
+      <path class="gold" d="M0 15 28 0 76 8 78 54 51 72 3 62Z"/>
+      <path class="paper" d="M0 15 28 0 76 8 50 24Z"/>
+      <path d="M50 24 51 72"/>
+      <g class="ink" stroke="none">
+        <ellipse cx="38" cy="12" rx="6" ry="3"/>
+        <circle cx="13" cy="29" r="4.6"/><circle cx="26" cy="44" r="4.6"/><circle cx="40" cy="58" r="4.6"/>
+        <ellipse cx="60" cy="30" rx="3.7" ry="5"/><ellipse cx="69" cy="49" rx="3.7" ry="5"/>
+      </g>
+    </g>
+  </defs>
+  <g stroke="#252b29" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g id="quant-notebook" transform="translate(40 53) rotate(-5)">
+      <path class="red" d="M-5 8H312L306 297Q305 311 293 311H-11Q-20 311-20 301Z"/>
+      <path class="paper" d="M0 0H305L296 298H-10Z"/>
+      <path class="fine" d="M-4 288H285L292 12M-1 281H127"/>
+      <g stroke-width="5">
+        <use href="#quant-wire" x="19" y="12"/><use href="#quant-wire" x="52" y="12"/>
+        <use href="#quant-wire" x="85" y="12"/><use href="#quant-wire" x="118" y="12"/>
+        <use href="#quant-wire" x="151" y="12"/><use href="#quant-wire" x="184" y="12"/>
+        <use href="#quant-wire" x="217" y="12"/><use href="#quant-wire" x="250" y="12"/>
+      </g>
+      <g id="quant-distribution">
+        <path class="gold" d="M28 144V130H53V110H78V81H103V59H128V48H153V70H178V90H203V119H228V134H253V144Z"/>
+        <path class="red" d="M78 144V81H103V144ZM128 144V48H153V144ZM178 144V90H203V144Z"/>
+        <path class="fine" d="M53 110V144M228 134V144"/>
+        <path d="M19 36V144H273"/>
+        <path stroke-width="5" d="M28 122C95 122 90 32 139 32S184 122 253 122"/>
+        <text x="202" y="55">μ, σ²</text>
+      </g>
+      <g id="quant-matrix">
+        <path d="M33 176H20V254H33M104 176H117V254H104"/>
+        <text x="38" y="205">2</text><text x="83" y="205">1</text>
+        <text x="38" y="241">1</text><text x="83" y="241">3</text>
+        <path class="mint" stroke="none" d="M153 254 192 188 269 164 230 230Z"/>
+        <path stroke-dasharray="6 7" d="M192 188 269 164 230 230"/>
+        <path d="M192 188 153 254 230 230"/>
+        <path class="ink" d="M192 188 178 198 190 204ZM230 230 213 227 217 239Z"/>
+        <path stroke="#ef684d" stroke-width="7" d="M153 254 260 171"/>
+        <path class="red" d="M269 164 248 168 260 183Z"/>
+      </g>
+    </g>
+    <g id="quant-optimization">
+      <path class="mint" d="M373 105Q533 290 696 105 672 249 533 273 394 249 373 105Z"/>
+      <path class="gold" d="M373 105Q533 -16 696 105 533 290 373 105Z"/>
+      <g class="fine">
+        <path d="M396 90Q535 235 673 90M427 73Q534 180 642 73M462 58Q534 129 606 58M499 48Q534 84 569 48"/>
+        <path d="M395 128Q525 63 674 128M421 151Q535 97 647 151M453 172Q534 129 615 172M492 191Q534 166 577 191"/>
+        <path d="M395 128Q423 246 533 273M421 151Q451 252 533 273M453 172Q477 252 533 273M492 191Q506 250 533 273M534 198V273M577 191Q564 250 533 273M615 172Q592 252 533 273M647 151Q618 252 533 273M674 128Q647 246 533 273"/>
+        <path d="M387 156Q528 309 683 156M406 193Q534 311 663 193M439 228Q534 308 630 228"/>
+      </g>
+      <path d="M398 88Q467 111 533 175" stroke-dasharray="7 9" stroke-width="5"/>
+      <circle class="paper" cx="398" cy="88" r="10"/><circle class="red" cx="462" cy="118" r="13"/>
+      <circle class="red" cx="518" cy="161" r="21"/>
+      <path class="fine" d="m494 149-16-9m13 17-11-3"/>
+      <text x="420" y="33">θ ← θ − η ∇L(θ)</text>
+    </g>
+    <g id="quant-regression" transform="translate(499 258) rotate(-8)">
+      <path class="teal" d="M5 8H176V133H5Z"/>
+      <path class="paper" d="M0 0H169V126H0Z"/>
+      <path d="M16 20V108H153"/>
+      <path d="M27 96 146 19" stroke="#ef684d" stroke-width="5"/>
+      <g class="ink" stroke="none">
+        <circle cx="34" cy="77" r="5"/><circle cx="51" cy="94" r="5"/><circle cx="64" cy="60" r="5"/>
+        <circle cx="90" cy="64" r="5"/><circle cx="95" cy="38" r="5"/><circle cx="123" cy="51" r="5"/>
+        <circle cx="139" cy="26" r="5"/>
+      </g>
+    </g>
+    <g id="quant-pencil" transform="translate(133 361) rotate(-16)">
+      <path class="gold" d="M0 0 37-12H242V12H37Z"/>
+      <path class="paper" d="M0 0 37-12 33 0 37 12Z"/>
+      <path class="ink" d="M0 0 13-4V4Z"/>
+      <path d="M33 0H218"/>
+      <path class="mint" d="M218-12H238V12H218Z"/>
+      <path class="red" d="M238-12H259Q270-12 270 0T259 12H238Z"/>
+    </g>
+    <use href="#quant-die" transform="translate(407 277) rotate(-14) scale(.93)"/>
+    <use href="#quant-die" transform="translate(350 308) rotate(7) scale(.92)"/>
+  </g>
+</svg>

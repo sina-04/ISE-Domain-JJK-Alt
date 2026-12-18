@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 385" role="img" aria-labelledby="math-title math-description">
+  <title id="math-title">Finding the optimum</title>
+  <desc id="math-description">An open mathematics notebook shows a histogram with a bell curve, vector addition, and a parabola with its tangent. A pencil marks the vertex where an objective line touches a feasible region.</desc>
+  <style>
+    .ink{fill:#252b29}.paper{fill:#fff}.blue{fill:#519ddd}.mint{fill:#a2dbce}.teal{fill:#579f9e}.gold{fill:#f5d57e}.fine{stroke-width:2.2}
+  </style>
+  <g fill="none" stroke="#252b29" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <g id="math-binding">
+      <path class="teal" d="M12 63Q99 36 186 66Q268 32 366 60L382 333Q382 341 373 339 277 317 203 349Q188 365 168 350 98 324 16 344Q6 345 6 337Z"/>
+      <path class="ink" d="M168 350 172 319H201L203 349Q187 363 168 350Z"/>
+      <path class="paper" d="M16 53 13 333Q106 311 185 345Q264 310 374 330L358 49 184 65Z"/>
+      <path class="fine" d="M24 325Q74 314 122 322M198 333Q239 317 293 317M312 317l43 4"/>
+      <path class="gold" d="M71 314 68 368 85 354 101 368 104 312Z"/>
+      <path class="paper" d="M23 41C74 25 139 30 185 53Q259 12 350 38L368 316C312 303 239 306 185 333Q111 298 18 319Z"/>
+      <path class="mint" stroke="none" d="M173 49 185 55Q191 51 203 47 188 130 196 326L185 331 173 326Q181 204 173 49Z"/>
+      <path d="M185 53Q182 201 185 333"/>
+      <path class="fine" d="M31 49q23-7 39-7m8 0h8M215 50q29-11 60-12m47 2 17 4"/>
+    </g>
+    <g id="math-statistics">
+      <path class="mint" d="M45 159V145H64V121H83V92H102V76H121V107H140V136H159V159Z"/>
+      <path class="teal" d="M83 159V92H102V159ZM121 159V107H140V159Z"/>
+      <path class="fine" d="M64 121V159"/>
+      <path d="M36 164Q36 108 38 68M32 159H168"/>
+      <path d="M43 138C79 136 77 60 104 60S128 131 166 133" stroke-width="5"/>
+      <circle class="gold" cx="104" cy="60" r="7"/>
+    </g>
+    <g id="math-calculus" transform="translate(36 9) scale(.83 .9)">
+      <path class="mint" d="M230 157V130Q260 58 290 94V157Z"/>
+      <path class="fine" d="M243 106V157M258 89V157M273 85V157"/>
+      <path d="M211 60V157H343"/>
+      <path d="M224 145.48Q270 18.52 316 145.48" stroke-width="4.6"/>
+      <path d="M257 54.4 339 152.8" stroke="#579f9e" stroke-width="6"/>
+      <circle class="gold" cx="290" cy="94" r="7"/>
+    </g>
+    <g id="math-linear-algebra">
+      <path class="mint" stroke="none" d="M49 288 132 268 159 198 76 218Z"/>
+      <path stroke-dasharray="6 7" d="M76 218 159 198 132 268"/>
+      <path stroke-width="5" d="M49 288 120 271M49 288 72 229"/>
+      <path class="ink" d="M132 268 116 265 119 277ZM76 218 65 230 77 234Z"/>
+      <path stroke="#519ddd" stroke-width="8" d="M49 288 147 208"/>
+      <path class="blue" d="M159 198 138 204 150 218Z"/>
+      <circle class="ink" cx="49" cy="288" r="4"/>
+    </g>
+    <g id="math-optimization">
+      <path class="blue" d="M214 291V249L278 212 314 256 298 291Z"/>
+      <path d="M214 199V291H340"/>
+      <path class="fine" d="m219 255 8-5m-8 15 21-13m-21 23 12-7"/>
+      <path stroke-dasharray="8 7" d="M218 227 307 204.75"/>
+      <circle class="gold" cx="278" cy="212" r="10"/>
+      <circle class="ink" cx="278" cy="212" r="2.5"/>
+    </g>
+    <g id="math-drawing-hand">
+      <path class="paper" d="M397 180C385 157 375 146 356 139L341 135Q334 133 327 142L303 166Q296 174 303 180L321 200 330 222Q334 233 346 230L371 218 388 219Z"/>
+      <g transform="translate(278 212) rotate(-52)">
+        <path class="gold" d="M0 0 26-9H139V9H26Z"/>
+        <path class="paper" d="M0 0 26-9 23 0 26 9Z"/>
+        <path class="ink" d="M0 0 10-4V4Z"/>
+        <path d="M24 0H128" class="fine"/>
+        <path class="mint" d="M125-9H138V9H125Z"/>
+        <path class="blue" d="M138-9H147Q153-9 153-3V4Q153 9 147 9H138Z"/>
+      </g>
+      <path class="paper" d="M365 144Q342 130 330 138L303 151C291 157 297 171 308 169L334 158 345 172"/>
+      <path class="paper" d="M380 215Q367 223 347 231 333 236 329 226 319 228 318 215 306 214 308 203L313 193 300 188Q285 182 294 172 298 168 307 171L337 181 354 172"/>
+      <path d="M313 193 335 202M318 215 337 212M329 226 343 222"/>
+      <path class="fine" d="M300 172Q296 178 302 182L310 184 313 176M348 186q13 5 15 15m-43-46 3 6"/>
+      <path class="mint" d="M362 225 395 172 409 181 376 235Z"/>
+      <path class="blue" d="M412 179Q388 207 372 236L411 264Z"/>
+      <path class="fine" d="m404 205-8 12"/>
+      <circle class="paper" cx="399" cy="238" r="4"/>
+    </g>
+  </g>
+</svg>

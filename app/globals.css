@@ -4064,8 +4064,8 @@ html[lang='fa'] [lang='en'] {
   padding: 0;
 }
 .data-science-page {
-  --ds-red: #ff334c;
-  --ds-blue: #3171ff;
+  --math-paper: #fff1df;
+  --code-paper: #e0f4fc;
   --ds-purple: #b673ff;
   --ds-ink: #f8f3ff;
   background: #080610;
@@ -4093,10 +4093,6 @@ html[lang='fa'] [lang='en'] {
     opacity 900ms ease,
     transform 1400ms cubic-bezier(0.22, 0.61, 0.36, 1),
     filter 900ms ease;
-}
-.ds-foundation-art {
-  opacity: 1;
-  filter: saturate(1.08) contrast(1.05) brightness(0.72);
 }
 .ds-hollow-art {
   opacity: 0;
@@ -4176,144 +4172,87 @@ html[lang='fa'] [lang='en'] {
   line-height: 1.6;
   text-shadow: 0 2px 18px #05030b;
 }
+[dir='rtl'] .data-science-page {
+  --foundation-direction: to left;
+}
+.data-science-page:not(.is-merged) .ds-hero {
+  min-height: 0;
+  background: linear-gradient(
+    var(--foundation-direction, to right),
+    var(--math-paper) 50%,
+    var(--code-paper) 50%
+  );
+  color: #252b29;
+}
+.data-science-page:not(.is-merged) .ds-scene-shade {
+  display: none;
+}
+.data-science-page:not(.is-merged) .ds-scene-heading {
+  position: relative;
+  top: auto;
+  padding-top: 26px;
+}
+.data-science-page:not(.is-merged) .ds-scene-heading :is(h1, p) {
+  color: #252b29;
+  text-shadow: none;
+}
+.data-science-page:not(.is-merged) .ds-scene-heading h1 span {
+  color: #75499d;
+}
 .ds-foundation-map {
-  position: absolute;
+  position: relative;
   z-index: 4;
-  inset: 96px 0 92px;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: center;
-  opacity: 1;
-  transition:
-    opacity 500ms ease,
-    transform 900ms cubic-bezier(0.22, 0.61, 0.36, 1),
-    filter 600ms ease;
+  padding-bottom: 125px;
+  transition: opacity 500ms ease, transform 900ms ease, filter 600ms ease;
 }
-.knowledge-orbit {
-  --orbit-radius: clamp(154px, 14vw, 218px);
-  position: relative;
-  justify-self: center;
-  width: clamp(360px, 39vw, 520px);
-  aspect-ratio: 1;
-}
-.knowledge-orbit-ring {
-  position: absolute;
-  inset: 14%;
-  border-radius: 50%;
-  opacity: 0.82;
-  background: repeating-conic-gradient(
-    from -2deg,
-    color-mix(in srgb, var(--orbit-color) 88%, white) 0deg,
-    var(--orbit-color) calc((360deg / var(--segment-count)) - 5deg),
-    transparent calc((360deg / var(--segment-count)) - 5deg),
-    transparent calc(360deg / var(--segment-count))
-  );
-  -webkit-mask: radial-gradient(
-    circle,
-    transparent 0 61%,
-    #000 62% 68%,
-    transparent 69%
-  );
-  mask: radial-gradient(
-    circle,
-    transparent 0 61%,
-    #000 62% 68%,
-    transparent 69%
-  );
-  filter: drop-shadow(0 0 14px var(--orbit-glow));
-  animation: ds-ring-turn 24s linear infinite;
-}
-.knowledge-orbit-red {
-  --orbit-color: var(--ds-red);
-  --orbit-glow: rgba(255, 39, 70, 0.72);
-}
-.knowledge-orbit-blue {
-  --orbit-color: var(--ds-blue);
-  --orbit-glow: rgba(35, 97, 255, 0.72);
-}
-.knowledge-core {
-  position: absolute;
-  z-index: 3;
-  top: 50%;
-  left: 50%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  width: clamp(220px, 17vw, 275px);
-  aspect-ratio: 1;
-  padding: 18px;
-  border: 2px solid color-mix(in srgb, var(--orbit-color) 72%, white);
-  border-radius: 50%;
-  background:
-    radial-gradient(
-      circle at 32% 24%,
-      rgba(255, 255, 255, 0.28),
-      transparent 24%
-    ),
-    color-mix(in srgb, var(--orbit-color) 38%, rgba(5, 4, 13, 0.84));
-  box-shadow:
-    0 0 24px var(--orbit-glow),
-    0 0 70px color-mix(in srgb, var(--orbit-color) 38%, transparent),
-    inset 0 0 34px color-mix(in srgb, var(--orbit-color) 34%, transparent);
+.ds-foundation {
+  padding: 12px clamp(16px, 2.5vw, 52px) 0;
   text-align: center;
-  transform: translate(-50%, -50%);
-  animation: ds-core-pulse 2.8s ease-in-out infinite;
 }
-.knowledge-core svg {
-  color: #fff;
-  filter: drop-shadow(0 0 8px var(--orbit-color));
+.ds-workbench {
+  display: block;
+  width: min(100%, 79svh, 800px);
+  height: auto;
+  margin: 0 auto 12px;
 }
-.knowledge-core h2 {
-  color: #fff;
-  font: 700 clamp(1.1rem, 1.35vw, 1.55rem) / 1.08 var(--font-display);
-  white-space: nowrap;
-  text-shadow: 0 0 20px var(--orbit-color);
+.ds-foundation h2 {
+  font: 700 clamp(1.7rem, 2.4vw, 2.5rem) / 1.15 var(--font-display);
+  color: #252b29;
 }
-.knowledge-orbit-items {
-  position: absolute;
-  inset: 0;
-  padding: 0;
-  margin: 0;
-  list-style: none;
-}
-.knowledge-orbit-items li {
-  position: absolute;
-  z-index: 4;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%) rotate(var(--orbit-angle))
-    translateY(calc(var(--orbit-radius) * -1));
-}
-.knowledge-orbit-items li > span {
+.ds-foundation ul {
   display: flex;
-  align-items: center;
-  gap: 8px;
-  width: max-content;
-  max-width: 188px;
-  min-height: 38px;
-  padding: 7px 10px;
-  border: 1px solid color-mix(in srgb, var(--orbit-color) 58%, transparent);
-  border-radius: 7px;
-  background: rgba(7, 5, 15, 0.76);
-  color: #eee9f3;
-  font-size: clamp(0.7rem, 1vw, 0.82rem);
-  font-weight: 650;
-  line-height: 1.25;
-  box-shadow: 0 0 18px color-mix(in srgb, var(--orbit-color) 20%, transparent);
-  backdrop-filter: blur(10px);
-  transform: rotate(var(--orbit-counter-angle));
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 16px;
+  max-width: 700px;
+  margin: 14px auto 0;
+  padding: 0;
+  list-style: none;
+  font-size: clamp(0.8rem, 1vw, 1rem);
+  line-height: 1.5;
+  font-weight: 600;
 }
-.knowledge-orbit-items b {
-  color: var(--orbit-color);
-  font: 700 0.66rem var(--font-display);
-  letter-spacing: 0.06em;
+.ds-foundation li {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.ds-foundation li::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #c15238;
+}
+.ds-programming li::before {
+  background: #27679d;
 }
 .ds-merge-button {
   position: absolute;
   z-index: 8;
-  bottom: -57px;
+  bottom: 24px;
   left: 50%;
   display: grid;
   place-items: center;
@@ -4382,11 +4321,6 @@ html[lang='fa'] [lang='en'] {
 }
 .is-merging .ds-foundation-map {
   pointer-events: none;
-}
-.is-merged .ds-foundation-art {
-  opacity: 0;
-  transform: scale(1.13);
-  filter: saturate(1.5) blur(12px);
 }
 .is-merged .ds-hollow-art {
   opacity: 1;
@@ -4776,7 +4710,7 @@ html[lang='fa'] [lang='en'] {
 [dir='rtl'] .ds-progression svg {
   transform: rotate(180deg);
 }
-html[lang='fa'] .knowledge-core h2,
+html[lang='fa'] .ds-foundation h2,
 html[lang='fa'] .ds-data-sphere strong,
 html[lang='fa'] .ds-scene-heading h1,
 html[lang='fa'] .ds-detail-intro > h2,
@@ -4787,15 +4721,6 @@ html[lang='fa'] .ds-path-heading h2 {
 @keyframes ds-ring-turn {
   to {
     transform: rotate(360deg);
-  }
-}
-@keyframes ds-core-pulse {
-  0%,
-  100% {
-    transform: translate(-50%, -50%) scale(0.98);
-  }
-  50% {
-    transform: translate(-50%, -50%) scale(1.04);
   }
 }
 @keyframes ds-merge-call {
@@ -4890,15 +4815,29 @@ html[lang='fa'] .ds-path-heading h2 {
     transform: scale(0.72);
   }
 }
+@media (min-width: 901px) and (max-height: 850px) {
+  .data-science-page:not(.is-merged) .ds-scene-heading {
+    padding-top: 16px;
+  }
+  .data-science-page:not(.is-merged) .ds-scene-heading h1 {
+    font-size: 2.5rem;
+  }
+  .ds-workbench {
+    width: min(100%, 66svh);
+    margin-bottom: 6px;
+  }
+  .ds-foundation ul {
+    margin-top: 8px;
+  }
+  .ds-foundation-map {
+    padding-bottom: 106px;
+  }
+  .ds-merge-button {
+    min-height: 66px;
+    bottom: 17px;
+  }
+}
 @media (max-width: 1180px) {
-  .knowledge-orbit {
-    --orbit-radius: clamp(144px, 14vw, 178px);
-    width: clamp(330px, 42vw, 430px);
-  }
-  .knowledge-orbit-items li > span {
-    max-width: 150px;
-    font-size: 0.7rem;
-  }
   .ds-scene-heading {
     width: min(480px, calc(100% - 330px));
   }
@@ -4929,60 +4868,25 @@ html[lang='fa'] .ds-path-heading h2 {
   .ds-scene-heading > p:last-child {
     display: none;
   }
-  .ds-foundation-map {
-    position: relative;
-    inset: auto;
-    grid-template-columns: 1fr;
-    gap: 18px;
-    padding: 350px 20px 128px;
+  .data-science-page:not(.is-merged) .ds-hero {
+    background: var(--code-paper);
   }
-  .knowledge-orbit {
-    width: min(100%, 560px);
-    aspect-ratio: auto;
-    padding: 24px;
-    border: 1px solid color-mix(in srgb, var(--orbit-color) 44%, transparent);
-    border-radius: 14px;
-    background:
-      radial-gradient(
-        circle at 50% 0,
-        color-mix(in srgb, var(--orbit-color) 20%, transparent),
-        transparent 46%
-      ),
-      rgba(15, 12, 25, 0.88);
-    box-shadow: 0 0 34px color-mix(in srgb, var(--orbit-color) 12%, transparent);
-  }
-  .knowledge-orbit-ring {
-    display: none;
-  }
-  .knowledge-core {
-    position: relative;
-    top: auto;
-    left: auto;
-    width: min(230px, 72vw);
-    margin: 0 auto 26px;
-    transform: none;
-    animation: none;
-  }
-  .knowledge-orbit-items {
-    position: relative;
-    inset: auto;
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
-  }
-  .knowledge-orbit-items li {
-    position: static;
-    transform: none;
-  }
-  .knowledge-orbit-items li > span {
+  .data-science-page:not(.is-merged) .ds-scene-heading {
     width: 100%;
-    max-width: none;
-    min-height: 48px;
-    font-size: 0.78rem;
-    transform: none;
+    padding: 82px 16px 0;
+    background: var(--math-paper);
   }
-  .ds-merge-button {
-    bottom: 30px;
+  .ds-foundation-map {
+    grid-template-columns: 1fr;
+  }
+  .ds-foundation {
+    padding: 24px 18px;
+  }
+  .ds-mathematics {
+    background: var(--math-paper);
+  }
+  .ds-workbench {
+    width: min(100%, 620px);
   }
   .is-merged .ds-hero {
     min-height: 720px;
@@ -5031,15 +4935,6 @@ html[lang='fa'] .ds-path-heading h2 {
   .ds-scene-heading h1 {
     font-size: 2.1rem;
   }
-  .ds-foundation-map {
-    padding-inline: 14px;
-  }
-  .knowledge-orbit {
-    padding: 20px 14px;
-  }
-  .knowledge-orbit-items {
-    grid-template-columns: 1fr;
-  }
   .ds-reset-button {
     top: auto;
     right: auto;
@@ -5079,8 +4974,6 @@ html[lang='fa'] .ds-path-heading h2 {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .knowledge-orbit-ring,
-  .knowledge-core,
   .ds-merge-button,
   .ds-hollow-art,
   .ds-purple-stage,

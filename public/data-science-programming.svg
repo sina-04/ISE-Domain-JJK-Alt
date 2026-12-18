@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" role="img" aria-labelledby="compute-title compute-desc">
+  <title id="compute-title">The data science workbench</title>
+  <desc id="compute-desc">A Jupyter notebook reads data with Python and pandas and plots a regression with seaborn. A SQL database feeds the laptop beside books on R, NumPy, scikit-learn and Power BI.</desc>
+  <style>
+    .ink{fill:#252b29}.paper{fill:#fffefa}.blue{fill:#519ddd}.mint{fill:#a2dbce}.teal{fill:#579f9e}.gold{fill:#f5d57e}.fine{stroke-width:2}
+    text{font:bold 23px Arial,sans-serif;fill:#252b29;stroke:none}
+    .code{font:bold 19px monospace}
+  </style>
+  <defs>
+    <g id="compute-row">
+      <path class="paper" d="M5 0H319L324 12H0Z"/>
+      <path d="M33 0 29 12M61 0 58 12M89 0 87 12M117 0 116 12M145 0V12M173 0V12M201 0 202 12M229 0 231 12M257 0 260 12M285 0 289 12"/>
+    </g>
+    <g id="compute-disk">
+      <path class="mint" d="M0 0H140V45C140 77 0 77 0 45Z"/>
+      <ellipse class="paper" cx="70" rx="70" ry="23"/>
+      <circle class="gold" cx="22" cy="39" r="6"/>
+      <path class="fine" d="M40 43q23 7 62 1m-62 7q16 4 33 4"/>
+    </g>
+  </defs>
+  <g stroke="#252b29" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g id="compute-wire">
+      <path d="M57 283C47 234 110 278 122 232M110 196Q111 237 152 232" stroke-width="11"/>
+      <path d="M57 283C47 234 110 278 122 232M110 196Q111 237 152 232" stroke="#f5d57e" stroke-width="4"/>
+    </g>
+    <g id="compute-laptop">
+      <path class="blue" d="M139 272 143 43Q143 24 164 24H534Q553 24 552 42L547 272Z"/>
+      <path class="paper" d="M155 255 159 42H536L532 255Z"/>
+      <path class="mint" d="M139 272H547L591 352Q597 371 577 371H103Q83 371 91 352Z"/>
+      <path class="teal" d="M91 352H591Q597 371 577 371H103Q83 371 91 352Z"/>
+      <g class="fine">
+        <use href="#compute-row" x="182" y="283"/>
+        <use href="#compute-row" x="182" y="302"/>
+        <path class="paper" d="M284 322H393L404 346H273Z"/>
+      </g>
+      <path class="ink" d="M149 266H232V274H149ZM451 266H534V274H451Z"/>
+    </g>
+    <g id="compute-notebook">
+      <path class="mint" d="M159 42H536V80H158Z"/>
+      <circle class="gold" cx="178" cy="61" r="7"/>
+      <text x="195" y="69">Jupyter</text>
+      <text x="438" y="69">Python</text>
+      <path d="M173 98H180V126H173M198 98H191V126H198" class="fine"/>
+      <text class="code" x="209" y="107">df = pd.read_csv("data.csv")</text>
+      <text class="code" x="209" y="133">sns.regplot(df, x="x", y="y")</text>
+      <path class="fine" d="M168 147H519"/>
+      <g id="compute-data" transform="translate(189 156)">
+        <path class="gold" d="M0 0H127V27H0Z"/>
+        <path class="fine" d="M0 0V87H127V0M63 0V87M0 57H127"/>
+        <text class="code" x="24" y="20">x</text><text class="code" x="88" y="20">y</text>
+        <text class="code" x="18" y="49">12</text><text class="code" x="81" y="49">31</text>
+        <text class="code" x="18" y="79">29</text><text class="code" x="81" y="79">46</text>
+      </g>
+      <g id="compute-fit" transform="translate(343 142) scale(1.12 .92)">
+        <path d="M16 20V108H153"/>
+        <path d="M27 96 146 19" stroke="#519ddd" stroke-width="6"/>
+        <g class="ink" stroke="none">
+          <circle cx="34" cy="77" r="5"/><circle cx="51" cy="94" r="5"/><circle cx="64" cy="60" r="5"/>
+          <circle cx="90" cy="64" r="5"/><circle cx="95" cy="38" r="5"/><circle cx="123" cy="51" r="5"/>
+          <circle cx="139" cy="26" r="5"/>
+        </g>
+      </g>
+    </g>
+    <g id="compute-database" transform="translate(17 83)">
+      <use href="#compute-disk" y="93"/>
+      <use href="#compute-disk" y="46"/>
+      <use href="#compute-disk"/>
+      <text x="45" y="8">SQL</text>
+      <path d="M21-36 11-50M53-41 51-65M89-39 97-53"/>
+    </g>
+    <g id="compute-library" transform="translate(489 203)">
+      <g transform="translate(9 110)">
+        <rect class="blue" width="188" height="47" rx="9"/>
+        <path d="M14 1V46M174 1V46"/>
+        <text x="37" y="32">Power BI</text>
+      </g>
+      <g transform="translate(-12 66)">
+        <rect class="gold" width="203" height="44" rx="8"/>
+        <path class="fine" d="M15 0V44M21 0V44M182 0V44M188 0V44"/>
+        <text x="37" y="30">scikit-learn</text>
+      </g>
+      <g transform="translate(26 23)">
+        <rect class="mint" width="178" height="43" rx="8"/>
+        <path d="M14 1V42M165 1V42"/>
+        <text x="46" y="30">NumPy</text>
+      </g>
+      <g transform="translate(12 -21)">
+        <rect class="paper" width="180" height="44" rx="8"/>
+        <path class="fine" d="M15 0V44M21 0V44M158 0V44M164 0V44"/>
+        <text x="49" y="30">pandas</text>
+      </g>
+    </g>
+    <g id="compute-mug" transform="translate(572 92)">
+      <path class="blue" d="M76 11C144-6 129 75 78 65V51C110 51 115 18 80 28Z"/>
+      <path class="blue" d="M0 0H89L82 76Q80 90 44 90T7 76Z"/>
+      <ellipse class="paper" cx="44.5" rx="44.5" ry="12"/>
+      <ellipse class="ink" cx="44" cy="3" rx="33" ry="6"/>
+      <text x="28" y="67" style="font:bold 45px Georgia;fill:white">R</text>
+      <path class="fine" d="M31-24C6-44 48-47 29-72M54-23C35-38 72-43 55-62"/>
+    </g>
+    <g id="compute-mouse" transform="translate(25 287) rotate(-12)">
+      <path class="gold" d="M0 37Q0 0 33 0T66 37V61Q66 96 33 96T0 61Z"/>
+      <path d="M0 37H66M33 0V37"/>
+      <rect x="28" y="13" width="10" height="18" rx="5" class="paper"/>
+    </g>
+  </g>
+</svg>
