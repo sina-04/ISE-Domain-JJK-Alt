@@ -1,5 +1,5 @@
 ---
-name: ISE Domain — JJK field guide
+name: ISE Domain — engineering field guide
 description: Bilingual Industrial and Systems Engineering catalog with four independent light and dark styles.
 colors:
   graphite-dark-background: "#15181b"
@@ -273,22 +273,22 @@ components:
     width: "min(320px, calc(100vw - 24px))"
 ---
 
-# Design System: ISE Domain — JJK field guide
+# Design System: ISE Domain — engineering field guide
 
 ## Overview
 
-**Creative North Star: "JJK field guide"**
+**Creative North Star: "engineering field guide"**
 
-The Japanese-inspired JJK field guide pairs compact engineering headings with a readable bilingual catalog. Students explore courses, graduate pathways, tools, resources, and careers, then inspect their details. Supplied artwork identifies established subject domains; the approved appearance comparison changes ordinary interface colors while retaining the existing composition, fonts, content, and artwork.
+The engineering field guide pairs compact engineering headings with a readable bilingual catalog. Students explore courses, graduate pathways, tools, resources, and careers, then inspect their details. Supplied artwork identifies established subject domains; the approved appearance comparison changes ordinary interface colors while retaining the existing composition, fonts, content, and artwork.
 
-Four selectable styles share the same hierarchy and interaction grammar. Each has a complete light and dark palette. Existing JJK illustration, fire, and cinematic color grading remain authored media; surrounding reading surfaces and controls follow semantic roles. ENERGY 2 / RHYTHM 3 / MOTION 2 remains the recorded direction, with the requested Sukuna sequence an explicit cinematic exception.
+Five selectable styles share the same structure and support light and dark modes. Navy + Gold in light mode is the default.
 
 **Key Characteristics:**
 
 - Bilingual English/Persian reading with logical spacing and RTL-aware controls.
 - Numbered editorial directories, compact destination rows, and filled career-domain groups.
 - Four independent styles, each with complete light and dark semantic roles.
-- Preserved JJK artwork, local Persian fonts, and optional cinematic motion.
+- Engineering illustrations, local Persian fonts and optional motion.
 
 This document merges the approved four-style comparison with the incumbent structural decisions. Source authority: `app/themes.css`, loaded after `app/globals.css`, `app/editorial.css`, and `app/domain-trees.css`; font loading in `app/layout.tsx`; persistence in `lib/style-preferences.ts`; and menu behavior in `components/style-switcher.tsx`. Durable product facts are recorded in `PRODUCT.md`; the visual system is grounded in the existing document and current source.
 
@@ -329,7 +329,6 @@ The no-JavaScript and first-visit default is graphite/dark. The before-paint boo
 
 ### Color history
 
-The original approved JJK field guide used the eight supplied purples (`#10002b`, `#240046`, `#3c096c`, `#5a189a`, `#7b2cbf`, `#9d4edd`, `#c77dff`, `#e0aaff`) and a pale-purple reading theme. That is historical context, superseded for ordinary UI by the four semantic styles. Preserved cinematic/artwork colors are intentional exceptions.
 
 ## Typography
 
@@ -412,22 +411,22 @@ A labeled trigger displays the current style at wider widths. The portaled radio
 
 Theme changes retain the radial reveal from the clicked toggle (520ms), guarded against rapid clicks. The active Web Animations implementation in `components/domain-app.tsx` fades and lifts offscreen sections once (420ms / 16px), with keyboard-focus visibility and reduced-motion bypasses. Already visible content is immediate. Legacy stylesheet reveal declarations are not the active component behavior.
 
-Japanese principles remain manually controlled. Sukuna retains the requested full sequence (23 seconds), wallpaper, fire, subtitles, circular reveal, and original audio. Effects default on, can be switched off, and provide a focused skip action and Escape handling. Reduced motion bypasses the cinematic sequence. Ordinary controls and reading surfaces around the Data Science cinematic hero follow semantic styles; its authored hero remains intact.
+Japanese principles remain manually controlled. Preserve the Kanji in the course artwork and footer.
 
 ## Do's and Don'ts
 
 ### Do:
 
 - **Do** bind ordinary UI to semantic roles and check all eight style/mode combinations.
-- **Do** preserve existing layout, content, fonts, JJK artwork, citations, URL filters, and real document links.
+- **Do** preserve existing layout, content, fonts, engineering artwork, citations, URL filters, and real document links.
 - **Do** use logical inline spacing and RTL-aware directional controls for Persian.
-- **Do** retain focused skip controls, Escape handling, and reduced-motion bypasses for the cinematic sequence.
+- **Do** respect reduced-motion preferences and support Escape in the navigation drawer.
 - **Do** derive displayed counts from the typed catalog and retain explicit unrated AI-exposure states.
 
 ### Don't:
 
 - **Don't** restore the historical purple palette as a global surface or control requirement.
-- **Don't** recolor authored illustrations or cinematic fire to match the selected style.
+- **Don't** recolor authored illustrations to match the selected style.
 - **Don't** replace the existing directory and career hierarchy with repeated feature tiles or monument statistics.
 - **Don't** add blur to the supplied artwork or use utility glyphs as a substitute for the supplied logo and social marks.
 - **Don't** promote legacy kickers or overlines into a reusable typography role.

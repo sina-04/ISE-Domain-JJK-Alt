@@ -119,7 +119,6 @@ export function DomainOverview({ locale }: { locale: Locale }) {
     <div className="domain-overview">
       <div className="edition-line">
         <span>{t('A student’s field guide', 'راهنمای دانشجویی')}</span>
-        <span>{t('Jujutsu Kaisen edition', 'نسخه جوجوتسو کایسن')}</span>
       </div>
       <section className="field-introduction" aria-labelledby="overview-title">
         <div className="field-introduction-copy">
@@ -155,11 +154,14 @@ export function DomainOverview({ locale }: { locale: Locale }) {
         </div>
         <figure className="field-artwork">
           <img
-            src={withBasePath('/JJK-all-in-one.svg')}
-            width="960"
-            height="640"
+            src={withBasePath('/ise-systems-poster.svg')}
+            width="1000"
+            height="670"
             fetchPriority="high"
-            alt=""
+            alt={t(
+              'Engineers coordinate scheduling, quality control, automated production and delivery around a giant clockwork gear.',
+              'مهندسان در کنار چرخ‌دنده‌ای ساعت‌مانند، زمان‌بندی، کنترل کیفیت، تولید خودکار و توزیع را هماهنگ می‌کنند.',
+            )}
           />
           <figcaption>
             <span lang="ja" aria-hidden="true">
@@ -178,7 +180,7 @@ export function DomainOverview({ locale }: { locale: Locale }) {
         <div className="directory-heading">
           <div>
             <p className="section-index">
-              <span className="section-number">{t('01 / ', '۰۱ / ')}</span>
+              <span className="section-number">{t('1 / ', '۱ / ')}</span>
               {t('The subject directory', 'فهرست حوزه‌ها')}
             </p>
             <h2 id="directory-title">
@@ -208,12 +210,7 @@ export function DomainOverview({ locale }: { locale: Locale }) {
                 </div>
                 <div className="field-entry-content">
                   <div className="field-entry-meta">
-                    <span>
-                      {formatNumber(index + 1, locale).padStart(
-                        2,
-                        fa ? '۰' : '0',
-                      )}
-                    </span>
+                    <span>{formatNumber(index + 1, locale)}</span>
                     <span>
                       {formatNumber(count, locale)} {t('courses', 'درس')}
                     </span>
@@ -233,7 +230,7 @@ export function DomainOverview({ locale }: { locale: Locale }) {
       <section className="next-directory" aria-labelledby="next-title">
         <div className="next-introduction">
           <p className="section-index">
-            <span className="section-number">{t('02 / ', '۰۲ / ')}</span>
+            <span className="section-number">{t('2 / ', '۲ / ')}</span>
             {t('Beyond the curriculum', 'فراتر از برنامه درسی')}
           </p>
           <h2 id="next-title">
@@ -256,7 +253,7 @@ export function DomainOverview({ locale }: { locale: Locale }) {
               className="next-destination"
             >
               <span className="destination-number" aria-hidden="true">
-                {formatNumber(index + 1, locale).padStart(2, fa ? '۰' : '0')}
+                {formatNumber(index + 1, locale)}
               </span>
               <div>
                 <h3>{destination.title}</h3>
@@ -274,7 +271,7 @@ export function DomainOverview({ locale }: { locale: Locale }) {
         </div>
         <div className="industry-copy" aria-live="polite" aria-atomic="true">
           <p className="section-index">
-            <span className="section-number">{t('03 / ', '۰۳ / ')}</span>
+            <span className="section-number">{t('3 / ', '۳ / ')}</span>
             {t('Notes from Japanese industry', 'یادداشت‌هایی از صنعت ژاپن')} ·{' '}
             {current.name[language]}
           </p>

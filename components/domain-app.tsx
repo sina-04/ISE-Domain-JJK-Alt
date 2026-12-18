@@ -10,6 +10,7 @@ import {
   useSyncExternalStore,
   type MouseEvent,
 } from 'react';
+import { Dialog } from '@base-ui/react/dialog';
 import { flushSync } from 'react-dom';
 import { ArrowUp, Globe2, Menu, Moon, Sun, X } from 'lucide-react';
 import Link from '@/components/site-link';
@@ -68,7 +69,7 @@ export function DomainApp({
   const [activeSection, setActiveSection] = useState(section);
   const [menu, setMenu] = useState(false);
   const themeTransition = useRef(false);
-  const menuButton = useRef<HTMLButtonElement | null>(null);
+
   useEffect(() => {
     document.documentElement.lang = locale;
     document.documentElement.dir = fa ? 'rtl' : 'ltr';
@@ -90,14 +91,12 @@ export function DomainApp({
 
   useEffect(() => {
     if (!menu) return;
-    const closeOnEscape = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') {
-        setMenu(false);
-        menuButton.current?.focus();
-      }
+    const desktop = window.matchMedia('(min-width: 801px)');
+    const onResize = () => {
+      if (desktop.matches) setMenu(false);
     };
-    document.addEventListener('keydown', closeOnEscape);
-    return () => document.removeEventListener('keydown', closeOnEscape);
+    desktop.addEventListener('change', onResize);
+    return () => desktop.removeEventListener('change', onResize);
   }, [menu]);
 
   useEffect(() => {
@@ -215,6 +214,20 @@ export function DomainApp({
     }
   }
 
+  const navLinks = navigation.map(([id, en, per], index) => (
+    <Link
+      key={id}
+      href={href(id)}
+      onClick={() => setMenu(false)}
+      aria-current={activeSection === id ? 'page' : undefined}
+      className={activeSection === id ? 'active' : ''}
+    >
+      <span className="nav-index" aria-hidden="true">
+        {(index + 1).toLocaleString(locale)}
+      </span>
+      {t(en, per)}
+    </Link>
+  ));
   return (
     <div
       id="top"
@@ -290,44 +303,42 @@ export function DomainApp({
                 <Moon size={19} aria-hidden="true" />
               )}
             </button>
-            <button
-              type="button"
-              ref={menuButton}
-              className="icon-button menu-button"
-              onClick={() => setMenu(!menu)}
-              aria-expanded={menu}
-              aria-controls="primary-navigation"
-              aria-label={t('Toggle navigation', 'باز کردن فهرست')}
-            >
-              {menu ? (
-                <X size={20} aria-hidden="true" />
-              ) : (
+            <Dialog.Root open={menu} onOpenChange={setMenu}>
+              <Dialog.Trigger className="icon-button menu-button">
                 <Menu size={20} aria-hidden="true" />
-              )}
-              <span>{t('Menu', 'فهرست')}</span>
-            </button>
+                <span>{t('Menu', 'فهرست')}</span>
+              </Dialog.Trigger>
+              <Dialog.Portal>
+                <Dialog.Backdrop className="nav-shade" />
+                <Dialog.Popup
+                  className="mobile-drawer editorial-shell"
+                  dir={fa ? 'rtl' : 'ltr'}
+                >
+                  <div className="drawer-title">
+                    <Dialog.Title>{t('Menu', 'فهرست')}</Dialog.Title>
+                    <Dialog.Close
+                      className="icon-button"
+                      aria-label={t('Close menu', 'بستن فهرست')}
+                    >
+                      <X size={20} />
+                    </Dialog.Close>
+                  </div>
+                  <SiteSearch locale={locale} />
+                  <nav aria-label={t('Main navigation', 'ناوبری اصلی')}>
+                    {navLinks}
+                  </nav>
+                </Dialog.Popup>
+              </Dialog.Portal>
+            </Dialog.Root>
           </div>
           <SiteSearch locale={locale} />
         </div>
         <nav
           id="primary-navigation"
           aria-label={t('Main navigation', 'ناوبری اصلی')}
-          className={menu ? 'main-nav open' : 'main-nav'}
+          className="main-nav"
         >
-          {navigation.map(([id, en, per], index) => (
-            <Link
-              key={id}
-              href={href(id)}
-              onClick={() => setMenu(false)}
-              aria-current={activeSection === id ? 'page' : undefined}
-              className={activeSection === id ? 'active' : ''}
-            >
-              <span className="nav-index" aria-hidden="true">
-                {String(index + 1).padStart(2, '0')}
-              </span>
-              {t(en, per)}
-            </Link>
-          ))}
+          {navLinks}
         </nav>
       </header>
       <main id="main" className="main-content" tabIndex={-1}>
@@ -359,8 +370,8 @@ export function DomainApp({
           </Link>
           <p>
             {t(
-              'Engineering, anime & Japanese industry. A personal field guide.',
-              'مهندسی، انیمه و صنعت ژاپن؛ یک راهنمای شخصی.',
+              'A student guide to industrial and systems engineering.',
+              'راهنمای دانشجویی مهندسی صنایع و سیستم‌ها.',
             )}
           </p>
           <a className="back-to-top" href="#top">

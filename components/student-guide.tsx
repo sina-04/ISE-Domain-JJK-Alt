@@ -1,13 +1,21 @@
 'use client';
 /* Supplied vector artwork needs no raster optimization. */
 /* eslint-disable @next/next/no-img-element */
-import { useSyncExternalStore, useState, type ReactNode } from 'react';
+import {
+  useEffect,
+  useRef,
+  useSyncExternalStore,
+  useState,
+  type ReactNode,
+} from 'react';
 import {
   ArrowUpRight,
   GraduationCap,
   ListChecks,
   Link2,
   ChevronDown,
+  ChevronLeft,
+  ChevronRight,
   Calculator,
   Settings,
   Wrench,
@@ -21,8 +29,6 @@ import {
   BookOpen,
   Landmark,
   Mail,
-  Users,
-  Handshake,
   TriangleAlert,
   Lightbulb,
   Send,
@@ -164,11 +170,97 @@ function Checklist({ locale }: { locale: Locale }) {
   );
 }
 
+function MemberRow({
+  locale,
+  title,
+  people,
+}: {
+  locale: Locale;
+  title: string;
+  people: typeof g.boardMembers;
+}) {
+  const fa = locale === 'fa';
+  const t = (en: string, per: string) => (fa ? per : en);
+  const row = useRef<HTMLDivElement>(null);
+  const [edges, setEdges] = useState({ start: true, end: true });
+  useEffect(() => {
+    const list = row.current;
+    if (!list) return;
+    const update = () => {
+      const offset = Math.abs(list.scrollLeft);
+      setEdges({
+        start: offset < 1,
+        end: offset + list.clientWidth >= list.scrollWidth - 1,
+      });
+    };
+    const observer = new ResizeObserver(update);
+    observer.observe(list);
+    list.addEventListener('scroll', update);
+    return () => {
+      observer.disconnect();
+      list.removeEventListener('scroll', update);
+    };
+  }, []);
+  const scrollMembers = (direction: number) => {
+    const list = row.current;
+    if (!list) return;
+    list.scrollBy({
+      left: direction * (fa ? -1 : 1) * list.clientWidth * 0.85,
+    });
+  };
+  return (
+    <div className="member-group">
+      <div className="member-heading">
+        <h3>{title}</h3>
+        {(!edges.start || !edges.end) && (
+          <div className="member-controls">
+            <button
+              type="button"
+              disabled={edges.start}
+              aria-label={t('Previous members', 'اعضای قبلی')}
+              onClick={() => scrollMembers(-1)}
+            >
+              {fa ? <ChevronRight /> : <ChevronLeft />}
+            </button>
+            <button
+              type="button"
+              disabled={edges.end}
+              aria-label={t('Next members', 'اعضای بعدی')}
+              onClick={() => scrollMembers(1)}
+            >
+              {fa ? <ChevronLeft /> : <ChevronRight />}
+            </button>
+          </div>
+        )}
+      </div>
+      <div ref={row} className="guide-members">
+        {people.map((person) => (
+          <article key={person.name.en}>
+            <img
+              src={withBasePath('/' + person.avatar + '.svg')}
+              alt=""
+              width="58"
+              height="58"
+              loading="lazy"
+            />
+            <h4>{person.name[locale]}</h4>
+            <p>{person.role[locale]}</p>
+            {person.handle && (
+              <a dir="ltr" href={'https://t.me/' + person.handle.slice(1)}>
+                {person.handle}
+              </a>
+            )}
+          </article>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export function StudentGuide({ locale }: { locale: Locale }) {
   const fa = locale === 'fa';
   const t = (en: string, per: string) => (fa ? per : en);
-  const num = (i: number) =>
-    new Intl.NumberFormat(locale, { minimumIntegerDigits: 2 }).format(i + 1);
+  const num = (i: number) => (i + 1).toLocaleString(locale);
   const section = (i: number, children: ReactNode) => (
     <section id={ids[i]} aria-labelledby={ids[i] + '-title'}>
       <h2 id={ids[i] + '-title'}>
@@ -215,28 +307,6 @@ export function StudentGuide({ locale }: { locale: Locale }) {
           </a>
         );
       })}
-    </div>
-  );
-  const group = (start: number, end: number) => (
-    <div className="guide-grid">
-      {g.people.slice(start, end).map((person) => (
-        <article key={person.name.en}>
-          <img
-            src={withBasePath('/' + person.avatar + '.svg')}
-            alt=""
-            width="90"
-            height="90"
-            loading="lazy"
-          />
-          <h4>{person.name[locale]}</h4>
-          <p>{person.role[locale]}</p>
-          {person.handle && (
-            <a dir="ltr" href={'https://t.me/' + person.handle.slice(1)}>
-              {person.handle}
-            </a>
-          )}
-        </article>
-      ))}
     </div>
   );
   return (
@@ -385,16 +455,16 @@ export function StudentGuide({ locale }: { locale: Locale }) {
       {section(
         5,
         <>
-          <h3>
-            <Users />
-            {g.executive[locale]}
-          </h3>
-          {group(0, 5)}
-          <h3>
-            <Handshake />
-            {g.mentors[locale]}
-          </h3>
-          {group(5, 8)}
+          <MemberRow
+            title={g.executive[locale]}
+            locale={locale}
+            people={g.boardMembers}
+          />
+          <MemberRow
+            title={g.mentors[locale]}
+            locale={locale}
+            people={g.roshanaMembers}
+          />
         </>,
       )}
       {section(

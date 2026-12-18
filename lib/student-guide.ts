@@ -310,9 +310,9 @@ export const guide = {
   },
   mentors: {
     en: 'Roshana mentors',
-    fa: 'همیارهای روشنا',
+    fa: 'همیار‌های روشنا',
   },
-  people: [
+  boardMembers: [
     {
       name: {
         en: 'Melina Shourangiz',
@@ -373,6 +373,8 @@ export const guide = {
       avatar: 'student-male',
       handle: null,
     },
+  ],
+  roshanaMembers: [
     {
       name: {
         en: 'Alireza Bolandi',

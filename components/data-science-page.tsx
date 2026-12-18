@@ -298,7 +298,7 @@ export function DataSciencePage({ locale }: { locale: Locale }) {
             <ol className="ds-entry-steps">
               {career.entrySteps[locale].map((step, index) => (
                 <li key={step}>
-                  <span>{String(index + 1).padStart(2, '0')}</span>
+                  <span>{(index+1).toLocaleString(locale)}</span>
                   <p>{step}</p>
                 </li>
               ))}

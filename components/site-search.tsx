@@ -105,7 +105,6 @@ export function SiteSearch({ locale }: { locale: Locale }) {
         }}
       >
         <ComboboxInput
-          id="site-topic-search"
           className="site-search-input"
           aria-label={t('Search topics', 'جست‌وجوی موضوعات')}
           placeholder={t('Search…', 'جست‌وجو…')}

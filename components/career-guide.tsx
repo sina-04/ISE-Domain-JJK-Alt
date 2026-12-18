@@ -32,10 +32,9 @@ import type { Locale } from '@/lib/domain-config';
 import { resourcesForCareer } from '@/lib/resources';
 import { AIExposurePanel } from '@/components/ai-exposure';
 
-function formatNumber(value: number, locale: Locale, minimumIntegerDigits = 1) {
+function formatNumber(value: number, locale: Locale) {
   return new Intl.NumberFormat(locale === 'fa' ? 'fa-IR' : 'en-US', {
     useGrouping: false,
-    minimumIntegerDigits,
   }).format(value);
 }
 
@@ -150,7 +149,7 @@ export function CareerGuide({
                   key={track.id}
                 >
                   <div className="career-tree-track-heading">
-                    <span>{formatNumber(trackIndex + 1, locale, 2)}</span>
+                    <span>{formatNumber(trackIndex + 1, locale)}</span>
                     <strong>{track.name[locale]}</strong>
                   </div>
                   <div className="career-tree-domain-columns">

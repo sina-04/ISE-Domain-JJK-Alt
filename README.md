@@ -2,9 +2,9 @@
   <img src="./public/readme-cover.svg" alt="ISE Domain — Industrial and Systems Engineering" width="100%" />
 </p>
 
-# ISE Domain · JJK Alt
+# ISE Domain
 
-A bilingual, responsive field guide to Industrial and Systems Engineering, with the supplied Jujutsu Kaisen artwork. Built on React 19 / TypeScript / vinext / Tailwind / Sites.
+A bilingual, responsive field guide to Industrial and Systems Engineering. Built on React 19 / TypeScript / vinext / Tailwind / Sites.
 
 The overview welcomes new students in English and Persian. Courses uses a subject directory, catalog-derived course counts, and editorial links to graduate pathways, careers, tools, and reading. `DESIGN.md` records the visual system and design decisions. `app/editorial.css` defines the supplied purple palette; `app/domain-trees.css` styles the Mathematics hierarchy, filled career-domain boxes, the complete career overview tree, and restored motion details.
 
@@ -45,7 +45,7 @@ Module links use native document navigation through `components/site-link.tsx`. 
 
 ## Replace backgrounds
 
-Edit `categories` in `lib/domain-config.ts` to change the shared subject illustration and accent for the overview, curriculum and course profiles. The overview cover uses `JJK-all-in-one.svg`. Data Science uses `data-science-mathematics.svg` and `data-science-programming.svg`. `factory.svg` is the header logo.
+Edit `categories` in `lib/domain-config.ts` to change the shared subject illustration and accent for the overview, curriculum and course profiles. The Courses cover uses `ise-systems-poster.svg`. Data Science uses `data-science-mathematics.svg` and `data-science-programming.svg`. `factory.svg` is the header logo.
 
 ## Validation
 

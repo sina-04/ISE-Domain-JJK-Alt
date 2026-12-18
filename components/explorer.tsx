@@ -1061,7 +1061,7 @@ export function Explorer({
                 <article className="pathway-card" key={p.id}>
                   <div className="pathway-card-top">
                     <span className="pathway-number">
-                      {String(i + 1).padStart(2, '0')}
+                      {num(i + 1)}
                     </span>
                     <GraduationCap size={25} />
                   </div>
