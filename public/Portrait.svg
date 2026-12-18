@@ -16,7 +16,12 @@
 <linearGradient id="lip"><stop stop-color="#822f26"/><stop offset=".42" stop-color="#d36156"/><stop offset=".75" stop-color="#f89a8d"/><stop offset="1" stop-color="#a44135"/></linearGradient>
 </defs>
 <g id="portrait" clip-path="url(#window)" stroke-linejoin="round" stroke-linecap="round">
-<rect width="1080" height="1080" fill="#fcf9f0"/>
+<style>
+  @media (prefers-color-scheme: dark) {
+    #backdrop { fill: white; fill-opacity: .1; }
+  }
+</style>
+<rect id="backdrop" width="1080" height="1080" fill="#fcf9f0"/>
 <g id="jacket">
 <path fill="url(#cloth)" stroke="#141d33" stroke-width="5" d="M75 819Q248 768 345 725L401 670 649 637Q691 683 748 719L969 797 930 1040H124Z"/>
 <path fill="#394972" d="M745 720L942 787 946 806Q798 744 745 734Z"/>
