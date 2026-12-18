@@ -197,14 +197,14 @@ typography:
     fontWeight: 500
     lineHeight: 1.12
   body:
-    fontFamily: "Manrope, Vazirmatn Persian Digits, Sahel, sans-serif"
+    fontFamily: "Manrope, Dastkhat, sans-serif"
     fontSize: "1rem"
     lineHeight: 1.7
   label:
-    fontFamily: "Manrope, Vazirmatn Persian Digits, Sahel, sans-serif"
+    fontFamily: "Manrope, Dastkhat, sans-serif"
     fontSize: "0.75rem"
   persian-display:
-    fontFamily: "Vazirmatn Persian Digits, Sahel, sans-serif"
+    fontFamily: "Dastkhat, sans-serif"
     fontSize: "clamp(2rem, 3.6vw, 3.5rem)"
     lineHeight: 1.55
 rounded:
@@ -334,7 +334,7 @@ The no-JavaScript and first-visit default is graphite/dark. The before-paint boo
 
 **Display Font:** Barlow Condensed, sans-serif fallback.
 **Body Font:** Manrope, with the existing Persian fallback stack.
-**Persian Font:** Sahel with Vazirmatn Persian Digits for Persian numerals; bundled local font files.
+**Persian Font:** [Dastkhat](https://github.com/dastyar-io/dastkhat-font) 1.220 for Persian text and numerals. The local variable WOFF2 supports weights 100 through 900.
 
 Compact Latin headings establish engineering hierarchy; the body face supports sustained catalog reading. Persian text uses its own broader line-height and responsive heading sizes. There is no distinct mono family in the recorded system.
 
@@ -349,7 +349,7 @@ Compact Latin headings establish engineering hierarchy; the body face supports s
 
 ### Named Rules
 
-**The Bilingual Type Rule.** Retain Barlow Condensed and Manrope for Latin text, and Sahel with Vazirmatn Persian digits for Persian. Apply the existing RTL type sizes and line heights rather than adding a new family.
+**The Bilingual Type Rule.** Retain Barlow Condensed and Manrope for Latin text, and Dastkhat for Persian. Apply the existing RTL type sizes and line heights rather than adding a new family.
 
 ## Layout
 
@@ -363,7 +363,7 @@ At 800px and below, the introduction stacks, the search becomes a full-width lab
 
 Reference: https://sina-04.github.io/ISE-Domain/en/careers#career-domain-production, upstream snapshot `41791de`. The previous Firecrawl/browser inspection established introduction and totals, one complete navigation tree, Traditional branch detail, then Modern branch detail. Seven Traditional domains split into desktop columns of three and four; three Modern domains occupy the third column. Domain links reach detailed sections, role names open the existing guide, and Data Science has its separate experience.
 
-The tree containers stack at 900px; Traditional columns stack at 700px. Detailed career guides are full-width horizontal rows in one column, with number, icon, copy, resources, and arrow aligned. Below 700px, row contents stack. Connectors remain RTL-aware. The reference's Manrope, Barlow Condensed, Sahel, dark background, and accent were evidence for structure, not a requirement to copy reference colors. The current target retains its own four styles, rounded groups, controls, dialogs, artwork, and motion.
+The tree containers stack at 900px; Traditional columns stack at 700px. Detailed career guides are full-width horizontal rows in one column, with number, icon, copy, resources, and arrow aligned. Below 700px, row contents stack. Connectors remain RTL-aware. The reference's Manrope, Barlow Condensed, Dastkhat, dark background, and accent were evidence for structure, not a requirement to copy reference colors. The current target retains its own four styles, rounded groups, controls, dialogs, artwork, and motion.
 
 Mathematics retains four branches and 14 existing course IDs. Industrial/Manufacturing contains Maintenance and Repair and Production Planning. Maintenance retains an explicit unrated AI-exposure state. The 140-credit reference comes from the curriculum.
 

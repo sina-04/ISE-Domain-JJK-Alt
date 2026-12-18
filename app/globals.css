@@ -2,7 +2,7 @@
 @import 'tw-animate-css';
 @import 'shadcn/tailwind.css';
 :root {
-  --font-persian: 'Vazirmatn Persian Digits', 'Sahel';
+  --font-persian: 'Dastkhat';
   --font-body: var(--font-latin-body);
   --font-display: var(--font-latin-display);
   --font-sans: var(--font-body);

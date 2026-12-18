@@ -37,22 +37,12 @@ import {
   Pointer,
   type LucideIcon,
 } from 'lucide-react';
-import { guide as g } from '@/lib/student-guide';
+import { guide as g, guideSections } from '@/lib/student-guide';
 import { withBasePath } from '@/lib/base-path';
 import type { Locale } from '@/lib/domain-config';
 import Link from './site-link';
 
-const ids = [
-  'assoc-intro',
-  'about',
-  'path',
-  'start',
-  'advisor',
-  'team',
-  'links',
-  'faq',
-  'social',
-];
+const ids = guideSections.map(([id]) => id);
 const linkIcons = [
   Camera,
   Megaphone,
@@ -351,36 +341,6 @@ export function StudentGuide({ locale }: { locale: Locale }) {
           height="340"
         />
       </header>
-      <nav aria-label={t('On this page', 'در این صفحه')}>
-        {(fa
-          ? [
-              'انجمن',
-              'رشته',
-              'مسیر تحصیل',
-              'اولین قدم‌ها',
-              'استاد مشاور',
-              'اعضا',
-              'لینک‌ها',
-              'پرسش‌ها',
-              'اخبار',
-            ]
-          : [
-              'Association',
-              'The field',
-              'Study path',
-              'First steps',
-              'Advisor',
-              'Members',
-              'Links',
-              'FAQ',
-              'Updates',
-            ]
-        ).map((name, i) => (
-          <a key={name} href={'#' + ids[i]}>
-            {name}
-          </a>
-        ))}
-      </nav>
       {section(
         0,
         <div className="guide-intro">

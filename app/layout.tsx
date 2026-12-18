@@ -14,12 +14,9 @@ const display = Barlow_Condensed({
 });
 const body = Manrope({ subsets: ['latin'], variable: '--font-latin-body' });
 const publicBasePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
+const persianFontUrl = `${publicBasePath}/fonts/Dastkhat-Variable.woff2?v=1.220`;
 const persianFontFaces = `
-@font-face{font-family:'Vazirmatn Persian Digits';src:url('${publicBasePath}/fonts/Vazirmatn-wght.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+06F0-06F9}
-@font-face{font-family:'Sahel';src:url('${publicBasePath}/fonts/Sahel.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'Sahel';src:url('${publicBasePath}/fonts/Sahel-SemiBold.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:'Sahel';src:url('${publicBasePath}/fonts/Sahel-Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:'Sahel';src:url('${publicBasePath}/fonts/Sahel-Black.woff2') format('woff2');font-weight:900;font-style:normal;font-display:swap}
+@font-face{font-family:'Dastkhat';src:url('${persianFontUrl}') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
 `;
 export const metadata: Metadata = {
   icons: { icon: `${publicBasePath}/favicon.svg` },
@@ -42,6 +39,13 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <head>
+        <link
+          rel="preload"
+          href={persianFontUrl}
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
         <style dangerouslySetInnerHTML={{ __html: persianFontFaces }} />
         <script
           dangerouslySetInnerHTML={{

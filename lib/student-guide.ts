@@ -1,4 +1,16 @@
 // Persian guide adapted from https://sanayeh.edgeone.dev/
+export const guideSections = [
+  ['assoc-intro', 'Association', 'انجمن'],
+  ['about', 'The field', 'رشته'],
+  ['path', 'Study path', 'مسیر تحصیل'],
+  ['start', 'First steps', 'اولین قدم‌ها'],
+  ['advisor', 'Advisor', 'استاد مشاور'],
+  ['team', 'Members', 'اعضا'],
+  ['links', 'Links', 'لینک‌ها'],
+  ['faq', 'FAQ', 'پرسش‌ها'],
+  ['social', 'Updates', 'اخبار'],
+] as const;
+
 export const guide = {
   intro: [
     {

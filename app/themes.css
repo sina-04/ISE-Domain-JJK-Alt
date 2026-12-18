@@ -445,3 +445,109 @@ html {
   --category-other: #bac6cd;
   --category-product: #d1b992;
 }
+
+/* Navigation and action colors stay fixed across light and dark surfaces. */
+:root {
+  --header-navy: #0f2a4a;
+  --header-gold: #f5c518;
+}
+:lang(fa):not(.brand, .brand *) {
+  letter-spacing: normal !important;
+}
+.site-header .brand,
+.site-header .brand small,
+.drawer-title h2 {
+  color: var(--header-gold);
+}
+.editorial-shell .site-header .brand-symbol {
+  background: #fffbea;
+  border-color: var(--header-gold);
+}
+.site-header
+  .header-actions
+  :is(.icon-button, .language-button, .repository-link) {
+  color: white;
+  background: transparent;
+}
+.site-header .style-trigger,
+.site-header .style-current,
+.site-header
+  .header-actions
+  :is(.icon-button, .language-button, .repository-link):hover,
+.mobile-drawer .drawer-title .icon-button:hover {
+  color: var(--header-navy);
+  background: var(--header-gold);
+  border-color: var(--header-gold);
+}
+.site-header .style-current {
+  background: transparent;
+}
+:is(.site-header, .mobile-drawer) .site-search-input[data-slot='input-group'] {
+  background: white;
+  color: var(--header-navy);
+  border-color: white;
+}
+:is(.site-header, .mobile-drawer) .site-search input {
+  background: transparent;
+  color: var(--header-navy);
+  caret-color: var(--header-navy);
+}
+:is(.site-header, .mobile-drawer) .site-search input::placeholder,
+:is(.site-header, .mobile-drawer) .site-search > svg {
+  color: #526378;
+}
+:is(.site-header, .mobile-drawer) .site-search button {
+  color: var(--header-navy);
+}
+.editorial-shell :is(.site-header, .mobile-drawer) :is(a, button):focus-visible,
+.mobile-drawer :is(a, button):focus-visible {
+  outline: 2px solid white;
+  outline-offset: -3px;
+}
+.editorial-shell .site-header .main-nav a.active:focus-visible {
+  outline-color: var(--header-navy);
+}
+:root .editorial-shell .primary-button,
+:root[data-theme] .editorial-shell .primary-button:hover,
+:root .editorial-shell .back-to-top,
+:root .guide .guide-actions a:first-child,
+:root .guide .guide-advisor .guide-inline {
+  background: var(--header-gold);
+  color: var(--header-navy);
+  border-color: transparent;
+}
+:root .editorial-shell .primary-button,
+:root .guide .guide-actions a:first-child {
+  box-shadow: 0 6px 0 #b8900a;
+  border-radius: 12px;
+  font-weight: 800;
+}
+:root .guide .guide-actions a:last-child {
+  color: white;
+  border: 2px solid var(--header-gold);
+  background: transparent;
+  border-radius: 12px;
+}
+:root .guide .guide-actions a:active,
+:root .editorial-shell .primary-button:active {
+  transform: translateY(3px);
+}
+
+:root .editorial-shell .back-to-top {
+  padding: 8px 14px;
+  border-radius: 12px;
+}
+:root .guide .guide-members a {
+  background: var(--header-navy);
+  color: var(--header-gold);
+}
+:root .guide .guide-advisor .guide-inline svg {
+  color: inherit;
+}
+:root .guide .member-controls button {
+  background: var(--header-gold);
+  border-color: var(--header-navy);
+}
+:root .guide .member-controls button svg {
+  color: var(--header-navy);
+}

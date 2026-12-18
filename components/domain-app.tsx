@@ -12,8 +12,18 @@ import {
 } from 'react';
 import { Dialog } from '@base-ui/react/dialog';
 import { flushSync } from 'react-dom';
-import { ArrowUp, Globe2, Menu, Moon, Sun, X } from 'lucide-react';
+import {
+  ChevronLeft,
+  ChevronRight,
+  ArrowUp,
+  Globe2,
+  Menu,
+  Moon,
+  Sun,
+  X,
+} from 'lucide-react';
 import Link from '@/components/site-link';
+import { guideSections } from '@/lib/student-guide';
 import { StudentGuide } from '@/components/student-guide';
 import { DomainOverview } from '@/components/domain-overview';
 import { Explorer } from '@/components/explorer';
@@ -26,6 +36,7 @@ import { StyleSwitcher } from '@/components/style-switcher';
 
 const navigation = [
   ['home', 'Overview', 'نمای کلی'],
+  ...guideSections,
   ['courses', 'Courses', 'درس‌ها'],
   ['chart', 'Curriculum', 'برنامه درسی'],
   ['majors', 'Graduate pathways', 'گرایش‌های ارشد'],
@@ -214,20 +225,73 @@ export function DomainApp({
     }
   }
 
-  const navLinks = navigation.map(([id, en, per], index) => (
-    <Link
-      key={id}
-      href={href(id)}
-      onClick={() => setMenu(false)}
-      aria-current={activeSection === id ? 'page' : undefined}
-      className={activeSection === id ? 'active' : ''}
-    >
-      <span className="nav-index" aria-hidden="true">
-        {(index + 1).toLocaleString(locale)}
-      </span>
-      {t(en, per)}
-    </Link>
-  ));
+  const [anchor, setAnchor] = useState('');
+  useEffect(() => {
+    const sync = () => setAnchor(window.location.hash.slice(1));
+    sync();
+    window.addEventListener('hashchange', sync);
+    return () => window.removeEventListener('hashchange', sync);
+  }, []);
+  const selected =
+    activeSection === 'home' && guideSections.some(([id]) => id === anchor)
+      ? anchor
+      : activeSection;
+  const strip = useRef<HTMLElement>(null);
+  const [overflow, setOverflow] = useState(false);
+  useEffect(() => {
+    const nav = strip.current;
+    if (!nav) return;
+    const measure = () =>
+      setOverflow(
+        Array.from(nav.children).reduce(
+          (width, child) => width + child.getBoundingClientRect().width,
+          0,
+        ) +
+          2 * (nav.children.length - 1) >
+          (nav.parentElement?.clientWidth ?? 0) + 1,
+      );
+    const observer = new ResizeObserver(measure);
+    observer.observe(nav);
+    for (const child of nav.children) observer.observe(child);
+    return () => observer.disconnect();
+  }, []);
+  useEffect(() => {
+    const link = strip.current?.querySelector<HTMLElement>('.active');
+    if (!link || !strip.current) return;
+    const nav = strip.current;
+    const rect = link.getBoundingClientRect(),
+      bounds = nav.getBoundingClientRect();
+    if (rect.left < bounds.left || rect.right > bounds.right)
+      nav.scrollBy({
+        left: rect.left - bounds.left - (bounds.width - rect.width) / 2,
+      });
+  }, [selected, overflow]);
+  const advance = (by: number) =>
+    strip.current?.scrollBy({
+      left: by * (fa ? -1 : 1) * strip.current.clientWidth * 0.75,
+    });
+  const navLinks = navigation.map(([id, en, per], index) => {
+    const guideLink = guideSections.some(([key]) => key === id);
+    const active = selected === id;
+    return (
+      <Link
+        key={id}
+        href={
+          guideLink
+            ? (activeSection === 'home' ? '' : href('home')) + '#' + id
+            : href(id)
+        }
+        onClick={() => setMenu(false)}
+        aria-current={active ? (guideLink ? 'location' : 'page') : undefined}
+        className={active ? 'active' : ''}
+      >
+        <span className="nav-index" aria-hidden="true">
+          {(index + 1).toLocaleString(locale)}
+        </span>
+        {t(en, per)}
+      </Link>
+    );
+  });
   return (
     <div
       id="top"
@@ -333,13 +397,34 @@ export function DomainApp({
           </div>
           <SiteSearch locale={locale} />
         </div>
-        <nav
-          id="primary-navigation"
-          aria-label={t('Main navigation', 'ناوبری اصلی')}
-          className="main-nav"
-        >
-          {navLinks}
-        </nav>
+        <div className="nav-strip">
+          {overflow && (
+            <button
+              type="button"
+              aria-label={t('Previous navigation links', 'پیوندهای قبلی')}
+              onClick={() => advance(-1)}
+            >
+              {fa ? <ChevronRight /> : <ChevronLeft />}
+            </button>
+          )}
+          <nav
+            ref={strip}
+            id="primary-navigation"
+            aria-label={t('Main navigation', 'ناوبری اصلی')}
+            className="main-nav"
+          >
+            {navLinks}
+          </nav>
+          {overflow && (
+            <button
+              type="button"
+              aria-label={t('More navigation links', 'پیوندهای بعدی')}
+              onClick={() => advance(1)}
+            >
+              {fa ? <ChevronLeft /> : <ChevronRight />}
+            </button>
+          )}
+        </div>
       </header>
       <main id="main" className="main-content" tabIndex={-1}>
         {activeSection === 'home' ? (
