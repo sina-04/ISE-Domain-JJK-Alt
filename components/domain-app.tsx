@@ -325,7 +325,7 @@ export function DomainApp({
             <StyleSwitcher locale={locale} theme={theme} />
             <a
               className="repository-link"
-              href="https://github.com/sina-04/ISE-Domain-JJK-Alt"
+              href="https://github.com/sina-04/ISE-Domain-SUTech"
               target="_blank"
               rel="noreferrer"
               aria-label={t(
